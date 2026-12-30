@@ -1,0 +1,510 @@
+Song-Name,Singer/Artists,Genre,Album/Movie,User-Rating,track_id,popularity,duration_ms,explicit,danceability,energy,key,loudness,mode,speechiness,acousticness,instrumentalness,liveness,valence,tempo,time_signature,Spotify-Genre
+Apna Time Aayega,Ranveer Singh,BollywoodDance,Gully Boy,9.7/10,5uaIbU3oHHcSOK6WFNK5nj,63.0,140463.0,False,0.766,0.618,11.0,-8.552,0.0,0.124,0.0187,0.000115,0.181,0.513,95.054,4.0,hip-hop
+Mungda,"Jyotica Tangri, Shaan, Subhro Ganguly",BollywoodDance,Total Dhamaal,9.1/10,7nY0GX6LDCPc0aBMTEO1cR,57.0,196138.0,False,0.761,0.911,2.0,-2.561,1.0,0.136,0.0281,0.0,0.388,0.463,135.018,4.0,pop-film
+Tere Bin,"Asees Kaur, Rahat Fateh Ali Khan, Tanishk Bagchi",BollywoodRomantic,Simmba,9.2/10,4f5kLqyOJ5ZPnalEVMQrB2,64.0,230948.0,False,0.649,0.716,7.0,-3.936,1.0,0.0384,0.268,4.51e-06,0.603,0.639,86.949,4.0,pop-film
+Gali Gali,Neha Kakkar,BollywoodDance,KGF,9.1/10,5x72Q1SyiDHJ4IF2mRzfkg,66.0,174711.0,False,0.789,0.95,5.0,-3.604,0.0,0.0759,0.191,1.41e-05,0.0969,0.746,126.013,4.0,pop
+Ek Ladki Ko Dekha Toh Aisa Laga,"Darshan Raval, Rochak Kohli",BollywoodRomantic,Ek Ladki Ko Dekha Toh Aisa Laga,9.6/10,3IOgP2PSCTdoAID7VmMGEh,69.0,155172.0,False,0.532,0.603,10.0,-7.575,1.0,0.0545,0.756,0.0,0.323,0.431,173.955,4.0,pop
+Dilbar,"Dhvani Bhanushali, Ikka, Neha Kakkar",BollywoodDance,Satyameva Jayate,9.2/10,0Ms1V2flsPzr2bVqImelCB,58.0,184432.0,False,0.725,0.912,9.0,-3.665,0.0,0.0851,0.155,7.68e-05,0.107,0.674,104.054,4.0,pop-film
+Proper Patola,"Aastha Gill, Badshah, Diljit Dosanjh",BollywoodDance,Namaste England,9.0/10,39ujbBjTwwqUFySaCYDMMT,68.0,178604.0,False,0.77,0.824,1.0,-6.491,0.0,0.0851,0.485,0.0,0.318,0.49,172.006,4.0,hip-hop
+Dil Diyan Gallan,Atif Aslam,BollywoodRomantic,Tiger Zinda Hai,9.1/10,5MnAi6ZF7cE8pAz7wYr9Ta,68.0,260536.0,False,0.716,0.64,2.0,-8.726,1.0,0.025,0.565,0.00139,0.127,0.485,105.012,4.0,pop-film
+Bom Diggy Diggy,"Jasmin Walia, Zack Knight",BollywoodDance,Sonu Ke Titu Ki Sweety,9.0/10,6qCNaRRr5xJALfNJvh0NAw,69.0,238530.0,False,0.782,0.827,11.0,-4.219,0.0,0.0627,0.159,0.0,0.226,0.498,104.032,4.0,hip-hop
+Zingaat,"Ajay, Atul",BollywoodDance,Dhadak,8.6/10,5raWEZXYAapq6Qw1GIEIkU,59.0,226501.0,False,0.834,0.788,6.0,-7.294,0.0,0.213,0.359,0.27,0.396,0.705,130.032,4.0,hip-hop
+Tareefan,Badshah,Bollywood,Veere Di Wedding,9.1/10,5QyOjKJhR1iyF0DHQM2IvW,67.0,186122.0,False,0.829,0.654,5.0,-6.26,0.0,0.0685,0.0942,5.01e-06,0.2,0.335,98.012,4.0,pop
+Tere Naal Nachna,"Badshah, Sunanda Sharma",BollywoodDance,Nawabzaade,9.2/10,5DIt4eq2D6CZjX1s5jwrnP,60.0,166614.0,False,0.912,0.677,0.0,-4.212,1.0,0.0713,0.193,0.0,0.0939,0.94,115.061,4.0,hip-hop
+Dil Meri Na Sune,Atif Aslam,BollywoodRomantic,Genius,9.5/10,4ILc7H2NfGbzbrHBclNOtB,62.0,236000.0,False,0.574,0.729,9.0,-4.2,1.0,0.0473,0.349,1.85e-06,0.664,0.47,163.748,4.0,pop-film
+Dhadak Title Track,"Ajay Gogavale, Shreya Ghoshal",BollywoodRomantic,Dhadak,9.4/10,6Gx3Ry4ORogdMibbdITOuN,58.0,243484.0,False,0.375,0.312,7.0,-10.656,0.0,0.031,0.85,0.00988,0.137,0.22,77.527,4.0,pop-film
+Chogada,"Asees Kaur, Darshan Raval",BollywoodDance,Loveratri,9.3/10,4ymPEyiXabTe1NO8q8EFxG,68.0,249741.0,False,0.359,0.972,7.0,-3.452,1.0,0.109,0.136,2.52e-06,0.14,0.595,62.914,4.0,pop
+Paniyon Sa,"Atif Aslam, Tulsi Kumar",BollywoodRomantic,Satyameva Jayate,9.5/10,7tl1En7BCSnD6Qb5OGlEIE,56.0,236239.0,False,0.523,0.768,0.0,-4.953,0.0,0.0566,0.447,0.000226,0.0833,0.669,75.03,4.0,pop-film
+Morni Banke,"Guru Randhawa, Neha Kakkar",BollywoodDance,Badhaai Ho,9.0/10,2Wu9PNpLUCBl3W1GaPqkhl,60.0,198025.0,False,0.816,0.922,11.0,-2.963,0.0,0.149,0.178,0.0,0.373,0.887,95.006,4.0,hip-hop
+Bhare Bazaar,"B Praak, Badshah, Payal Dev, Vishal Dadlani",BollywoodDance,Namaste England,9.0/10,17mv7iJcF5cbyQfVTk6aPW,40.0,214285.0,False,0.855,0.849,11.0,-4.471,1.0,0.0548,0.275,0.0,0.0303,0.699,126.021,4.0,indie-pop
+Dholida,"Neha Kakkar, Palak Muchchal, Raja Hassan, Udit Narayan",BollywoodDance,Loveratri,9.2/10,0YJooLEHFKKjtwWSEaeHzX,60.0,216251.0,False,0.546,0.945,1.0,-3.031,1.0,0.213,0.144,0.0,0.0909,0.914,124.524,4.0,pop-film
+Sweetheart,Dev Negi,BollywoodDance,Kedarnath,9.2/10,6qrb4ganbSTzcDDOo1pzMT,66.0,212195.0,False,0.768,0.806,8.0,-6.277,1.0,0.0517,0.376,1.65e-06,0.0787,0.925,123.039,4.0,pop-film
+Namo Namo,Amit Trivedi,BollywoodDevotional,Kedarnath,9.6/10,5QtQFSdyZEl0w4iDxAyv76,71.0,322250.0,False,0.648,0.711,4.0,-6.216,1.0,0.0304,0.436,0.0,0.121,0.33,119.935,4.0,pop-film
+Qaafirana,"Arijit Singh, Nikhita Gandhi",BollywoodRomantic,Kedarnath,9.6/10,0xkGTPTijMU84dtHr3KQQi,71.0,341823.0,False,0.417,0.433,4.0,-8.958,1.0,0.0415,0.0726,0.0,0.123,0.207,169.92,4.0,pop-film
+Galti Se Mistake,"Amit Mishra, Arijit Singh",BollywoodDance,Jagga Jasoos,8.5/10,7gFu2zjthH2zPbyl4uHLpr,47.0,203076.0,False,0.438,0.797,11.0,-4.395,0.0,0.227,0.0173,0.0,0.164,0.71,195.237,3.0,indian
+Phir Mulaaqat,Jubin Nautiyal,BollywoodRomantic,Cheat India,9.5/10,7eYJ9NjhLPtCjyoJfWpfMr,53.0,250017.0,False,0.5,0.539,9.0,-8.127,0.0,0.0593,0.572,0.0,0.323,0.29,140.078,3.0,k-pop
+Kala Chashma,"Amar Arshi, Badshah, Neha Kakkar",BollywoodDance,Baar Baar Dekho,8.5/10,5CSEaABQkS1hoLza0IpK2r,69.0,187006.0,False,0.801,0.856,0.0,-4.233,1.0,0.065,0.0984,6.62e-05,0.228,0.919,106.026,4.0,pop
+Nashe Si Chadh Gayi,Arijit Singh,BollywoodDance,Befikre,8.9/10,0biCSADTAblvLTLtJz4pXO,69.0,237875.0,False,0.799,0.784,4.0,-5.207,0.0,0.0519,0.11,2.84e-06,0.227,0.26,96.953,4.0,pop
+Mera Pyar Tera Pyar,Arijit Singh,BollywoodRomanticSad,Jalebi,9.6/10,22DrqPUQfcOkv6QmjvHFcB,59.0,275371.0,False,0.638,0.471,7.0,-7.025,0.0,0.0258,0.825,0.0,0.0993,0.381,99.017,4.0,pop-film
+Main Tera Boyfriend,"Arijit Singh, Meet Bros, Neha Kakkar",BollywoodDance,Raabta,9.1/10,3InIAYQyi22mfV4g1T9Jkc,59.0,276153.0,False,0.841,0.914,11.0,-3.917,0.0,0.0613,0.0958,0.0,0.115,0.651,104.014,4.0,indian
+Pal,"Arijit Singh, Shreya Ghoshal",BollywoodRomantic,Jalebi,9.7/10,79hQvdTHNBkq2fp2ZrM8b2,65.0,247286.0,False,0.495,0.498,7.0,-7.023,0.0,0.0337,0.701,0.0,0.0706,0.32,133.992,4.0,pop
+Tera Hua,Atif Aslam,BollywoodRomantic,Loveratri,9.0/10,3zqFsowz5iGbYIxZW5KlKw,60.0,214002.0,False,0.426,0.688,2.0,-5.25,1.0,0.0443,0.351,0.0,0.0998,0.239,118.586,5.0,pop-film
+Jaan Nisaar,Arijit Singh,BollywoodRomantic,Kedarnath,9.7/10,6pzlnyHTVYi5FOmrgOmC95,71.0,238369.0,False,0.481,0.392,4.0,-8.2,1.0,0.0246,0.478,0.0,0.122,0.257,91.796,4.0,pop-film
+The Humma Song,"Badshah, Jubin Nautiyal, Shashaa Tirupati",BollywoodDance,Ok Jaanu,9.0/10,7heMX7gyHP0mhTlNgd7Lxd,66.0,179657.0,False,0.721,0.65,0.0,-6.95,0.0,0.135,0.0115,0.00014,0.34,0.392,130.487,5.0,pop-film
+Tera Yaar Hoon Main,Arijit Singh,BollywoodRomanticSad,Sonu Ke Titu Ki Sweety,9.5/10,4ZTx87kAgEwlPMzoojFZWg,66.0,264805.0,False,0.559,0.541,10.0,-5.525,1.0,0.0313,0.34,4.66e-06,0.102,0.309,83.978,4.0,pop
+Kar Har Maidaan Fateh,"Shreya Ghoshal, Sukhwinder Singh",BollywoodMotivational,Sanju,9.5/10,3FHl1QYu76zguwjqhqcglX,59.0,312157.0,False,0.557,0.821,1.0,-7.794,0.0,0.0573,0.0189,0.0,0.0863,0.184,170.022,4.0,hip-hop
+Kamariya,"Aastha Gill, Divya Kumar, Jigar Saraiya, Sachin Sanghvi",BollywoodDance,Stree,9.1/10,5cjVsWqIkBQC7acTRhL0RO,65.0,187982.0,False,0.825,0.666,4.0,-4.847,0.0,0.0554,0.143,2.81e-06,0.237,0.763,96.987,4.0,pop
+Tamma Tamma Again,"Anuradha Paudwal, Badshah, Bappi Lahiri",BollywoodDance,Badrinath Ki Dulhania,8.6/10,5sqPE9h98DkO5ms20NUiUg,57.0,199264.0,False,0.724,0.848,2.0,-4.724,1.0,0.0522,0.0787,9.16e-05,0.104,0.781,123.02,4.0,pop-film
+Tera Fitoor,Arijit Singh,BollywoodRomantic,Genius,9.4/10,1YMLgvsQdE27r30q0fsLeV,66.0,310000.0,False,0.576,0.688,9.0,-5.136,1.0,0.0319,0.346,0.0439,0.262,0.726,135.984,4.0,pop-film
+Mere Rashke Qamar,"Nusrat Fateh Ali Khan, Rahat Fateh Ali Khan",BollywoodRomantic,Baadshaho,9.0/10,4sNiMTu47WkUgW87qeUlWF,65.0,220382.0,False,0.718,0.83,4.0,-5.488,0.0,0.0505,0.404,2.5e-05,0.124,0.771,105.012,4.0,folk
+The Breakup Song,"Arijit Singh, Badshah, Jonita Gandhi, Nakash Aziz",BollywoodDance,Ae Dil Hai Mushkil,9.0/10,7BjQd0sfYsMGVrTpRdBNTT,54.0,252631.0,False,0.818,0.93,11.0,-2.982,1.0,0.247,0.33,0.0,0.658,0.831,113.988,4.0,indian
+Naino Ne Bandhi,Yasser Desai,BollywoodRomantic,Gold,9.6/10,1rinwuHEJlACLuDxihAlCu,64.0,241894.0,False,0.294,0.705,10.0,-7.302,1.0,0.0488,0.548,0.0,0.113,0.548,81.463,4.0,pop-film
+Zaalima,"Arijit Singh, Harshdeep Kaur",BollywoodDanceRomantic,Raees,9.2/10,4fgJe7zBjVXvs8HxtE21Y9,71.0,299333.0,False,0.486,0.898,9.0,-3.791,1.0,0.171,0.309,0.0,0.0886,0.648,88.335,4.0,pop-film
+Baarish,"Ash King, Shashaa Tirupati",BollywoodRomantic,Half Girlfriend,9.3/10,16BGhwv8wYXkv2mMJF7ryv,69.0,276380.0,False,0.465,0.769,0.0,-3.209,1.0,0.0325,0.581,0.0,0.108,0.473,87.961,4.0,pop-film
+Aashiq Banaya Aapne,"Himesh Reshammiya, Neha Kakkar",BollywoodDance,Hate Story 4,9.1/10,61mkuGe4SjLAZ5wg49NWQY,56.0,363560.0,False,0.668,0.719,8.0,-6.897,0.0,0.0898,0.0699,0.0,0.118,0.567,91.962,4.0,pop-film
+Tere Liye,"Akanksha Bhandari, Atif Aslam",BollywoodRomantic,Namaste England,9.5/10,0fCQRUbk8LIQTdQYGNtGyv,64.0,279826.0,False,0.624,0.906,11.0,-4.436,0.0,0.0514,0.0978,0.0,0.0963,0.632,129.99,4.0,pop-film
+Nazam Nazam,"Arko, Ayushman Khurana",BollywoodRomance,Bareilly Ki Barfi,9.5/10,1We89SAonMk70QBbfXERxa,71.0,226941.0,False,0.62,0.627,7.0,-6.187,1.0,0.0307,0.497,0.0,0.133,0.557,82.008,4.0,pop-film
+O Saathi,"Atif Aslam, Payal Dev",BollywoodRomantic,Baaghi 2,9.4/10,6fScgF2Y63ScU73nYju0ny,71.0,251818.0,False,0.481,0.496,8.0,-7.421,1.0,0.0262,0.588,0.0,0.132,0.453,89.839,4.0,pop-film
+Gerua,"Antara Mitra, Arijit Singh",BollywoodRomantic,Dilwale,9.3/10,7iLA6PQeQWRjLDHOJgGpj5,60.0,345558.0,False,0.371,0.668,11.0,-7.269,0.0,0.0497,0.636,2e-06,0.294,0.403,87.458,4.0,indian
+Ae Dil Hai Mushkil,Arijit Singh,BollywoodSad,Ae Dil Hai Mushkil,9.3/10,79jYT83v4bMOWEgwjQxSx2,63.0,269032.0,False,0.495,0.654,3.0,-6.639,0.0,0.0679,0.713,0.0,0.165,0.35,123.896,4.0,indian
+Nainowale Ne,Neeti Mohan,BollywoodRomantic,Padmaavat,9.5/10,1Xl83AOH0iWEOVFcdQqKBW,63.0,175821.0,False,0.602,0.513,1.0,-7.953,0.0,0.0287,0.563,0.0,0.161,0.6,96.96,4.0,pop-film
+Bulleya,"Amit Mishra, Shilpa Rao",BollywoodDanceSad,Ae Dil Hai Mushkil,9.2/10,0Bz7dfqPY4JOGZO3O1j8Wh,62.0,348965.0,False,0.552,0.769,2.0,-4.504,0.0,0.0465,0.497,0.0,0.112,0.702,86.957,4.0,indian
+Kar Gayi Chull,"Badshah, Fazilpuria, Neha Kakkar, Sukriti Kakar",BollywoodDance,Kapoor & Sons,9.0/10,3BhjbaGeI7E0CiIjctfdD3,58.0,187710.0,False,0.827,0.737,11.0,-5.473,0.0,0.0764,0.0316,0.000322,0.211,0.873,121.99,4.0,hip-hop
+Halka Halka,"Divya Kumar, Sunidhi Chauhan",BollywoodRomantic,Fanney Khan,9.1/10,44O26Gv1wQrlUj14PpTolM,61.0,247381.0,False,0.691,0.796,7.0,-4.778,1.0,0.0387,0.0495,0.0,0.333,0.541,127.985,4.0,pop-film
+Humsafar,"Akhil Sachdeva, Mansheel Gujral",BollywoodRomanticSad,Badrinath Ki Dulhania,9.3/10,6TFESXMfJJWwccviaxGAMa,64.0,268463.0,False,0.319,0.552,7.0,-6.401,1.0,0.0307,0.719,0.0,0.144,0.221,93.991,4.0,pop
+Tum Mere Ho,"Amrita Singh, Jubin Nautiyal",BollywoodSensual,Hate Story 4,9.1/10,4G8W3lPzgu8WibeXEPLvLR,46.0,292762.0,False,0.563,0.491,0.0,-8.324,0.0,0.0252,0.763,8.76e-05,0.107,0.212,97.939,4.0,k-pop
+Bole Chudiyan,"Alka Yagnik, Amit Kumar, Kavita Krishnamurthy, Sonu Nigam, Udit Narayan",BollywoodDanceRomantic,Kabhi Khushi Kabhie Gham,9.0/10,1uzkWkIaWaxzHJgJ4Fy5rO,65.0,408133.0,False,0.59,0.875,5.0,-5.294,1.0,0.171,0.45,1.16e-05,0.164,0.737,96.915,4.0,pop-film
+Sanam Re,Arijit Singh,BollywoodRomantic,Sanam Re,8.7/10,0CVfovmUv7BnemOyTtOcbL,63.0,308714.0,False,0.581,0.71,7.0,-4.961,0.0,0.0374,0.395,0.0,0.137,0.755,111.969,4.0,pop-film
+Dekha Hai Pehli Baar,"Alka Yagnik, S.P. Balasubrahmanyam",BollywoodDance,Saajan,8.2/10,47tnvWm6X4SopmU3KCGl22,50.0,373186.0,False,0.329,0.515,9.0,-11.252,0.0,0.0431,0.196,3.13e-06,0.0512,0.961,176.143,3.0,k-pop
+Phir Bhi Tumko Chaahunga,"Arijit Singh, Shashaa Tirupati",BollywoodSad,Half Girlfriend,9.4/10,35P2Xal9x3GAdOHytyEUFe,70.0,351587.0,False,0.527,0.525,1.0,-8.106,1.0,0.0337,0.876,1.41e-05,0.172,0.257,99.638,4.0,pop-film
+Suit Suit,"Arjun, Guru Randhawa",BollywoodDance,Hindi Medium,9.0/10,2mwBSO58y92EYmEFpDfmS7,63.0,190131.0,False,0.767,0.869,2.0,-3.381,0.0,0.0908,0.14,0.0,0.221,0.751,98.208,4.0,hip-hop
+Udi Udi Jaye,"Bhoomi Trivedi, Karsan Sagathia, Sukhwinder Singh",BollywoodDance,Raees,8.9/10,40BjkQhSOqS7j8Z0JHiF07,58.0,260507.0,False,0.507,0.752,2.0,-4.337,1.0,0.19,0.52,0.0,0.258,0.953,124.96,4.0,hip-hop
+Nazar Na Lag Jaaye,"Ash King, Jigar, Sachin Sanghvi",BollywoodRomantic,Stree,9.6/10,0cWLJcdvM6QlOQ7UJdB4jb,63.0,206175.0,False,0.527,0.622,7.0,-8.172,0.0,0.0842,0.7,2.82e-06,0.126,0.672,173.709,4.0,pop-film
+La La La (Baazaar),"Bilal Saeed, Neha Kakkar",BollywoodDanceRomantic,Baazaar,9.5/10,7oDykOViQGiV9M3enF7u4Y,60.0,192000.0,False,0.774,0.781,10.0,-4.426,1.0,0.104,0.341,0.0,0.111,0.469,100.017,4.0,pop-film
+Hua Hain Aaj Pehli Baar,"Armaan Malik, Palak Muchhal",BollywoodRomantic,Sanam Re,8.3/10,2ygHwkk6BE4o1YKF2jhrFX,58.0,309272.0,False,0.495,0.729,6.0,-6.453,0.0,0.103,0.6,4.13e-05,0.0993,0.683,155.892,4.0,pop-film
+Jay-Jaykara,Kailash Kher,BollywoodSad,Baahubali 2 - The Conclusion,9.2/10,12P8gSLA1zX3GqKjyAvUKy,56.0,211902.0,False,0.603,0.72,2.0,-7.636,0.0,0.0616,0.783,9.14e-05,0.42,0.695,91.991,4.0,folk
+O Meri Laila,"Atif Aslam, Jyotica Tangri",BollywoodRomantic,Laila Majnu,9.6/10,4qVStkAhz8A61r7bfLqPvM,72.0,281856.0,False,0.577,0.812,8.0,-4.801,1.0,0.0535,0.158,0.0,0.25,0.758,160.1,3.0,pop-film
+Lo Safar,Jubin Nautiyal,BollywoodRomantic,Baaghi 2,9.4/10,45wzRgkkG5gjuYS3OkFWaI,60.0,282022.0,False,0.527,0.469,7.0,-9.562,0.0,0.0247,0.856,0.00393,0.121,0.403,90.933,4.0,k-pop
+Hawayein,Arijit Singh,BollywoodRomantic,Jab Harry Met Sejal,9.6/10,0l6g8Z8mqGbGXFOjigYetD,67.0,289999.0,False,0.606,0.601,2.0,-5.576,1.0,0.0283,0.796,0.000511,0.127,0.453,125.961,4.0,indian
+Channa Mereya,Arijit Singh,BollywoodSad,Ae Dil Hai Mushkil,9.3/10,4xWBa63JWfBQ9P7yReHtps,49.0,289333.0,False,0.476,0.788,9.0,-4.821,0.0,0.0446,0.237,2.49e-05,0.106,0.746,90.066,4.0,indian
+Naina Da Kya Kasoor,Amit Trivedi,BollywoodRomantic,Andha Dhun,9.6/10,4JQxGJ8jsKW8pOUVoAgOZr,69.0,210951.0,False,0.845,0.659,9.0,-6.348,1.0,0.0373,0.159,0.0129,0.0782,0.547,125.965,4.0,pop-film
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",BollywoodSad,Tamasha,9.4/10,3hkC9EHFZNQPXrtl8WPHnX,73.0,341054.0,False,0.562,0.519,3.0,-8.744,1.0,0.0326,0.557,0.000268,0.172,0.415,122.925,4.0,k-pop
+Aaj Se Teri,Arijit Singh,BollywoodRomantic,Padman,9.4/10,4ws4fIFJDtQAjNQ53KYVl2,56.0,312240.0,False,0.708,0.567,9.0,-5.703,1.0,0.0338,0.589,1.01e-06,0.178,0.862,79.992,4.0,pop-film
+Maana Ke Hum Yaar Nahin,Parineeti Chopra,BollywoodRomantic,Meri Pyaari Bindu,9.5/10,1O3WfEwaSpsgZ6tw8jNT8I,62.0,264614.0,False,0.537,0.367,8.0,-9.362,1.0,0.0241,0.815,0.0,0.132,0.348,90.953,4.0,hip-hop
+Ik Vaari Aa,Arijit Singh,BollywoodRomantic,Raabta,9.4/10,7fyiYhn7STpHvT5g0lbncC,64.0,274687.0,False,0.512,0.752,4.0,-4.857,0.0,0.0534,0.305,0.0,0.708,0.428,127.965,4.0,indian
+Radha,"Shekhar Ravjiani, Shreya Ghoshal, Udit Narayan, Vishal Dadlani",BollywoodDance,Student of the Year,8.6/10,6f7zyAEUCZuvX4Zty62Z5o,58.0,341360.0,False,0.804,0.748,1.0,-14.163,0.0,0.0616,0.11,0.0,0.0998,0.699,131.989,4.0,pop-film
+Hamari Adhuri Kahani,Arijit Singh,BollywoodSad,Hamari Adhuri Kahani,9.3/10,3HiobOOpSpMsi95WBKPBYk,70.0,398799.0,False,0.223,0.359,0.0,-7.569,1.0,0.0312,0.845,0.0,0.133,0.193,73.059,4.0,pop-film
+Tere Sang Yaara,Atif Aslam,BollywoodRomantic,Rustom,9.1/10,4BOYIpYF7zTYtAkpjoD687,68.0,286380.0,False,0.539,0.551,8.0,-7.351,1.0,0.0361,0.651,0.0,0.124,0.556,75.899,4.0,pop-film
+Radha,"Shahid Mallya, Sunidhi Chauhan",BollywoodRomantic,Jab Harry Met Sejal,9.2/10,5yYgGkyYJmmSwRp3caFplJ,48.0,301889.0,False,0.693,0.896,7.0,-4.114,1.0,0.0682,0.31,0.0,0.195,0.854,126.995,4.0,indian
+Kamli,Sunidhi Chauhan,BollywoodDance,Dhoom 3,9.0/10,2QY6SJXVnBFaqxOZhC1Fuu,56.0,235102.0,False,0.619,0.925,7.0,-6.215,0.0,0.103,0.162,0.0,0.255,0.738,175.117,4.0,indian
+Lae Dooba,Sunidhi Chauhan,BollywoodSad,Aiyaary,9.7/10,4cNbz1UdBCrnGOg0NNP1iF,63.0,229877.0,False,0.569,0.297,6.0,-8.639,1.0,0.0292,0.879,0.0,0.0938,0.466,89.96,4.0,pop-film
+Bola Har Har Har,"Aaman Trikha, Badshah, Sukhwinder Singh",BollywoodDevotional,Shivaay,9.3/10,7rMqbvNImA6wy8lxlNUMmj,61.0,294331.0,False,0.598,0.813,9.0,-6.107,1.0,0.066,0.278,0.0,0.109,0.311,140.101,4.0,pop-film
+Bolo Har Har Har,"Anugrah, Badshah, Megha Sriram Dalton, Mithoon, Mohit Chauhan, Sukhwinder Singh",BollywoodDance,Shivaay,9.3/10,7rMqbvNImA6wy8lxlNUMmj,61.0,294331.0,False,0.598,0.813,9.0,-6.107,1.0,0.066,0.278,0.0,0.109,0.311,140.101,4.0,pop-film
+Bol Do Na Zara,Armaan Malik,BollywoodRomantic,Azhar,9.2/10,6eO9LvEiMqh1CAsa6y3wXP,63.0,292826.0,False,0.545,0.473,11.0,-8.259,0.0,0.0312,0.284,0.0,0.0871,0.195,130.0,3.0,pop-film
+Main Jahaan Rahoon,Rahat Fateh Ali Khan,BollywoodSad,Namastey London,9.1/10,38WTxU8ZWOM7FXf7E07qcG,60.0,382493.0,False,0.446,0.561,5.0,-8.987,1.0,0.0591,0.363,2.4e-05,0.128,0.524,102.669,4.0,pop-film
+Nachde Ne Saare,"Harshdeep Kaur, Jasleen Royal, Siddharth Mahadevan",BollywoodDance,Baar Baar Dekho,9.2/10,4c8erEn1DjLoDp0CRLkNnq,67.0,194761.0,False,0.82,0.907,7.0,-4.517,1.0,0.0607,0.655,4.85e-05,0.0816,0.834,126.062,4.0,pop-film
+Manma Emotion Jaage,"Amit Mishra, Antara Mitra, Anushka Manchanda",BollywoodDanceRomantic,Dilwale,9.0/10,6emsLWJ2bu8vCP7BslV76d,47.0,209411.0,False,0.762,0.822,0.0,-2.758,1.0,0.0425,0.0284,0.0,0.367,0.467,101.998,4.0,indian
+Tukur Tukur,"Arijit Singh, Kanika Kapoor, Nakash Aziz, Neha Kakkar, Siddharth Mahadevan",BollywoodDance,Dilwale,8.9/10,5swv4r5dYNHhsL54jGqmn8,52.0,247458.0,False,0.8,0.921,1.0,-3.7,1.0,0.0846,0.0841,1.82e-05,0.189,0.826,137.989,4.0,indian
+Teri Khair Mangdi,Bilal Saeed,BollywoodSad,Baar Baar Dekho,9.6/10,3uHisD8WxXOYLaxeOl098L,67.0,225273.0,False,0.718,0.58,2.0,-5.149,0.0,0.028,0.602,0.0,0.196,0.31,97.979,4.0,hip-hop
+Raabta,Nikhita Gandhi,BollywoodRomantic,Raabta,9.0/10,0yInnVUPqOxW9mFZ440hSi,51.0,297158.0,False,0.636,0.701,5.0,-6.825,1.0,0.0363,0.414,0.0,0.106,0.352,113.886,4.0,indian
+Nach Meri Jaan,"Dev Negi, Kamaal khan, Nakash Aziz, Tushar Joshi",BollywoodDance,Tubelight,9.1/10,7cvByqy8euqE4DYLO6b3EU,47.0,287272.0,False,0.627,0.939,4.0,-3.041,1.0,0.179,0.415,1.67e-06,0.182,0.92,198.106,3.0,indian
+Janam Janam,"Antara Mitra, Arijit Singh",BollywoodRomantic,Dilwale,9.4/10,4km0RUkMMFdx8iDuq36o2w,64.0,237896.0,False,0.301,0.581,11.0,-7.324,0.0,0.0422,0.602,0.0,0.0757,0.235,132.051,3.0,indian
+Kal Ho Naa Ho Title Track,Sonu Nigam,BollywoodSad,Kal Ho Naa Ho,9.5/10,251PNRmJU9KcUnFQAB5t6I,67.0,321240.0,False,0.532,0.529,0.0,-8.402,1.0,0.0352,0.334,0.000144,0.078,0.295,81.989,4.0,pop-film
+Enna Sona,"A.R. Rahman, Arijit Singh",BollywoodRomantic,Ok Jaanu,9.5/10,6bdpj89aYEBjhpsenXAsmO,71.0,213632.0,False,0.717,0.416,7.0,-9.875,0.0,0.0303,0.635,1.43e-06,0.0976,0.381,100.026,4.0,pop-film
+Lambiyaan Si Judaiyaan,"Altamash Faridi, Arijit Singh, Shadaab Faridi",BollywoodSad,Raabta,9.6/10,5eycUcX0HZsZjSKPD58pF8,51.0,238243.0,False,0.436,0.719,11.0,-5.957,0.0,0.0852,0.271,0.0,0.132,0.709,171.858,4.0,indian
+Baba Bolta Hain Bas Ho Gaya,"Papon, Ranbir Kapoor, Supriya Pathak",Bollywood,Sanju,9.6/10,1pWxteg86Dr3dg4nCwxpbp,37.0,285326.0,False,0.7,0.675,11.0,-7.611,1.0,0.276,0.0285,0.0,0.341,0.511,170.047,4.0,folk
+Sultan Title Song,"Shadaab Faridi, Sukhwinder Singh",BollywoodMotivational,Sultan,8.9/10,3kSBSSsXtebECjCggW87yq,57.0,280137.0,False,0.669,0.866,2.0,-6.628,1.0,0.0499,0.0589,0.0,0.0463,0.288,119.992,4.0,pop-film
+Jag Ghoomeya,Rahat Fateh Ali Khan,BollywoodRomantic,Sultan,8.7/10,4KCbZcshgibfJSCAkg87Lv,57.0,281991.0,False,0.484,0.565,11.0,-7.954,1.0,0.0347,0.479,2.13e-06,0.105,0.607,82.653,4.0,pop-film
+Jogi,"Aakanksha Sharma, Yasser Desai",BollywoodRomantic,Shaadi Mein Zaroor Aana,9.6/10,4GrowvVL3xpUgfnXj6mVRH,67.0,273188.0,False,0.651,0.562,9.0,-5.787,1.0,0.0302,0.601,0.0,0.121,0.607,81.029,4.0,pop-film
+Lets Nacho,"Badshah, Benny Dayal",BollywoodDance,Kapoor & Sons,9.2/10,4mQpBIJKBpd8lcrtZ73SP8,54.0,215075.0,False,0.742,0.947,0.0,-3.749,1.0,0.0321,0.0906,0.0221,0.0721,0.88,130.043,4.0,edm
+Jeene Laga Hoon,Atif Aslam,BollywoodRomantic,Ramaiya Vastavaiya,9.0/10,3t3wsY5IdLVzB9WidegJSU,65.0,236933.0,False,0.533,0.732,7.0,-7.901,0.0,0.0424,0.166,0.000189,0.138,0.554,90.315,4.0,pop-film
+Jitni Dafa,"Jeet Gannguli, Yasser Desai",BollywoodRomantic,Parmanu The Story of Pokhran,9.7/10,5ajfRrXpInejkZUxZOX6Rm,66.0,222302.0,False,0.643,0.513,10.0,-7.355,0.0,0.0253,0.832,0.000852,0.143,0.25,95.976,4.0,pop-film
+Wajah Tum Ho,Armaan Malik,BollywoodRomanticSensual,Hate Story 3,8.8/10,4RzaXbufKNBwaFuzJhGur5,58.0,357633.0,False,0.6,0.684,5.0,-6.179,0.0,0.0257,0.342,1.53e-05,0.115,0.241,103.951,4.0,pop-film
+Rozana,Shreya Ghoshal,BollywoodRomantic,Naam Shabana,9.6/10,1mYcukuz7uow0wc7DmPXHU,59.0,274201.0,False,0.434,0.378,8.0,-8.7,1.0,0.029,0.766,0.000136,0.115,0.291,92.982,4.0,pop-film
+Sawan Aaya Hai (Unplugged Version),"Neha Kakkar, Tony Kakkar",BollywoodSad,Creature 3D,9.3/10,2znIV62IxtbY9gSEPdIAho,57.0,288176.0,False,0.365,0.67,10.0,-7.51,0.0,0.221,0.26,1.43e-06,0.14,0.367,78.776,4.0,pop-film
+Jab Tak,"Amaal Mallik, Armaan Malik",BollywoodRomantic,M.S. Dhoni,9.4/10,6tkl6rjuXWtVOCaXSSSCz2,66.0,174039.0,False,0.299,0.447,3.0,-7.862,0.0,0.0383,0.858,0.000314,0.097,0.321,121.723,4.0,pop-film
+Ullu ka Pattha,"Arijit Singh, Nikhita Gandhi",Bollywood,Jagga Jasoos,8.8/10,3rVBZoeJT4lIr1S9EeENtc,48.0,211176.0,False,0.745,0.891,4.0,-5.572,0.0,0.0421,0.359,0.0567,0.104,0.906,122.025,4.0,indian
+Kisi Se Pyar Ho Jaye,Jubin Nautiyal,BollywoodDanceRomantic,Kaabil,9.2/10,2RIFyeYTPMHesJsWPW2Z8v,53.0,250457.0,False,0.615,0.58,9.0,-7.477,0.0,0.0411,0.332,0.0,0.148,0.498,87.977,4.0,k-pop
+Sau Aasmaan,"Armaan Malik, Neeti Mohan",BollywoodDance,Baar Baar Dekho,9.4/10,0zHZSO80CTxNtvtRhveHRJ,66.0,234737.0,False,0.63,0.729,6.0,-4.93,1.0,0.0287,0.123,8e-06,0.0786,0.44,127.919,4.0,pop-film
+Main Hoon Saath Tere,Arijit Singh,BollywoodRomantic,Shaadi Mein Zaroor Aana,9.7/10,4dljlmVE5RTpAiEwCi6kkD,64.0,280084.0,False,0.575,0.655,8.0,-7.464,1.0,0.0427,0.604,0.000388,0.094,0.703,82.077,4.0,pop-film
+Kabira,"Rekha Bhardwaj, Tochi Raina",BollywoodSad,Yeh Jawaani Hai Deewani,9.4/10,4bD9z9qa4qg9BhryvYWB7c,74.0,223459.0,False,0.59,0.555,2.0,-6.861,1.0,0.0271,0.481,0.0,0.192,0.191,84.027,4.0,indian
+Chal Wahan Jaate Hain,Arijit Singh,BollywoodRomantic,Heropanti,9.3/10,6qElTDh0OatDTUoROu0vup,58.0,326121.0,False,0.51,0.612,7.0,-7.629,0.0,0.0372,0.412,1.58e-05,0.156,0.193,150.041,4.0,pop-film
+Tab Bhi Tu,Rahat Fateh Ali Khan,BollywoodSad,October,9.6/10,7A4FSWQfxmDY2nqLRk4g8f,37.0,326635.0,False,0.264,0.437,11.0,-6.086,0.0,0.0306,0.876,0.0,0.118,0.136,175.633,4.0,singer-songwriter
+Yeh Ladka Hai Allah,"Alka Yadnik, Udit Narayan",BollywoodDance,Kabhi Khushi Kabhie Gham,9.1/10,0IYpKZhCeoXB85BslBg3q5,60.0,327226.0,False,0.645,0.908,11.0,-4.682,0.0,0.0997,0.421,1.6e-06,0.381,0.877,104.233,4.0,pop-film
+Humnava,Papon,BollywoodSad,Hamari Adhuri Kahani,9.4/10,5lLRB1nnTy1p8nFaH1Vdyf,58.0,328854.0,False,0.314,0.478,4.0,-7.201,0.0,0.0412,0.783,2.08e-05,0.147,0.276,199.631,4.0,pop-film
+Galliyan,Ankit Tiwari,BollywoodRomantic,Ek Villain,9.4/10,3ySVdXje5nm31d7vL3jNV3,62.0,340399.0,False,0.552,0.75,10.0,-5.215,0.0,0.039,0.445,7.37e-05,0.291,0.4,89.999,4.0,pop-film
+Soch Na Sake,"Amaal Mallik, Arijit Singh, Tulsi Kumar",BollywoodRomantic,Airlift,9.3/10,6mTvwBzWTGDOVeCNQEqtOE,71.0,281322.0,False,0.505,0.667,9.0,-5.797,1.0,0.0323,0.597,0.0,0.213,0.516,151.728,4.0,pop-film
+Tu Meri,Vishal Dadlani,BollywoodDanceRomantic,Bang bang,9.5/10,2E2G88mTTJjbbmEpqTkbaV,62.0,257089.0,False,0.679,0.687,8.0,-5.522,1.0,0.0294,0.0779,0.0,0.704,0.424,127.961,4.0,hip-hop
+Dekha Hazaro Dafaa,"Arijit Singh, Palak Muchhal",BollywoodRomantic,Rustom,9.6/10,7AV1hh76pC1mg4iSH796Vp,65.0,207751.0,False,0.411,0.277,7.0,-8.844,1.0,0.0305,0.903,0.0,0.209,0.345,143.768,3.0,pop-film
+Kaabil Hoon,"Jubin Nautiyal, Palak Muchhal",BollywoodRomantic,Kaabil,8.8/10,0Bph99neebTJZ6rsIhd0sN,50.0,314062.0,False,0.662,0.873,11.0,-3.927,1.0,0.0489,0.043,1.71e-06,0.338,0.532,89.972,4.0,k-pop
+Manali Trance,"Neha Kakkar, Yo Yo Honey Singh",BollywoodDance,The Shaukeens,9.4/10,3OZr3vo7SmYpn5XqeQEAOM,61.0,203206.0,False,0.614,0.842,6.0,-4.109,1.0,0.0745,0.00814,1.33e-05,0.212,0.915,156.051,4.0,hip-hop
+Daryaa,"Ammy Virk, Shahid Mallya",BollywoodSad,Manmarziyaan,9.6/10,5voGwQrvBz8ZlhU05NZvw4,63.0,261918.0,False,0.567,0.526,8.0,-5.029,1.0,0.0251,0.153,2.34e-06,0.103,0.231,91.999,4.0,pop
+Girl I Need You,"Arijit Singh, Roach Killa",BollywoodRomantic,Baaghi,9.3/10,1XIdLjLOIYCGtobNIXMwYS,56.0,297752.0,False,0.647,0.537,0.0,-7.486,1.0,0.0258,0.368,0.0,0.213,0.185,131.927,4.0,pop-film
+Sanam Teri Kasam,Ankit Tiwari,BollywoodRomantic,Sanam Teri Kasam,9.3/10,1PDREqVNvmphIoNac3Vz8c,62.0,314000.0,False,0.621,0.551,0.0,-6.871,0.0,0.0328,0.289,0.0,0.234,0.229,149.958,4.0,pop-film
+Kisi Din Banoongi Main,"Alka Yagnik, Udit Narayan",BollywoodDance,Raja,8.4/10,3qbSubaQIBgUM13S7kzWOd,45.0,438040.0,False,0.515,0.704,7.0,-9.627,0.0,0.0406,0.747,0.00265,0.349,0.898,89.052,4.0,k-pop
+Laaj Sharam,"Divya Kumar, Enbee, Jasleen Royal",Bollywood,Veere Di Wedding,9.0/10,6qXkYUVsWTNKnrUQHeGgA8,33.0,201332.0,False,0.704,0.789,1.0,-7.473,1.0,0.0622,0.0418,4.68e-05,0.161,0.842,179.977,4.0,folk
+Kun Faya Kun,"A.R. Rahman, Javed Ali, Mohit Chauhan",BollywoodDance,Rockstar,9.4/10,7F8RNvTQlvbeBLeenycvN6,69.0,470500.0,False,0.362,0.378,1.0,-11.008,1.0,0.0329,0.679,0.0,0.091,0.575,87.549,4.0,pop-film
+Balam Pichkari,"Shalmali Kholgade, Vishal Dadlani",BollywoodDance,Yeh Jawaani Hai Deewani,9.1/10,18e3XXYCv4Tx8uUl1mP3CN,64.0,288902.0,False,0.732,0.944,0.0,-4.115,1.0,0.09,0.209,0.0,0.401,0.957,120.02,4.0,indian
+Nagada Sang Dhol,"Osman Mir, Shreya Ghoshal",BollywoodDance,Goliyon Ki Rasleela Ram-leela,9.0/10,5s9Kd33ExIhpe1JJSj5zLZ,61.0,273256.0,False,0.743,0.921,3.0,-5.005,0.0,0.133,0.289,0.0064,0.0402,0.686,113.3,3.0,pop-film
+Ijazat,"Arijit Singh, Meet Bros",BollywoodRomanticSensual,One Night Stand,8.5/10,3JUmNYQyJKeRq2a3RR8K71,62.0,288964.0,False,0.519,0.463,6.0,-8.88,0.0,0.0264,0.327,0.0,0.106,0.224,94.965,4.0,pop-film
+Chikni Chameli,Shreya Ghoshal,BollywoodDance,Agneepath,9.2/10,1vSXwYeKnzsVvekSpqVabx,62.0,301586.0,False,0.693,0.956,1.0,-5.012,0.0,0.071,0.289,0.0,0.294,0.665,90.005,4.0,hip-hop
+Zaroorat,Mustafa Zahid,BollywoodSad,Ek Villain,9.4/10,32U1XMh3DKlm45uvpofhvY,61.0,368852.0,False,0.354,0.712,3.0,-6.109,0.0,0.0589,0.358,4.19e-05,0.274,0.238,93.345,4.0,hip-hop
+Bang Bang,"Benny Dayal, Neeti Mohan",BollywoodDance,Bang bang,9.3/10,7DonyrUlcVcrtk28mqvWNL,61.0,320000.0,False,0.705,0.678,4.0,-8.644,0.0,0.0415,0.0483,7.01e-05,0.496,0.691,120.042,4.0,hip-hop
+Bulleya,Papon,BollywoodRomantic,Sultan,9.4/10,3tgdOveYac7YMEAQD9sGLf,61.0,357067.0,False,0.675,0.579,4.0,-11.976,1.0,0.0308,0.369,3.38e-06,0.118,0.724,97.01,4.0,pop-film
+Barso Re,Shreya Ghoshal,BollywoodDance,Guru,9.3/10,32DWojMZeZebVrfBkhAkKy,57.0,329600.0,False,0.879,0.487,0.0,-9.441,1.0,0.148,0.337,0.000284,0.0706,0.338,116.991,4.0,pop-film
+Manwa Laage,"Arijit Singh, Shreya Ghoshal",BollywoodRomantic,Happy New Year,9.3/10,3H43T5swYywvcdCBFiDgW6,60.0,272082.0,False,0.676,0.671,0.0,-6.271,1.0,0.0526,0.568,0.0,0.0885,0.572,81.046,4.0,pop-film
+Suraj Hua Maddham,"Alka Yagnik, Sonu Nigam",Bollywood,Kabhi Khushi Kabhie Gham,9.2/10,0mWtcNIAL9jITVHl3F2SQF,60.0,427546.0,False,0.633,0.691,5.0,-5.851,1.0,0.0557,0.329,0.000211,0.134,0.57,80.002,4.0,pop-film
+Nazm Nazm,Arko,BollywoodRomantic,Bareilly Ki Barfi,9.6/10,1We89SAonMk70QBbfXERxa,71.0,226941.0,False,0.62,0.627,7.0,-6.187,1.0,0.0307,0.497,0.0,0.133,0.557,82.008,4.0,pop-film
+Teri Ore,"Rahat Fateh Ali Khan, Shreya Ghoshal",BollywoodRomantic,Singh Is Kinng,9.4/10,5aU0fpmu2sdYJVOHVHCz5s,62.0,339644.0,False,0.467,0.791,2.0,-4.678,1.0,0.0948,0.168,0.0,0.253,0.695,83.354,4.0,indian
+Toota Jo Kabhi Tara,"Atif Aslam, Sumedha Karmahe",BollywoodSad,A Flying Jatt,9.3/10,4x723mcckl6ToQHuXPhrIX,61.0,305014.0,False,0.443,0.674,9.0,-6.302,0.0,0.0358,0.424,3.15e-05,0.121,0.219,139.906,4.0,pop-film
+Sunn Raha Hai (Male),Ankit Tiwari,BollywoodSad,Aashqui 2,9.3/10,5PvwPy5eRO8BPwpRzCHK3D,68.0,390222.0,False,0.394,0.641,0.0,-6.493,0.0,0.0312,0.276,0.0,0.0958,0.335,81.932,4.0,pop-film
+Chaar Botal Vodka,Yo Yo Honey Singh,BollywoodDance,Ragini MMS 2,8.8/10,0QHEWicUbdyWuHsMcVd1Ka,59.0,225837.0,False,0.877,0.881,4.0,-3.713,0.0,0.0713,0.421,0.000345,0.12,0.874,123.024,4.0,hip-hop
+Chaar Botal Vodka,Yo Yo Honey Singh,BollywoodDance,Ragini MMS 2,8.8/10,0QHEWicUbdyWuHsMcVd1Ka,59.0,225837.0,False,0.877,0.881,4.0,-3.713,0.0,0.0713,0.421,0.000345,0.12,0.874,123.024,4.0,hip-hop
+Lag Ja Gale,Rahat Fateh Ali Khan,BollywoodRomantic,Bhoomi,9.5/10,0oEcok2v13HYAME0zO4m0c,58.0,225873.0,False,0.402,0.718,9.0,-5.407,1.0,0.045,0.53,0.0,0.454,0.673,84.261,4.0,pop-film
+O O Jaane Jaana,Kamaal khan,BollywoodDance,Pyaar Kiya To Darna Kya,9.3/10,7fl15uWBpbKrzrmEm48ZyP,63.0,345240.0,False,0.781,0.766,7.0,-8.728,1.0,0.0564,0.122,0.000104,0.121,0.798,106.193,4.0,pop-film
+Fevicol Se,"Keerthi Sagathia, Mamta Sharma, Shadab Faridi, Uvie, Wajid",BollywoodDance,Dabangg 2,8.8/10,0wEgK7RKkB1R6sR5Nrwh5g,58.0,289865.0,False,0.752,0.822,5.0,-8.471,0.0,0.102,0.131,0.0,0.27,0.917,119.966,4.0,pop-film
+Saiyaara,"Mohit Chauhan, Tarannum Malik",BollywoodSad,Ek Tha Tiger,9.2/10,1ocYa8PoVd5e2vPn0xHJcA,67.0,252160.0,False,0.659,0.665,8.0,-8.181,0.0,0.0266,0.456,0.000486,0.0898,0.692,93.012,4.0,pop-film
+Tu Jo Mila,K.K.,Bollywood,Bajrangi Bhaijaan,9.4/10,00bOo6r6YhVnxzDu4JhCWX,42.0,257831.0,False,0.473,0.441,10.0,-9.205,1.0,0.0315,0.85,0.000159,0.116,0.265,122.017,4.0,folk
+Baarish (Atif Aslam),Atif Aslam,BollywoodRomantic,Half Girlfriend,9.3/10,16BGhwv8wYXkv2mMJF7ryv,69.0,276380.0,False,0.465,0.769,0.0,-3.209,1.0,0.0325,0.581,0.0,0.108,0.473,87.961,4.0,pop-film
+Kya Khoob Lagti Ho,"Kanchan, Mukesh",BollywoodRomantic,Dharmatma,8.6/10,3h5YZTfJ4BBpvLVHS6lGUl,58.0,239133.0,False,0.429,0.644,6.0,-9.102,1.0,0.0383,0.723,7.17e-05,0.383,0.658,132.216,4.0,pop-film
+Dangal,Daler Mehndi,BollywoodMotivational,Dangal,9.1/10,0dT6g7oqjEqphjXMk8MKHz,57.0,299325.0,False,0.618,0.867,6.0,-5.1,0.0,0.139,0.239,0.0,0.0559,0.665,178.017,4.0,indian
+Jag Ghoomeya (Female),Neha Bhasin,BollywoodRomantic,Sultan,9.1/10,4KCbZcshgibfJSCAkg87Lv,57.0,281991.0,False,0.484,0.565,11.0,-7.954,1.0,0.0347,0.479,2.13e-06,0.105,0.607,82.653,4.0,pop-film
+Tu Hai,"A.R. Rahman, Sanah Moidutty",BollywoodRomantic,Mohenjo Daro,9.4/10,3vjkllvtOIKpVvXSWsu1ta,57.0,238688.0,False,0.499,0.541,11.0,-10.463,1.0,0.0448,0.744,0.00167,0.0579,0.381,81.198,4.0,pop-film
+Maula Mere Maula,Roop Kumar Rathod,BollywoodRomantic,Anwar,9.4/10,4CGBTtlrjZj7ydpV52cgB4,65.0,364329.0,False,0.549,0.737,0.0,-7.865,1.0,0.0386,0.459,0.00844,0.091,0.412,119.963,4.0,pop-film
+Raah Mein Unse Mulaqat,"Alka Yagnik, Kumar Sanu",BollywoodRomantic,Vijaypath,8.7/10,1ZcluxOLEoQEZHp8qsHVe2,58.0,519226.0,False,0.403,0.633,11.0,-8.537,0.0,0.0419,0.366,0.001,0.366,0.722,83.408,4.0,pop-film
+Banjaara,"Mohammed Irfan, Shashaa Tirupati",BollywoodRomantic,Ek Villain,9.5/10,4eFnk661RcdOuH9ajiTO3j,63.0,336567.0,False,0.657,0.489,1.0,-6.829,0.0,0.0306,0.713,0.0,0.124,0.399,116.0,4.0,pop-film
+Radha Kaise Na Jale,"Asha Bhosle, Udit Narayan",BollywoodDanceRomantic,Lagaan,9.2/10,0wnLMEOQlyW3Es1ag0HMVV,59.0,334706.0,False,0.729,0.505,7.0,-9.236,1.0,0.323,0.229,0.0,0.0975,0.723,148.435,3.0,pop-film
+Bewajah,Himesh Reshammiya,BollywoodSad,Sanam Teri Kasam,9.3/10,5GJ3WaxTSlxDY3csctX20H,62.0,308000.0,False,0.544,0.678,4.0,-5.195,1.0,0.0357,0.429,0.0,0.193,0.249,143.956,4.0,pop-film
+Aashiq Banaya Aapne,"Himesh Reshammiya, Shreya Ghoshal",BollywoodSensual,Aashiq Banaya Aapne,8.4/10,61mkuGe4SjLAZ5wg49NWQY,56.0,363560.0,False,0.668,0.719,8.0,-6.897,0.0,0.0898,0.0699,0.0,0.118,0.567,91.962,4.0,pop-film
+Jab Koi Baat Bigad Jaye,"Kumar Sanu, Sadhna Sargam",BollywoodRomantic,Jurm,9.0/10,3xmOPoqoc77SlEIcmhoQK6,57.0,480813.0,False,0.649,0.716,4.0,-8.846,1.0,0.0245,0.172,2.11e-06,0.171,0.808,111.656,4.0,pop-film
+Tera Hone Laga Hoon,"Alisha Chinai, Atif Aslam",BollywoodRomantic,Ajab Prem Ki Ghazab Kahani,9.4/10,0dLbrlAVPPjpPqnYfmJsWk,73.0,299827.0,False,0.684,0.771,8.0,-5.353,1.0,0.0307,0.548,0.0,0.112,0.539,119.982,4.0,pop-film
+Sheila Ki Jawani,"Sunidhi Chauhan, Vishal Dadlani",BollywoodDance,Tees Maar Khan,9.2/10,6VbmeIWTbNHM5uqoW7GTE4,63.0,281707.0,False,0.803,0.859,6.0,-4.405,0.0,0.185,0.305,6.18e-05,0.553,0.631,101.007,4.0,pop-film
+Uff,"Benny Dayal, Harshdeep Kaur",BollywoodDance,Bang bang,9.5/10,27JK4mF2SMhoVyQo6SgeEA,60.0,272112.0,False,0.783,0.671,5.0,-8.572,1.0,0.064,0.294,0.0,0.134,0.651,141.996,4.0,pop-film
+Ghagra,"Rehka Bharadwaj, Vishal Dadlani",BollywoodDance,Yeh Jawaani Hai Deewani,9.2/10,5YY8EsBdUYAg1NJQIvgCEj,60.0,304307.0,False,0.706,0.919,8.0,-5.21,1.0,0.174,0.223,0.0,0.319,0.701,101.94,4.0,indian
+Gazab Ka Hai Din,"Jubin Nautiyal, Prakriti Kakkar",BollywoodRomantic,Dil Juunglee,9.7/10,4byiHL0b9mIoCUCjbjI4eA,62.0,236325.0,False,0.325,0.421,2.0,-8.636,1.0,0.0566,0.661,4.83e-06,0.0825,0.203,170.376,4.0,k-pop
+Tu Jaane Na,Atif Aslam,BollywoodRomantic,Ajab Prem Ki Ghazab Kahani,9.4/10,4iFPsNzNV7V9KJgcOX7TEO,72.0,341933.0,False,0.702,0.86,7.0,-3.969,1.0,0.0345,0.361,1.33e-06,0.133,0.829,120.042,4.0,pop-film
+Badtameez Dil,Benny Dayal,BollywoodDance,Yeh Jawaani Hai Deewani,9.3/10,4eu27jAU2bbnyHUC3G75U8,65.0,252760.0,False,0.806,0.932,2.0,-2.228,0.0,0.0684,0.24,0.0,0.216,0.792,106.021,4.0,indian
+Chand Sifarish,"Kailash Kher, Shaan",BollywoodRomantic,Fanaa,9.2/10,5EYZZvmNAH5VZCwuzYJqoA,72.0,275931.0,False,0.829,0.665,2.0,-8.128,1.0,0.0868,0.242,1.75e-05,0.123,0.861,122.043,4.0,pop-film
+Tere Bin Nahi Laage,Uzair Jaswal,BollywoodRomanticSad,Ek Paheli Leela,9.3/10,3u947zydbp5jVgVNlaRgv4,64.0,222396.0,False,0.294,0.577,6.0,-5.952,1.0,0.0298,0.623,0.0,0.16,0.429,83.171,4.0,pop
+Main Rang Sharbaton Ka,Atif Aslam,BollywoodRomantic,Phata Poster Nikhla Hero,9.4/10,1yYM7dY6wSJFp5qmxPRLu1,68.0,263152.0,False,0.631,0.631,6.0,-6.934,1.0,0.0307,0.693,0.0,0.133,0.697,89.975,4.0,pop-film
+Sooraj Dooba Hai,"Adit Singh Sharma, Arijit Singh",BollywoodDance,Roy,9.3/10,48pyUxg9RYuwie5M9R7qRn,64.0,264854.0,False,0.616,0.75,2.0,-4.629,1.0,0.0594,0.172,0.0,0.137,0.434,128.051,4.0,pop-film
+Aa Re Pritam Pyaare,"Mamta Sharma, Sarosh Sami",BollywoodDance,Rowdy Rathore,9.2/10,3CXHPRFNic9WOsazT4huOJ,58.0,259973.0,False,0.423,0.951,2.0,-1.726,1.0,0.118,0.0204,0.000369,0.331,0.768,78.78,4.0,pop-film
+Jeena Jeena,Atif Aslam,BollywoodRomanticSad,Badlapur,9.3/10,2GXXZFUxYg2LvG8SR0byOE,72.0,228969.0,False,0.682,0.344,5.0,-8.567,1.0,0.0281,0.789,0.0,0.121,0.548,104.984,4.0,pop-film
+Thare Vaaste,Divya Kumar,BollywoodPatriotic,Parmanu The Story of Pokhran,9.6/10,1naD1EkBh1SA0ZMQUBVhfi,37.0,208039.0,False,0.598,0.743,7.0,-7.704,1.0,0.0453,0.589,0.000242,0.0854,0.573,87.017,4.0,folk
+Cutiepie,"Nakash Aziz, Pardeep Singh Sran",BollywoodDance,Ae Dil Hai Mushkil,9.1/10,7hXnhouVPnOnFwCGrQMHvB,59.0,231562.0,False,0.799,0.929,0.0,-3.231,0.0,0.0668,0.253,0.000462,0.24,0.952,127.999,4.0,indian
+Tu Mera Hero,"Mika, Shefali Alvaris",BollywoodDance,Desi Boyz,9.1/10,5f82cj8Bkl0mTsqAZiJkp1,53.0,291841.0,False,0.71,0.907,8.0,-4.274,1.0,0.0817,0.39,4.91e-06,0.685,0.729,131.989,4.0,indian
+Matargashti,Mohit Chauhan,BollywoodDance,Tamasha,9.2/10,5GeBgck1MU2tlIkMpsn8uT,62.0,328052.0,False,0.792,0.63,0.0,-6.741,1.0,0.0682,0.102,0.0,0.0758,0.659,100.022,4.0,pop-film
+Tumhi Ho Bandhu,"Kavita Seth, Neeraj Shridhar",BollywoodDance,Cocktail,9.2/10,7H3mfOvtPNA8YDF3EdKy0L,71.0,283693.0,False,0.715,0.89,11.0,-5.438,0.0,0.051,0.00111,0.000837,0.0297,0.891,134.994,4.0,hip-hop
+Saans,"Mohit Chauhan, Shreya Ghoshal",BollywoodRomantic,Jab Tak Hai Jaan,9.1/10,3X5Jbz7VhZfbPqIRmYIj8c,59.0,326112.0,False,0.543,0.665,9.0,-8.295,1.0,0.0623,0.505,6.41e-06,0.144,0.495,81.97,4.0,pop-film
+Besharmi Ki Height,"Benny Dayal, Shalmali Kholgade",BollywoodDance,Main Tera Hero,9.2/10,1qtl3vB0uqciZ94g3S6TO7,58.0,289353.0,False,0.708,0.946,7.0,-4.519,1.0,0.0434,0.128,0.0,0.559,0.477,130.99,4.0,pop-film
+Mere Rashke Qamar,Tulsi Kumar,BollywoodDanceSad,Baadshaho,9.1/10,4sNiMTu47WkUgW87qeUlWF,65.0,220382.0,False,0.718,0.83,4.0,-5.488,0.0,0.0505,0.404,2.5e-05,0.124,0.771,105.012,4.0,folk
+Besabriyaan,Armaan Malik,Bollywood,M.S. Dhoni,9.5/10,0pWcUM0z72DhTW7j0fa0QM,60.0,255738.0,False,0.338,0.459,2.0,-8.827,1.0,0.027,0.533,1.33e-05,0.22,0.32,81.203,4.0,pop-film
+Tu Hai Ki Nahin,Ankit Tiwari,BollywoodSad,Roy,9.4/10,4brSaQIT3bnnE41D042fgL,62.0,333922.0,False,0.535,0.754,10.0,-4.77,0.0,0.0562,0.458,1.6e-06,0.302,0.435,143.862,4.0,pop-film
+Itni Si Baat Hai,"Antara Mitra, Arijit Singh",BollywoodRomantic,Azhar,9.5/10,3P167vmmGRGKHoy7uDugvy,60.0,294846.0,False,0.56,0.768,2.0,-4.77,1.0,0.0655,0.494,0.0,0.0844,0.289,155.765,4.0,indian
+Sab Tera,"Armaan Malik, Shraddha Kapoor",BollywoodRomantic,Baaghi,9.3/10,5uUEytfFSWfTzu5EqZxQju,56.0,228116.0,False,0.505,0.642,7.0,-5.864,1.0,0.0339,0.643,0.0,0.151,0.427,159.775,4.0,pop-film
+Sau Tarah Ke,"Amit Mishra, Jonita Gandhi",BollywoodDance,Dishoom,9.3/10,54SQet8YMttOgTqDNGcGpe,57.0,238994.0,False,0.702,0.773,11.0,-4.79,1.0,0.0618,0.0469,0.0,0.171,0.719,133.888,4.0,indian
+Ya Ali,Zubeen Garg,BollywoodSad,Gangster,9.2/10,5HCrm5tm2Lrvc18TFt4dCJ,61.0,295800.0,False,0.626,0.774,4.0,-11.298,0.0,0.0473,0.185,0.0,0.117,0.782,123.006,4.0,pop-film
+Jab Haal E Dil Tumse Kehne Ko,Alka Yagnik,BollywoodDance,Salaami,8.7/10,0ahlrrx3m2c7ITOgeXjTIW,48.0,291240.0,False,0.569,0.609,2.0,-10.547,0.0,0.0307,0.611,0.000166,0.351,0.816,95.184,4.0,k-pop
+Kahin Pyaar Na Ho Jaye,"Alka Yagnik, Kumar Sanu",BollywoodRomantic,Kahin Pyaar Na Ho Jaye,8.4/10,6yN6AP2qkoGIjhF3VzUOkO,44.0,318546.0,False,0.622,0.748,1.0,-7.73,1.0,0.0437,0.161,0.0,0.1,0.725,128.844,4.0,k-pop
+Maahi Ve,"Sadhana Sargam, Shankar Mahadevan, Sonu Nigam, Udit Narayan",BollywoodDance,Kal Ho Naa Ho,9.5/10,7Czm0vv2sYL5z4P51KY66e,63.0,366853.0,False,0.815,0.833,7.0,-6.117,0.0,0.0769,0.0297,2e-05,0.33,0.563,99.989,4.0,pop-film
+Tere Mere,Armaan Malik,BollywoodSad,Chef,9.7/10,4lBO4Q7Pa816Mk3ptYcYUz,58.0,343544.0,False,0.373,0.672,4.0,-5.797,1.0,0.0326,0.154,4.28e-05,0.321,0.47,84.503,4.0,pop-film
+Allah Maaf Kare,"Shilpa Rao, Sonu Nigam",BollywoodDanceRomantic,Desi Boyz,9.3/10,68RveqIjrkOeBbEGL67GgA,60.0,230164.0,False,0.664,0.792,6.0,-5.294,1.0,0.0283,0.184,0.000417,0.106,0.86,139.961,4.0,indian
+Dum Dum,"Benny Dayal, Himani Kapoor",BollywoodDance,Band Baaja Baaraat,9.3/10,788Lp6lHrCrxJAZvS2l9YZ,50.0,310987.0,False,0.748,0.812,0.0,-7.938,1.0,0.0471,0.0634,0.00146,0.114,0.906,99.994,4.0,folk
+Pee Loon,Mohit Chauhan,BollywoodRomance,Once Upon A Time In Mumbai,9.3/10,52itZ0w0CydihB2JCZEIft,69.0,285686.0,False,0.656,0.721,8.0,-5.064,1.0,0.0364,0.277,0.000139,0.188,0.883,83.95,4.0,indian
+Jhak Maar Ke,"Harshdeep Kaur, Neeraj Shridhar",BollywoodDance,Desi Boyz,9.3/10,7pTYN6Gxy3MOibdXmkzc5V,62.0,233302.0,False,0.8,0.904,3.0,-5.101,1.0,0.0628,0.238,3.34e-06,0.107,0.714,95.04,4.0,indian
+Party On My Mind,"K.K., Shefali Alvares, Yo Yo Honey Singh",BollywoodDance,Race 2,9.3/10,5Rn1DPzSzUktbhuNDDJocS,61.0,222133.0,False,0.715,0.864,11.0,-5.013,0.0,0.0751,0.0188,0.0,0.719,0.57,122.016,4.0,pop-film
+Kajra Re,"Alisha Chinai, Javed Ali, Shankar Mahadevan",BollywoodDance,Bunty Aur Babli,9.2/10,72HdutlIHBZJ7WT1xVAAZT,59.0,482586.0,False,0.484,0.898,0.0,-4.132,1.0,0.164,0.365,0.0,0.091,0.68,91.975,4.0,classical
+Likhe Jo Khat Tujhe,Mohammed Rafi,BollywoodDance,Kanyadaan,9.2/10,0es02Rp0p0WpC4WRBDtM8P,59.0,273533.0,False,0.375,0.449,11.0,-13.439,0.0,0.0337,0.89,0.139,0.326,0.744,106.603,4.0,pop-film
+Aakhon Aakhon,Yo Yo Honey Singh,BollywoodDance,Bhaag Johnny,9.4/10,78PDj0uocOvtSJCdOt65qy,59.0,244831.0,False,0.746,0.988,10.0,-4.565,0.0,0.0637,0.29,0.00218,0.131,0.61,130.042,4.0,hip-hop
+Kabhi Alvida Naa Kehna Title Track,"Alka Yagnik, Sonu Nigam",BollywoodRomanticSad,Kabhi Alvida Naa Kehna,9.4/10,4uXShFWajd1PTQzlW3P4jj,58.0,483920.0,False,0.365,0.407,5.0,-10.352,1.0,0.0424,0.752,0.00129,0.212,0.464,149.161,4.0,pop-film
+Mitwa,"Caralisa Monteiro, Shafqat Amanat Ali, Shankar Ehsaan Loy, Shankar Mahadevan",BollywoodDance,Kabhi Alvida Naa Kehna,9.5/10,4BTPzhEsyW3blWcxcuhLM0,66.0,382973.0,False,0.63,0.63,4.0,-7.525,1.0,0.0364,0.295,1.26e-05,0.0934,0.517,107.103,4.0,pop-film
+Zindagi Kuch Toh Bata,Jubin Nautiyal,Bollywood,Bajrangi Bhaijaan,9.4/10,6TGX01ExmdHyOG72fqUU3Q,64.0,258877.0,False,0.528,0.615,5.0,-7.118,1.0,0.0372,0.491,0.000111,0.104,0.225,123.988,4.0,k-pop
+Haareya,Arijit Singh,BollywoodRomantic,Meri Pyaari Bindu,9.6/10,1VvGJIAjhGdB7InVP9NA7V,58.0,214735.0,False,0.675,0.392,4.0,-10.11,0.0,0.037,0.773,0.0,0.109,0.534,123.935,4.0,hip-hop
+Sadi Gali,Lehmber Hussainpuri,BollywoodDance,Tanu Weds Manu,9.0/10,1tEto4JrqNmBZFH5uAiYqb,64.0,264900.0,False,0.726,0.994,5.0,-2.433,0.0,0.0543,0.021,0.0108,0.222,0.779,129.989,4.0,hip-hop
+Challa,Rabbi Shergill,BollywoodDance,Jab Tak Hai Jaan,9.4/10,6wXPV6dNRAhFavrRaCdMXT,59.0,320417.0,False,0.776,0.795,0.0,-5.454,1.0,0.0485,0.121,0.0,0.138,0.569,117.989,4.0,pop-film
+Tu Pyar Hai Kisi Aur Ka,"Anuradha Paudwal, Kumar Sanu",BollywoodSad,Dil Hai Ke Manta Nahin,9.1/10,5jib3JBR209gQizgISFbrH,47.0,412493.0,False,0.524,0.636,7.0,-9.517,0.0,0.0375,0.831,0.00167,0.104,0.623,99.68,4.0,k-pop
+Ishq Bulaava,Sanam Puri,BollywoodRomantic,Hasee Toh Phasee,9.8/10,1fkjRQA8wXPPyxqYLbxuqy,66.0,303640.0,False,0.579,0.713,7.0,-7.334,1.0,0.0318,0.617,3.33e-05,0.118,0.635,159.915,3.0,pop-film
+Thug Le,"Sweta Pandit, Vishal Dadlani",BollywoodDance,Ladies Vs Ricky Bahl,9.4/10,1opxtm6zIv7IF19S0eCtvV,56.0,218932.0,False,0.768,0.788,1.0,-5.514,1.0,0.0687,0.0992,2.94e-05,0.103,0.931,112.988,4.0,folk
+Hum Mar Jayenge,"Arijit Singh, Tulsi Kumar",BollywoodSad,Aashiqui 2,9.2/10,55eUtE9v3uatR0y0NijM6N,60.0,306511.0,False,0.568,0.508,9.0,-7.553,1.0,0.0333,0.737,0.0,0.103,0.685,86.03,4.0,pop-film
+Pehli Nazar Mein,Atif Aslam,BollywoodRomantic,Race,9.5/10,17opN752ZQpNuoptelsNQ1,69.0,312892.0,False,0.488,0.57,9.0,-5.602,1.0,0.0775,0.251,0.0,0.107,0.668,169.702,4.0,pop-film
+Dil Laga Na,"Jolly Mukherjee, Mahalaxmi Iyer, Soham Chakrabarthy, Sukhbir, Suzanne D'Mello",BollywoodDance,Dhoom 2,9.2/10,3LdZ1fFzohRUbcNI9sa8jV,47.0,304770.0,False,0.782,0.953,7.0,-5.442,1.0,0.162,0.161,1.97e-06,0.0491,0.477,101.997,4.0,indian
+Asalaam-E-Ishqum,"Bappi Lahiri, Neha Bhasin",BollywoodDance,Gunday,9.3/10,7gw6rSstVq9CmuQAaZhWm8,56.0,278987.0,False,0.765,0.908,6.0,-5.043,0.0,0.052,0.0605,3.23e-06,0.233,0.891,106.993,4.0,pop-film
+Nadaan Parindey,A.R. Rahman,BollywoodSad,Rockstar,9.5/10,6Z394Nd4gW6Ts9hmu3NUjx,60.0,384000.0,False,0.507,0.741,6.0,-7.456,0.0,0.0535,0.414,3.95e-06,0.107,0.492,132.903,4.0,pop-film
+You Are My Soniya,"Alka Yagnik, Sonu Nigam",BollywoodDance,Kabhi Khushi Kabhie Gham,9.4/10,6SDH3mp9sQCNJDfDDpQTTo,59.0,343613.0,False,0.853,0.784,8.0,-6.08,1.0,0.0621,0.29,0.0,0.0589,0.785,106.045,4.0,pop-film
+Aaja Nachle,Sunidhi Chauhan,BollywoodDance,Aaja Nachle,9.1/10,2Bn2JQAGZzxe09jFzm1SqJ,55.0,305162.0,False,0.771,0.878,3.0,-6.879,0.0,0.177,0.417,6.32e-05,0.332,0.84,120.003,4.0,folk
+Piya O Re Piya,"Atif Aslam, Shreya Ghoshal",BollywoodRomantic,Tere Naal Love Ho Gaya,9.6/10,5a11x5PUFvJEadMRqtNtTr,66.0,292746.0,False,0.442,0.574,2.0,-6.394,1.0,0.0828,0.273,0.0,0.094,0.308,167.857,4.0,pop-film
+Peh Gaya Khalara,"Akanksha Bhandari, Akasa Singh, Divya Kumar, Jasleen Royal",BollywoodDance,Fukrey Returns,9.4/10,6e1zLLNejXXeixGi156Lqc,44.0,179957.0,False,0.813,0.795,9.0,-4.984,1.0,0.0477,0.538,2.19e-06,0.0632,0.879,131.916,4.0,folk
+Malang,"Shilpa Rao, Siddharth Mahadevan",BollywoodDance,Dhoom 3,9.1/10,65bMbbRjIlGyJBgQRi6Qvv,56.0,273737.0,False,0.514,0.873,4.0,-7.76,0.0,0.139,0.172,0.0,0.482,0.583,173.03,4.0,indian
+Kuch Kuch Hota Hai,"Alka Yagnik, Udit Narayan",BollywoodRomantic,Kuch Kuch Hota Hai,9.2/10,4RixtPhUXlci9ad4qIMj23,64.0,297866.0,False,0.547,0.554,7.0,-11.165,1.0,0.0374,0.602,0.000155,0.0735,0.848,91.386,4.0,pop-film
+Tay Hai,Ankit Tiwari,BollywoodSad,Rustom,9.6/10,7cLL8r2zejJqJJrpkybCiM,56.0,227840.0,False,0.398,0.292,0.0,-12.256,1.0,0.041,0.898,1.49e-05,0.112,0.154,127.339,4.0,pop-film
+Darasal,Atif Aslam,BollywoodRomantic,Raabta,9.6/10,3OZLwCFeWOCFHTlIIrwzmO,63.0,274354.0,False,0.705,0.422,0.0,-7.375,1.0,0.0299,0.793,0.0,0.0895,0.484,117.949,4.0,indian
+Mauja Hi Mauja,Mika Singh,BollywoodDance,Jab We Met,9.3/10,2iXVckhPy7tP0wV9DvlrjZ,61.0,245099.0,False,0.738,0.873,2.0,-5.659,1.0,0.107,0.075,0.0294,0.225,0.484,104.982,4.0,indian
+Dhokha Dhadi,Arijit Singh,BollywoodRomantic,R... Rajkumar,9.3/10,2lALqW28yjkmb6LCBBUc7j,58.0,249730.0,False,0.595,0.688,2.0,-6.391,1.0,0.0386,0.516,0.0,0.0842,0.866,91.979,4.0,pop-film
+Dhoom Machale Dhoom,Aditi Singh Sharma,BollywoodDance,Dhoom 3,9.3/10,1OBOW5jFnqpieVQFsxu2P9,51.0,235624.0,False,0.7,0.899,1.0,-8.262,1.0,0.117,0.096,1.38e-05,0.327,0.674,109.994,4.0,indian
+Jhalak Dikhla Ja,Himesh Reshammiya,BollywoodDance,Aksar,8.9/10,43SKg10CCeaoyr7XSKfpTR,59.0,317560.0,False,0.688,0.737,2.0,-10.051,1.0,0.0443,0.015,0.00025,0.0599,0.635,110.969,4.0,pop-film
+Dilli Wali Girlfriend,"Arijit Singh, Sunidhi Chauhan",BollywoodDance,Yeh Jawaani Hai Deewani,9.2/10,3W1XPf7mvuQcWQB7U7MbTM,63.0,260552.0,False,0.687,0.941,6.0,-5.23,0.0,0.0583,0.0811,2.93e-06,0.0697,0.909,138.048,4.0,indian
+Raabta,"Arijit Singh, Hamsika, Joi",BollywoodRomantic,Agent Vinod,9.5/10,6BQWmYuo5aO5och7iUg6Oj,45.0,287651.0,False,0.685,0.41,4.0,-6.725,1.0,0.0273,0.87,0.0,0.124,0.601,110.965,4.0,indian
+Vele,"Shekhar Ravjiani, Vishal Dadlani",BollywoodDance,Student of the Year,9.5/10,31phvnfUfwzi0nf3dO814j,61.0,230546.0,False,0.833,0.754,2.0,-7.555,1.0,0.0513,0.0166,0.0,0.246,0.65,108.001,4.0,pop-film
+Kisi Ki Muskurahaton Se,Mukesh,BollywoodDance,Anari,9.6/10,7rkkhMxGDlfpHtV9Y9bKsC,57.0,269333.0,False,0.394,0.303,0.0,-13.401,0.0,0.049,0.748,2.02e-05,0.0656,0.837,207.348,4.0,pop-film
+Bawara Mann,"Jubin Nautiyal, Neeti Mohan",BollywoodRomantic,Jolly LLB 2,9.3/10,43wLf5iwEFm65mp6K06kVy,51.0,216073.0,False,0.474,0.454,8.0,-8.334,1.0,0.0259,0.678,0.00175,0.313,0.338,85.046,4.0,k-pop
+Tere Bina (Guru),"A.R. Rahman, Chinmaye, Murtuza Khan, Qadir Khan",BollywoodDance,Guru,9.6/10,4FeczSomVWVyU4FW7xDeAI,66.0,309640.0,False,0.744,0.7,2.0,-7.663,1.0,0.0375,0.278,0.000155,0.068,0.867,144.033,4.0,pop-film
+Deewangi Deewangi,"Rahul Saxena, Shaan, Shreya Ghoshal, Sunidhi Chauhan, Udit Narayan",BollywoodDance,Om Shanti Om,9.3/10,7emLx4rVwr0tPyjktu7A7U,59.0,352388.0,False,0.725,0.918,9.0,-4.875,1.0,0.0447,0.0289,5.13e-06,0.602,0.927,107.975,4.0,pop-film
+Tareefan Remix,Badshah,BollywoodDance,Veere Di Wedding,9.3/10,5QyOjKJhR1iyF0DHQM2IvW,67.0,186122.0,False,0.829,0.654,5.0,-6.26,0.0,0.0685,0.0942,5.01e-06,0.2,0.335,98.012,4.0,pop
+Samjhawan,"Arijit Singh, Shreya Ghoshal",BollywoodSad,Humpty Sharma Ki Dulhania,9.4/10,4LO5DjN6Tp3UkUvgESuy2t,65.0,269184.0,False,0.65,0.482,4.0,-8.667,1.0,0.0281,0.293,0.0,0.0811,0.517,106.994,4.0,pop
+Bam Lahiri,Kailash Kher,BollywoodDance,Shor in the City,9.3/10,6pf5fo5TRyimTOKSTZIP2t,44.0,316986.0,False,0.825,0.763,6.0,-7.916,1.0,0.0742,0.291,1.73e-05,0.58,0.766,119.98,4.0,folk
+Manchala,"Nupur Pant, Shafqat Amanat Ali",BollywoodSad,Hasee Toh Phasee,9.6/10,3zAXHUL5YcYOA41rruvjy4,60.0,227506.0,False,0.365,0.649,11.0,-5.295,0.0,0.0408,0.151,0.0,0.121,0.453,78.398,4.0,pop-film
+Lukka Chuppi,"A.R. Rahman, Lata Mangeshkar",BollywoodSad,Rang De Basanti,9.7/10,500H9ENeR5AYbKU1ScK6ME,58.0,396506.0,False,0.601,0.441,4.0,-8.946,1.0,0.0285,0.645,1.08e-06,0.0986,0.202,103.862,4.0,pop-film
+Khuda Jaane,"K.K., Shilpa Rao",BollywoodRomantic,Bachna Ae Haseeno,9.4/10,0gPgdRfB4jdGrlyXS0Vx78,72.0,333583.0,False,0.382,0.632,8.0,-6.393,1.0,0.0411,0.391,0.000486,0.0922,0.716,78.936,4.0,pop-film
+Character Dheela,"Amrita Kak, Neeraj Shridhar",BollywoodDance,Ready,9.3/10,1r4oikmMdZZiGHkPA4hSoe,58.0,226300.0,False,0.783,0.889,1.0,-2.691,0.0,0.0598,0.108,3.06e-05,0.333,0.851,111.983,4.0,indian
+Saadda Haq,Mohit Chauhan,BollywoodDance,Rockstar,9.4/10,7k3jpyYPnVnbO0p7iejWxL,56.0,362662.0,False,0.554,0.882,6.0,-5.018,0.0,0.0488,0.091,2.8e-06,0.368,0.627,96.958,4.0,pop-film
+Ilahi,Arijit Singh,BollywoodDance,Yeh Jawaani Hai Deewani,9.5/10,5cgKosPPj5Cs9a2JQufUc1,68.0,228982.0,False,0.593,0.967,9.0,-5.767,1.0,0.0907,0.166,2.54e-05,0.105,0.452,131.988,4.0,indian
+Phir Le Aya Dil,Shafqat Amanat Ali,BollywoodSad,Barfi,9.7/10,7fpWJr5shT90KiCHXKHxch,61.0,305613.0,False,0.237,0.543,7.0,-8.921,1.0,0.0372,0.838,3.86e-06,0.0961,0.316,73.896,4.0,indian
+Main Yahaan Hoon,Udit Narayan,BollywoodDance,Veer Zaara,9.4/10,3OAFzjwWionh8OfM4kgf2R,66.0,295157.0,False,0.484,0.788,4.0,-7.625,0.0,0.0565,0.69,0.0132,0.0939,0.741,171.973,4.0,indian
+Khol De Par,Arijit Singh,Bollywood,Hichki,9.3/10,3FvAIrl7mosCrq0oR0t2CH,36.0,193178.0,False,0.771,0.448,9.0,-10.965,1.0,0.0306,0.516,0.000423,0.112,0.439,110.0,4.0,singer-songwriter
+Humko Humise Chura Lo,"Lata Mangeshkar, Udit Narayan",BollywoodRomantic,Mohabbatein,9.1/10,4T3VAoUDvCJkX5OSYXnng0,58.0,473025.0,False,0.548,0.506,6.0,-13.684,0.0,0.0495,0.492,0.000442,0.189,0.641,85.628,4.0,pop-film
+Be Intehaan,"Atif Aslam, Sunidhi Chauhan",BollywoodRomantic,Race 2,9.4/10,6g0HHWLJwfe2PlbgHi8pBj,63.0,290867.0,False,0.56,0.696,7.0,-5.583,1.0,0.0473,0.535,0.0,0.325,0.39,128.849,4.0,pop-film
+Subhanallah,"Shilpa Rao, Sreerama Chandra Mynampati",BollywoodRomantic,Yeh Jawaani Hai Deewani,9.5/10,0GQngE2rOYvlKwEQjTAsP8,72.0,249707.0,False,0.302,0.493,9.0,-5.038,1.0,0.0451,0.455,0.0,0.134,0.457,88.904,4.0,indian
+Dholna,"Lata Mangeshkar, Udit Narayan",BollywoodRomantic,Dil To Pagal Hai,9.1/10,6O8ZM3IKYcSBzpnuxpCAQr,57.0,318432.0,False,0.684,0.52,7.0,-10.793,1.0,0.0339,0.369,3.99e-05,0.724,0.907,92.995,4.0,pop-film
+Lakshya  Title Track,Shankar Mahadevan,BollywoodMotivationalPatriotic,Lakshya,9.6/10,7o1yzUVkQt2Gto5yYvzo2T,57.0,375706.0,False,0.64,0.743,5.0,-6.612,1.0,0.0524,0.0616,2.01e-05,0.25,0.727,94.972,4.0,pop-film
+Chak Lein De,Kailash Kher,BollywoodMotivational,Chandni Chowk To China,9.3/10,7FROOyFNVDaTbnnBcghUXL,50.0,262687.0,False,0.709,0.779,8.0,-8.187,1.0,0.041,0.334,0.000266,0.387,0.611,129.022,4.0,folk
+Toh Dishoom,"Raftaar, Shahid Mallya",BollywoodDance,Dishoom,9.4/10,2dZyFNtUz3IIBzUZmSu5z8,49.0,244778.0,False,0.501,0.838,2.0,-4.583,1.0,0.151,0.127,0.0,0.292,0.513,166.054,4.0,indian
+Ek Pal Ka Jeena,Lucky Ali,BollywoodDance,Kaho Naa.... Pyaar Hai,9.2/10,5iwPZEPu8bxy1fAWnhYT7J,56.0,397426.0,False,0.676,0.799,6.0,-9.493,0.0,0.0474,0.0497,3.99e-05,0.0372,0.835,103.98,4.0,pop-film
+Jal Rahin Hain,Kailash Kher,Bollywood,Bahubali - The Beginning,8.9/10,2p2S8TcwaKkzOwZpRUnYhS,46.0,200000.0,False,0.442,0.627,10.0,-13.862,0.0,0.209,0.793,0.00324,0.145,0.691,152.984,3.0,folk
+Bheegi Si Bhaagi Si,Mohit Chauhan,BollywoodRomance,Raajneeti,9.6/10,665b3Nss3OQmhTUdB5hBXw,60.0,278093.0,False,0.564,0.867,8.0,-6.21,1.0,0.121,0.361,0.0,0.262,0.815,88.919,4.0,indian
+Crazy Kiya Re,Sunidhi Chauhan,BollywoodDance,Dhoom 2,9.3/10,0se928CIhZPlfVGi3A6zrx,57.0,294504.0,False,0.759,0.938,11.0,-5.387,1.0,0.123,0.143,3.97e-06,0.402,0.81,92.017,4.0,indian
+Abhi Abhi,K.K.,BollywoodRomanticSad,Jism 2,8.7/10,1tKhy83q8OsdcpZaX9N4Z2,56.0,342668.0,False,0.566,0.634,2.0,-5.551,1.0,0.0443,0.145,0.000716,0.0814,0.36,143.89,4.0,pop-film
+Bahara,"Shreya Ghoshal, Sona Mohapatra",BollywoodRomantic,I Hate Luv Storys,9.6/10,1gwO79MdYdumgIjxq8eCxB,64.0,325706.0,False,0.595,0.739,5.0,-6.733,1.0,0.0359,0.0716,6.98e-06,0.134,0.722,87.834,4.0,pop-film
+Dekh Lena,"Arijit Singh, Tulsi Kumar",BollywoodRomantic,Tum Bin 2,9.3/10,4K7l6gzsSPKkB3mzokEDKQ,56.0,281525.0,False,0.566,0.597,0.0,-7.889,1.0,0.0407,0.809,0.0117,0.297,0.654,151.872,4.0,pop-film
+Dheere Dheere Se Meri Zindagi Mein Aana,"Anuradha Paudwal, Kumar Sanu",Bollywood,Aashiqui,8.9/10,3xGwSN1dDdpN2s8oP8DRrC,58.0,329640.0,False,0.477,0.636,8.0,-8.334,0.0,0.0356,0.865,0.00226,0.208,0.707,84.547,4.0,k-pop
+Salaam E Ishq,"Kunal Ganjawala, Sadhana Sargam, Shankar, Shreya Ghosal, Sonu Nigam",BollywoodDance,Salaam-E-Ishq,9.5/10,3oIWJujQwLjGBG8kZGnJkg,57.0,424573.0,False,0.765,0.796,8.0,-7.095,1.0,0.0537,0.0362,5.12e-05,0.249,0.76,103.033,4.0,pop-film
+Sukoon Mila,Arijit Singh,BollywoodRomantic,Mary Kom,9.6/10,4nydCE0L7G13XLKPzvLlNs,65.0,200437.0,False,0.634,0.378,9.0,-8.367,1.0,0.0295,0.566,0.0,0.0919,0.527,123.949,4.0,pop-film
+Dil To Pagal Hai,"Lata Mangeshkar, Udit Narayan",BollywoodRomantic,Dil To Pagal Hai,8.7/10,5itw0WzsobhLXyxUuAj8OQ,58.0,336117.0,False,0.752,0.67,6.0,-10.641,0.0,0.0465,0.306,0.000528,0.729,0.748,110.696,4.0,pop-film
+Tujh Mein Rab Dikhta Hai,Roop Kumar Rathod,BollywoodRomantic,Rab Ne Bana Di Jodi,9.3/10,2LcXJP95e4HKydTZ2mYfrx,71.0,281573.0,False,0.56,0.604,8.0,-8.732,1.0,0.0866,0.315,1.12e-06,0.176,0.75,84.784,4.0,pop-film
+Main Agar,Atif Aslam,BollywoodRomantic,Tubelight,9.6/10,45IVxWsY3y0wLLk77bZWlA,54.0,279500.0,False,0.589,0.811,1.0,-5.052,0.0,0.0429,0.473,0.0,0.114,0.166,119.969,4.0,indian
+Kyon,"Papon, Sunidhi Chauhan",BollywoodRomantic,Barfi,9.6/10,1sYC1fG7s4p0pTykrJqmgW,59.0,266053.0,False,0.726,0.664,2.0,-6.674,1.0,0.0331,0.636,0.0,0.0964,0.831,121.922,4.0,indian
+Daayre,Arijit Singh,BollywoodRomantic,Dilwale,9.5/10,0OQzbOu5JGo2LgtwJI04zO,56.0,290548.0,False,0.536,0.706,2.0,-5.897,1.0,0.0274,0.5,0.00597,0.112,0.442,113.972,4.0,indian
+Aisa Des Hai Mera,"Gurdas Maan, Lata Mangeshkar, Preetha Mazumdar, Udit Narayan",BollywoodPatriotic,Veer Zaara,9.0/10,4M7pu2MwyGysZM4deGXueq,51.0,427781.0,False,0.563,0.803,5.0,-6.651,0.0,0.117,0.589,0.0,0.0735,0.792,82.909,4.0,indian
+Dhal Jaun Main,"Aakanksha Sharma, Jubin Nautiyal",BollywoodRomanticSad,Rustom,9.6/10,2sSqbdYfjFV9H01FjlqGQK,46.0,289044.0,False,0.629,0.485,2.0,-6.695,0.0,0.0241,0.76,1.34e-06,0.0976,0.303,95.95,4.0,k-pop
+Halkat Jawani,Sunidhi Chauhan,BollywoodDance,Heroine,9.3/10,2h1d6XPdBms5i7YwyfOO7q,51.0,238426.0,False,0.709,0.812,6.0,-2.497,0.0,0.119,0.108,2.11e-06,0.465,0.908,131.984,4.0,folk
+Naina,"Armaan Malik, Sona Mohapatra",BollywoodRomanticSad,Khoobsurat,9.6/10,3SHopOL3KEJ8PFl3vJdfmF,63.0,225568.0,False,0.495,0.556,3.0,-7.49,1.0,0.041,0.638,0.0,0.123,0.366,159.996,4.0,pop-film
+Naina,"Armaan Malik, Sona Mohapatra",BollywoodSad,Khoobsurat,9.6/10,3SHopOL3KEJ8PFl3vJdfmF,63.0,225568.0,False,0.495,0.556,3.0,-7.49,1.0,0.041,0.638,0.0,0.123,0.366,159.996,4.0,pop-film
+Humko Humise Chura Lo,"Lata Mangeshkar, Udit Narayan",BollywoodRomantic,Mohabbatein,9.0/10,4T3VAoUDvCJkX5OSYXnng0,58.0,473025.0,False,0.548,0.506,6.0,-13.684,0.0,0.0495,0.492,0.000442,0.189,0.641,85.628,4.0,pop-film
+Make Some Noise For The Desi Boyz,"Bob, K.K.",BollywoodDance,Desi Boyz,9.3/10,71s7tZo8OGlN3VXyURWLUr,65.0,244067.0,False,0.692,0.954,2.0,-3.93,0.0,0.0915,0.0188,0.0,0.151,0.89,141.98,4.0,indian
+Dhoom Machale,Sunidhi Chauhan,BollywoodDanceRomantic,Dhoom,9.0/10,2cYVtBHkrkk7F2qU2Y7Fn0,48.0,375118.0,False,0.778,0.918,11.0,-5.023,0.0,0.12,0.055,0.000319,0.348,0.487,101.44,4.0,indian
+Tum Ko Dekha To Yeh Khayal Aya,"Chitra Singh, Jagjit Singh",BollywoodRomantic,Saath Saath,9.2/10,66KBRmenGEJkTKtbTWl7tS,57.0,291066.0,False,0.354,0.272,2.0,-13.642,1.0,0.0293,0.907,0.615,0.0848,0.262,90.566,4.0,pop-film
+Tadap Tadap,"Dominique, K.K.",BollywoodSad,Hum Dil De Chuke Sanam,8.9/10,6n6hEYHXBzWfdSzBX20ZRw,56.0,397773.0,False,0.468,0.462,2.0,-10.661,1.0,0.127,0.514,4.14e-06,0.162,0.161,160.307,3.0,pop-film
+Sapna Jahan,"Neeti Mohan, Sonu Nigam",BollywoodSad,Brothers,9.7/10,6uQkoo1UGWThtEpNEYc6Ga,61.0,341780.0,False,0.471,0.329,0.0,-11.958,0.0,0.0312,0.78,0.0021,0.117,0.144,126.107,4.0,pop-film
+Twist,Neeraj Shridhar,BollywoodDance,Love Aj Kal,9.2/10,7gl8XJ8EmiObfSFppTATt6,58.0,299440.0,False,0.719,0.945,7.0,-4.977,1.0,0.136,0.033,7.26e-05,0.0857,0.748,109.014,4.0,hip-hop
+Tere Naina,"Shafqat Amanat Ali, Shankar Ehsaan Loy",BollywoodRomantic,My Name is Khan,9.6/10,3hoXhwP0ub9LdSJV4olDIc,62.0,278546.0,False,0.522,0.74,0.0,-7.018,1.0,0.0465,0.558,0.0,0.144,0.732,92.618,4.0,pop-film
+Gajanana,"Shreyas Puranik, Sukhwinder Singh",BollywoodDevotional,Bajirao Mastani,9.3/10,58pYOqfeO87Uk8zPHuOGBu,57.0,213707.0,False,0.42,0.872,4.0,-2.221,0.0,0.0397,0.243,0.0,0.346,0.397,108.006,4.0,hip-hop
+Tum Mile,Neeraj Shridhar,BollywoodRomantic,Tum Mile,9.5/10,1EjxJHY9A6LMOlvyZdwDly,66.0,343786.0,False,0.738,0.798,0.0,-6.663,1.0,0.0334,0.32,5.15e-06,0.31,0.793,123.01,4.0,indian
+Meri Khamoshi Hai,Ishan Mitra,BollywoodSad,Pari,9.6/10,0Qs67RelQ1FHAPkVBUoTDu,49.0,318511.0,False,0.535,0.285,4.0,-14.143,1.0,0.0307,0.836,0.00572,0.118,0.206,92.033,4.0,indian
+Tu Hi Haqeeqat,"Irshan Ashraf, Javed Ali, Shadaab Faridi",BollywoodRomantic,Tum Mile,9.5/10,3OLFqbd9ZeVjaUKTiaLsD6,65.0,302026.0,False,0.705,0.744,4.0,-5.416,0.0,0.0341,0.582,0.0,0.2,0.706,115.959,4.0,indian
+Aaya Tere Dar Par,"Ahmed Hussain, Javed Hussain, Mohd Vakil, Mohd. Hussain",BollywoodDevotional,Veer Zaara,9.3/10,7d5Sk1Omu1qfyOPnlPO9d1,49.0,471013.0,False,0.37,0.909,10.0,-5.688,1.0,0.0907,0.252,0.0,0.133,0.706,117.51,4.0,indian
+Kaun Tujhe,Armaan Malik,BollywoodRomantic,M.S. Dhoni-The Untold Story,9.6/10,5fjIpQa7O7ttgx64TN9lZR,65.0,160485.0,False,0.492,0.411,2.0,-9.616,0.0,0.03,0.749,1.04e-06,0.191,0.187,107.939,4.0,pop-film
+Tere Liye,"Atif Aslam, Shreya Ghoshal",BollywoodDance,Prince,9.1/10,0fCQRUbk8LIQTdQYGNtGyv,64.0,279826.0,False,0.624,0.906,11.0,-4.436,0.0,0.0514,0.0978,0.0,0.0963,0.632,129.99,4.0,pop-film
+Aadat (Juda Hoke Bhi),Atif Aslam,BollywoodSad,Kalyug,9.3/10,4yR2z3JafnCo86THA6ISZ4,60.0,333740.0,False,0.63,0.746,0.0,-6.551,0.0,0.0398,0.175,0.000836,0.271,0.34,102.954,4.0,pop-film
+Agar Tum Mil Jao,Shreya Ghoshal,BollywoodRomantic,Zeher,8.9/10,23gpA0ZDwhkizbU0NMyMsW,58.0,360437.0,False,0.567,0.793,11.0,-5.715,0.0,0.052,0.254,4.24e-05,0.0378,0.395,158.083,4.0,pop-film
+Chokra Jawaan,"Sunidhi Chauhan, Vishal Dadlani",BollywoodDance,Ishaqzaade,9.1/10,0hL7tvMKBLW30sige6ctu7,56.0,310151.0,False,0.558,0.694,1.0,-9.517,0.0,0.207,0.472,0.0,0.101,0.612,129.949,4.0,pop-film
+Yeh Ishq Hai,Shreya Ghoshal,BollywoodDance,Jab We Met,9.4/10,4BiPsAV070dg3eLSVf727A,64.0,280974.0,False,0.823,0.638,5.0,-7.126,0.0,0.159,0.434,2.09e-06,0.255,0.882,118.045,4.0,indian
+Alizeh,"Alizeh Ash King, Arijit Singh, Shashwat Singh",BollywoodRomantic,Ae Dil Hai Mushkil,9.7/10,4rIv0uUnxs5hVZfe5t9SNs,47.0,282272.0,False,0.513,0.632,9.0,-7.612,1.0,0.0449,0.401,0.000305,0.0695,0.294,87.963,4.0,indian
+Iktara,"Amit Trivedi, Amitabh Bhattacharya, Kavita Seth",BollywoodRomantic,Wake Up Sid,9.6/10,0bmp0lE3ArELHqda9PBMVG,70.0,253773.0,False,0.616,0.525,7.0,-7.065,1.0,0.0258,0.401,0.000484,0.309,0.427,79.976,4.0,pop-film
+Tu Chahiye,Atif Aslam,BollywoodRomantic,Bajrangi Bhaijaan,9.3/10,3aaiAWCet6sbfOfLSn3g7i,60.0,272680.0,False,0.565,0.744,7.0,-5.817,1.0,0.0446,0.403,0.0,0.0853,0.415,134.068,4.0,pop-film
+Daaru Desi,"Benny Dayal, Shalmali Kholgade",BollywoodDance,Cocktail,9.4/10,5pAo2q7eVt65OSkwYgqhHl,59.0,269200.0,False,0.703,0.781,8.0,-6.876,0.0,0.0468,0.194,0.000368,0.0928,0.679,94.014,4.0,hip-hop
+Buddhu Sa Mann,"Amaal Mallik, Armaan Malik",BollywoodDance,Kapoor & Sons,9.4/10,1dxbiVeiV7nQ2V9qXnhJiB,63.0,206858.0,False,0.644,0.87,10.0,-4.816,1.0,0.0394,0.193,0.0,0.549,0.702,125.998,4.0,pop-film
+Sajde,"Arijit Singh, Gulzar, Nihira Joshi Deshpande",BollywoodRomantic,Kill Dil,9.4/10,7kiZ6Zf66oX6yMovt3gC1a,57.0,325459.0,False,0.499,0.48,1.0,-6.45,1.0,0.0415,0.619,0.0,0.319,0.577,99.886,4.0,pop-film
+Ainvayi Ainvayi,"Salim Merchant, Sunidhi Chauhan",BollywoodDance,Band Baaja Baaraat,9.3/10,74AqVxZ3oXwJ8olHssBUG3,58.0,267624.0,False,0.689,0.742,3.0,-7.571,0.0,0.0413,0.0339,0.0046,0.0928,0.876,155.986,4.0,folk
+Tum Tak,"A.R. Rahman, A.V. Pooja, Javed Ali, Kirti Sagathia",BollywoodDanceRomantic,Raanjhanaa,9.4/10,1wnozUBSe7OMpmZiTPJC5j,66.0,304466.0,False,0.72,0.621,2.0,-9.773,1.0,0.0491,0.676,0.0,0.0679,0.566,114.987,4.0,pop-film
+Ji Huzoori,"Deepali, Mithoon",BollywoodRomantic,Ki & Ka,9.3/10,5qwl2ZdsMQVj3210r3yHRq,57.0,249798.0,False,0.771,0.915,5.0,-5.501,0.0,0.188,0.286,0.0,0.0983,0.659,123.877,4.0,pop-film
+Maula Mere Lele Meri Jaan,"Krishna Beura, Salim Merchant",BollywoodDevotionalSad,Chak De India,9.6/10,0OWzDem8abfJvWpQcssjIE,52.0,288365.0,False,0.636,0.41,7.0,-10.372,1.0,0.0277,0.941,0.000717,0.125,0.516,115.003,1.0,folk
+Aankhein Khuli,"Ishaan, Lata Mangeshkar, Manohar Shetty, Shweta Pandit, Sonali Bhatawdekar, Udbhav, Udit Narayan",BollywoodDance,Mohabbatein,9.2/10,16XEVyPh5NT31CAAqPbxQF,62.0,422713.0,False,0.792,0.635,7.0,-13.94,0.0,0.0863,0.349,5.92e-06,0.324,0.648,122.004,4.0,pop-film
+One Two Three Four,"Hamsika Iyer, Vishal Dadlani",BollywoodDance,Chennai Express,9.3/10,3XyFQxpSlGowWpZkIn3ISA,60.0,228323.0,False,0.721,0.867,6.0,-5.429,0.0,0.225,0.0885,0.000119,0.0372,0.87,170.091,4.0,hip-hop
+Kasam Khake Kaho,"Alka Yagnik, Kumar Sanu",BollywoodRomantic,Dil Hai Tumhaara,8.6/10,6Rkl10M1hGj0bvN3TlQ3KI,47.0,353000.0,False,0.626,0.923,9.0,-7.012,0.0,0.046,0.15,6.03e-05,0.0414,0.86,114.021,4.0,k-pop
+Dil Ka Rishta,"Alka Yagnik, Kumar Sanu, Udit Narayan",BollywoodRomantic,Dil Ka Rishta,9.0/10,6epkXOG46GPPYhsp1OQscE,50.0,304000.0,False,0.655,0.743,5.0,-5.171,1.0,0.0349,0.542,5.66e-06,0.0781,0.735,113.039,4.0,k-pop
+Sajdaa,"Rahat Fateh Ali Khan, Richa Sharma, Shankar Mahadevan",BollywoodRomantic,My Name is Khan,9.6/10,395gJWcJQK0C3GJfHAn7f6,63.0,365706.0,False,0.469,0.737,8.0,-7.274,1.0,0.0762,0.725,0.00272,0.0655,0.572,79.545,4.0,pop-film
+Tujhe Dekha To,"Kumar Sanu, Lata Mangeshkar",BollywoodRomantic,Dilwale Dulhania Le Jayenge,9.1/10,6dFQ3W3xuG4ll7cNjIsN2Q,57.0,302093.0,False,0.51,0.544,4.0,-8.475,0.0,0.0383,0.745,8.9e-06,0.22,0.828,97.431,4.0,pop-film
+Tum Itna Jo Muskura Rahe Ho,Jagjit Singh,BollywoodRomantic,Arth,9.2/10,0Uju0OCAsVwlNSY0mQlGTb,50.0,321311.0,False,0.375,0.331,4.0,-12.649,1.0,0.0322,0.35,1.46e-05,0.178,0.593,171.356,4.0,k-pop
+Titli,"Chinmayi Sripaada, Gopi Sunder",BollywoodRomantic,Chennai Express,9.5/10,57VhQPNY1uabNlnuyMEV03,38.0,220000.0,False,0.48,0.689,2.0,-5.921,0.0,0.0384,0.0528,0.0,0.134,0.203,168.035,4.0,folk
+O Saathiya,"Arko, Armaan Malik, Prakriti Kakkar",BollywoodRomantic,Sweetiee Weds NRI,9.4/10,6fScgF2Y63ScU73nYju0ny,71.0,251818.0,False,0.481,0.496,8.0,-7.421,1.0,0.0262,0.588,0.0,0.132,0.453,89.839,4.0,pop-film
+Aayat,"Altamash Faridi, Arijit Singh, Farhan Sabri, Mujtaba Aziz Naza, Shadab",BollywoodSad,Bajirao Mastani,9.5/10,16R1Fq1nFxm9DJyzBzKjQk,57.0,261996.0,False,0.39,0.644,6.0,-6.97,0.0,0.0366,0.269,0.0,0.0974,0.439,184.101,4.0,pop-film
+Roobaroo,"A.R. Rahman, Naresh Iyer",BollywoodDance,Rang De Basanti,9.7/10,3vqJY3pVELLIxqXXyI08yr,59.0,282973.0,False,0.675,0.582,9.0,-8.891,1.0,0.0277,0.661,5.56e-06,0.0854,0.538,120.991,4.0,pop-film
+Dil Kehta Hai,"Alka Yagnik, Kumar Sanu",BollywoodSad,Akele Hum Akele Tum,9.3/10,18i1q3iqyO87q0PwOWgw1C,49.0,415666.0,False,0.388,0.405,4.0,-10.56,0.0,0.0309,0.565,2.58e-05,0.0709,0.475,80.017,4.0,k-pop
+Zehnaseeb,"Chinmayi Sripaada, Shekhar Ravjiani",BollywoodDance,Hasee Toh Phasee,9.6/10,3xF15SqY32Mno3UUMBirhU,63.0,217440.0,False,0.623,0.595,7.0,-6.342,1.0,0.0331,0.361,0.000136,0.353,0.418,78.029,4.0,pop-film
+Dekha Ek Khwab,"Kishore Kumar, Lata Mangeshkar",BollywoodRomantic,Silsila,8.6/10,5B29YNjG7dx0GfU19ZBEpo,59.0,320733.0,False,0.367,0.299,4.0,-14.557,1.0,0.0597,0.941,0.00402,0.423,0.383,147.363,3.0,pop-film
+I Love You,"Ash King, Clinton Cerejo",BollywoodRomantic,Bodyguard,9.4/10,5bHDGWyIFML1LYXZWTD5MF,61.0,256812.0,False,0.654,0.671,11.0,-6.026,1.0,0.0807,0.359,7.49e-06,0.0656,0.76,90.063,4.0,indian
+Ishq Wala Love,"Neeti Mohan, Salim Merchant",Bollywood,Student of the Year,9.3/10,1hQia6rxgfM1ly2hE3StWp,70.0,257972.0,False,0.711,0.295,0.0,-12.377,0.0,0.0334,0.534,4.51e-05,0.0782,0.694,135.041,4.0,pop-film
+Bakhuda Tumhi Ho,"Alka Yagnik, Atif Aslam",BollywoodRomantic,Kismat Konnection,9.6/10,0h73AwuEY2x44cBMOP58fO,60.0,292493.0,False,0.322,0.752,2.0,-3.457,1.0,0.0422,0.633,0.0,0.129,0.502,126.967,4.0,pop-film
+Mere Nishaan,"Anjjan, Kailash Kher, Meet Bros",Bollywood,Oh My God,9.6/10,3BBslCw87ODOwkfu7QMUug,47.0,300719.0,False,0.586,0.524,1.0,-8.576,1.0,0.0436,0.74,2.98e-06,0.136,0.529,98.077,4.0,folk
+Aila Re Aila,Daler Mehndi,BollywoodDance,Khatta Meetha,9.3/10,6Aq6LN9pt3TxjkfAJmet5A,53.0,156042.0,False,0.757,0.956,10.0,-3.277,0.0,0.131,0.0221,0.00012,0.227,0.627,104.921,3.0,indian
+Piya Aaye Na,"K.K., Tulsi Kumar",BollywoodSad,Aashiqui 2,9.3/10,1ELMyeJLDHUz3cK3XTWgEi,61.0,286120.0,False,0.5,0.588,4.0,-7.66,0.0,0.0362,0.641,4.52e-05,0.327,0.35,81.973,4.0,pop-film
+Tujhe Sochta Hoon,K.K.,BollywoodRomanticSensual,Jannat 2,9.6/10,47l2Dd3XPBLio3kjbEMyDJ,60.0,313933.0,False,0.579,0.712,0.0,-6.119,0.0,0.0308,0.259,0.000253,0.18,0.486,80.998,4.0,indian
+Jigar Da Tukda,"Salim Merchant, Shraddha Pandit",BollywoodDance,Ladies Vs Ricky Bahl,9.3/10,73s6UhNKUFlAxB0Rd0J66W,48.0,254511.0,False,0.742,0.943,4.0,-3.726,0.0,0.0421,0.31,0.000374,0.0188,0.881,130.02,4.0,folk
+Ho Gaya Hai Tujhko To Pyar Sajna,"Lata Mangeshkar, Udit Narayan",BollywoodRomantic,Dilwale Dulhania Le Jayenge,9.2/10,2MjnGtsgfqllql2ndWdGn8,56.0,347680.0,False,0.404,0.662,7.0,-8.606,0.0,0.059,0.547,2.99e-05,0.346,0.507,100.195,4.0,pop-film
+Hai Junoon,K.K.,BollywoodDance,New York,9.3/10,5u4q3iqZ9IMbXaR7bsGYbW,56.0,331572.0,False,0.739,0.664,2.0,-10.582,1.0,0.0338,0.539,1.14e-06,0.0856,0.878,106.021,4.0,indian
+Ye Tune Kya Kiya,Javed Bashir,BollywoodRomantic,Once Upon A Time In Mumbaai Dobara,9.5/10,2cPUB8EOT6AfJ8oxhyoNXL,69.0,314239.0,False,0.578,0.798,7.0,-6.01,1.0,0.0699,0.58,0.0,0.111,0.728,91.96,4.0,indian
+Chak De India,"Marianne D'Cruz, Salim Merchant, Sukhwinder Singh",BollywoodDanceMotivationalPatriotic,Chak De India,9.3/10,6D3vmtskO4RbZP3bBIDY3X,55.0,283951.0,False,0.755,0.894,4.0,-8.544,0.0,0.0993,0.54,1.55e-05,0.141,0.799,104.985,4.0,folk
+Dhak Dhak Karne Laga,"Anuradha Paudwal, Udit Narayan",BollywoodRomantic,Beta,8.7/10,1397xY0RVupbWpMaFhyLf8,50.0,320386.0,False,0.813,0.571,7.0,-9.816,1.0,0.133,0.752,3.93e-06,0.0692,0.918,131.318,4.0,k-pop
+Kabhi Jo Badal Barse,Arijit Singh,BollywoodRomantic,Jackpot,9.1/10,3MVPReTwLNOBFb6KjiIRNM,61.0,254300.0,False,0.451,0.449,0.0,-6.702,0.0,0.0293,0.261,0.0,0.143,0.217,149.768,4.0,pop-film
+Bhar Do Jholi Meri,Adnan Sami,BollywoodDevotional,Bajrangi Bhaijaan,9.2/10,52qnHAlqWpo3kgEteAPjRf,59.0,499383.0,False,0.622,0.876,6.0,-5.952,0.0,0.12,0.232,0.0,0.144,0.796,110.019,4.0,pop-film
+Jaane Kyun,Vishal Dadlani,BollywoodDance,Dostana,9.5/10,6M2UnI1LnXuXlWU54CKmKx,57.0,277986.0,False,0.778,0.812,4.0,-8.561,0.0,0.046,0.0573,8.28e-06,0.243,0.791,99.962,4.0,pop-film
+Zindagi Do Pal Ki,K.K.,BollywoodRomantic,Kites,9.4/10,3s6H6UW7yPu2rsF8CGki60,57.0,253200.0,False,0.678,0.771,6.0,-2.849,1.0,0.0266,0.0277,0.00253,0.149,0.462,105.976,4.0,pop-film
+Main Hoon Hero Tera,Armaan Malik,BollywoodRomantic,Hero,9.6/10,4Cv8UaSA8aQrBdiYO6MxgV,59.0,284073.0,False,0.672,0.558,5.0,-7.936,0.0,0.0297,0.0111,1.31e-05,0.124,0.236,109.999,4.0,pop-film
+Ishq Hua,"Shreya Ghoshal, Sonu Nigam",BollywoodRomantic,Aaja Nachle,9.4/10,5DyYcwMw0f6z3FefXNLOHv,57.0,263026.0,False,0.405,0.745,2.0,-7.914,0.0,0.108,0.657,0.00552,0.117,0.751,87.452,4.0,folk
+O Re Piya,Rahat Fateh Ali Khan,BollywoodSad,Aaja Nachle,9.3/10,7cWnks0lsRtpAi87COOiXK,71.0,379768.0,False,0.586,0.532,11.0,-8.837,0.0,0.0328,0.779,0.000565,0.124,0.494,99.994,4.0,folk
+Mere Haath Mein,"Sonu Nigam, Sunidhi Chauhan",BollywoodRomantic,Fanaa,9.4/10,6oUK2k9OJ0WvmVveyauFB7,64.0,285857.0,False,0.554,0.606,1.0,-12.312,1.0,0.0722,0.578,0.000183,0.11,0.584,93.922,4.0,pop-film
+Ishq Sufiyana (Male),Kamal Khan,BollywoodRomantic,The Dirty Picture,9.3/10,5zcfnScTSFGCHGY1yeXWke,65.0,325257.0,False,0.511,0.622,10.0,-6.184,1.0,0.0435,0.0662,7.78e-05,0.0465,0.387,85.349,4.0,pop
+Meri Maa,K.K.,BollywoodSad,Yaariyan,9.6/10,4gzNmOoLoDxZABu1W8FOrc,48.0,317884.0,False,0.502,0.612,2.0,-4.787,1.0,0.0269,0.204,1.46e-06,0.117,0.419,82.021,4.0,indian
+Gulabi,"Jigar Saraiya, Priya Saraiya",BollywoodDance,Shuddh Desi Romance,9.5/10,22kRCQPyNXWZSQEcDvCmGD,62.0,230661.0,False,0.673,0.663,4.0,-10.026,1.0,0.0446,0.0648,1.79e-05,0.117,0.678,124.002,4.0,hip-hop
+Main Agar Kahoon,"Shreya Ghoshal, Sonu Nigam",BollywoodRomantic,Om Shanti Om,9.6/10,0iXLwnLmLwn9y54JtBTNxY,66.0,308158.0,False,0.533,0.436,5.0,-7.521,0.0,0.0276,0.234,3.17e-06,0.46,0.371,146.868,3.0,pop-film
+Main Kya Karoon,Nikhil Paul George,BollywoodDance,Barfi,9.6/10,4GagsETs7qfR3cwQkRcXgb,54.0,270333.0,False,0.784,0.454,9.0,-8.925,1.0,0.14,0.63,0.000502,0.102,0.668,91.013,4.0,indian
+Ishq Risk,Rahat Fateh Ali Khan,BollywoodRomantic,Mere Brother Ki Dulhan,9.4/10,0rxEPf4Y6uBmV3hkrV340a,62.0,295079.0,False,0.846,0.634,10.0,-7.753,0.0,0.0432,0.122,0.0,0.146,0.944,104.964,4.0,pop-film
+Safarnama,Lucky Ali,BollywoodDance,Tamasha,9.5/10,6w458kA8WOAIZr1ublxnK9,63.0,251402.0,False,0.541,0.512,9.0,-10.203,1.0,0.0291,0.74,0.000528,0.162,0.203,120.036,4.0,pop-film
+My Dil Goes Mmmm,"Gayatri Iyer, Shaan",BollywoodRomantic,Salaam Namaste,9.4/10,3Uv8BQFN3bQfhkregyMbnx,62.0,452832.0,False,0.693,0.797,6.0,-7.392,0.0,0.0704,0.343,0.00125,0.0673,0.706,90.997,4.0,pop-film
+Tu Hi Meri Shab Hai,K.K.,BollywoodRomantic,Gangster,9.4/10,4IGfpRPTnhzZyL74Ilubrb,65.0,387947.0,False,0.568,0.726,9.0,-6.087,0.0,0.0366,0.491,0.000764,0.122,0.564,118.842,4.0,pop-film
+Mere Khwabon Mein,Lata Mangeshkar,BollywoodRomantic,Dilwale Dulhania Le Jayenge,9.2/10,1AhXEDyg2AbV7CAnyiAMvM,59.0,256440.0,False,0.621,0.512,7.0,-11.074,0.0,0.0547,0.634,0.0,0.0803,0.926,114.802,4.0,pop-film
+Abhi Kuch Dino Se,Mohit Chauhan,BollywoodDance,Dil Toh Bachha Hai,9.6/10,1QufGJee7k9v4Cfp2NxXbv,61.0,285686.0,False,0.703,0.695,4.0,-5.518,1.0,0.118,0.654,0.0,0.103,0.683,92.003,4.0,indian
+Dheere Dheere (Remix),Yo Yo Honey Singh,BollywoodDance,Dheere Dheere,8.9/10,4fyR24BKznXBLNkK8LwWla,66.0,212412.0,False,0.73,0.58,0.0,-7.976,1.0,0.124,0.0399,2.48e-05,0.0703,0.55,167.915,4.0,hip-hop
+Tum Ho Mera Pyar,"K.K., Suzanne D'Mello",BollywoodRomantic,Haunted,9.4/10,2EN5aTDtX8852Ih3ss8Rih,55.0,305500.0,False,0.56,0.702,1.0,-9.343,0.0,0.0366,0.173,0.0,0.125,0.562,149.934,4.0,pop-film
+Jee Karda,"Labh Janjua, Suzanne D'Mello",BollywoodDance,Singh Is Kinng,9.3/10,6sXuvZ3kEJFSDZwrpZZuSI,47.0,291134.0,False,0.854,0.835,8.0,-4.711,1.0,0.0476,0.108,7.27e-05,0.0517,0.804,119.992,4.0,indian
+Tu Hi Mera,Shafqat Amanat Ali,BollywoodRomantic,Jannat 2,9.5/10,1CVqr5LImdmJ1Upt4z08Pm,60.0,272973.0,False,0.621,0.859,11.0,-4.673,1.0,0.102,0.546,0.0,0.11,0.873,90.047,4.0,indian
+Moh Moh Ke Dhaage,"Monali Thakur, Papon",BollywoodSad,Dum Laga Ke Haisha,9.4/10,7uubRr0u9Zxc1Y84hEn7Xf,63.0,322899.0,False,0.585,0.399,2.0,-8.133,1.0,0.0286,0.849,3.47e-06,0.123,0.349,128.03,4.0,pop-film
+ABCD Yaariyan,"Benny Dayal, Shefali Alvares",BollywoodDance,Yaariyan,9.3/10,6n92iq9Kni83H6IroZ3RJJ,47.0,205513.0,False,0.699,0.815,0.0,-4.282,1.0,0.0584,0.0217,0.0,0.0466,0.737,127.985,4.0,indian
+Hona Tha Pyar,"Atif Aslam, Hadiqa Kiani",BollywoodRomantic,Bol,9.6/10,0KSOLEBixnBYIKNHF1VbzF,60.0,221986.0,False,0.687,0.542,4.0,-8.689,1.0,0.0307,0.571,0.0307,0.118,0.782,102.994,4.0,pop-film
+Kaise Mujhe,Benny Dayal,BollywoodRomantic,Ghajini,9.6/10,53DXM0bHfB7xkqJZYlksuh,60.0,343741.0,False,0.59,0.414,10.0,-12.391,1.0,0.0346,0.781,0.000522,0.146,0.292,82.002,4.0,hip-hop
+Masakali,Mohit Chauhan,BollywoodDance,Delhi-6,9.5/10,5iyNH1Dmxif1k4Nl1gMeuh,62.0,288647.0,False,0.678,0.622,5.0,-7.988,0.0,0.0695,0.138,2.32e-06,0.122,0.535,100.005,4.0,pop-film
+Tumhe Jo maine Dekha,Abhijeet,BollywoodDance,Main Hoon Na,9.5/10,0pPGUL7171TRGgI6wyP8wP,60.0,341146.0,False,0.734,0.903,0.0,-3.972,0.0,0.0649,0.432,0.00569,0.2,0.712,102.009,4.0,pop-film
+Koyal Si Teri Boli,"Anuradha Paudwal, Udit Narayan",BollywoodDance,Beta,8.1/10,7HjTSwnmkm6Q93H6MlTLB5,45.0,338840.0,False,0.687,0.45,0.0,-10.871,0.0,0.128,0.799,1.37e-05,0.411,0.934,76.17,4.0,k-pop
+Tera Deedar Hua,Rahat Fateh Ali Khan,BollywoodRomantic,Jannat 2,9.5/10,0d1JQdBaeetUo8xAiKCT3C,55.0,347573.0,False,0.58,0.846,2.0,-3.464,1.0,0.0523,0.592,0.0,0.113,0.774,89.952,4.0,indian
+Aashiyan,"Nikhil Paul George, Shreya Ghoshal",BollywoodDance,Barfi,9.6/10,7ttlemwytO21npSmLKqTBg,57.0,236373.0,False,0.829,0.622,10.0,-7.293,1.0,0.0518,0.293,2.8e-06,0.167,0.775,131.971,4.0,indian
+Jab Se Mere Naina,Shaan,BollywoodDanceRomantic,Saawariya,9.6/10,0gRNu9dVzi5aC87AI1empZ,65.0,284573.0,False,0.599,0.653,0.0,-7.576,0.0,0.122,0.362,0.0,0.144,0.678,79.968,4.0,pop-film
+Tu Chale Toh,Papon,BollywoodRomantic,Qarib Qarib Singlle,8.9/10,7v1xAlV5uwWSawlbs6TdD7,36.0,213968.0,False,0.503,0.514,6.0,-7.908,0.0,0.0656,0.655,1.25e-06,0.134,0.611,115.677,4.0,folk
+Challa,"Babbu Maan, Suzanne D'Mello",BollywoodDance,Crook,9.3/10,5kk2LCpvmacfFTtIUbaJ34,44.0,225146.0,False,0.714,0.823,7.0,-5.38,0.0,0.1,0.248,2.44e-05,0.0483,0.727,96.021,4.0,indian
+Tu Na Ja Mere Badshah,"Alka Yagnik, Mohammad Aziz",BollywoodSad,Khuda Gawah,8.4/10,68IoPplcSgQ2xO4WSsUAaI,46.0,306666.0,False,0.506,0.487,11.0,-12.585,0.0,0.136,0.794,0.000373,0.0805,0.797,152.749,4.0,k-pop
+Tere Naina,"Shaan, Shreya Ghoshal",BollywoodRomantic,Jai Ho,9.2/10,7u5B4ptccyg8T7NPfByhE7,59.0,255721.0,False,0.758,0.377,6.0,-10.224,0.0,0.0511,0.544,7.65e-05,0.0904,0.624,139.932,4.0,pop-film
+O Rangrez,Divya Kumar,BollywoodRomantic,Bhaag Milkha Bhaag,9.6/10,5JCDVLwteSXuwVqjCa7SwH,57.0,385000.0,False,0.726,0.53,5.0,-8.485,1.0,0.0531,0.498,0.0,0.14,0.594,126.06,4.0,pop-film
+Chor Bazari,Neeraj Shridhar,BollywoodDance,Love Aj Kal,9.3/10,4gqHEia13bp5EFWGitiKWx,57.0,257440.0,False,0.823,0.754,11.0,-5.03,1.0,0.0706,0.386,0.000142,0.131,0.973,100.014,4.0,pop-film
+Tum Dil Ki Dhadkan Mein,"Abhijeet, Alka Yagnik, Kumar Sanu",BollywoodRomantic,Dhadkan,9.0/10,00KSN0qtGSeYX9qFClCEcg,59.0,351425.0,False,0.365,0.449,0.0,-13.516,1.0,0.0356,0.662,2.46e-06,0.153,0.556,103.643,1.0,pop-film
+Halla Re,"Salim Merchant, Shweta Pandit",BollywoodDance,Neal 'n' Nikki,9.1/10,1RqmsIhNAbTDliJwxqFR10,43.0,308427.0,False,0.704,0.889,7.0,-6.055,1.0,0.0847,0.227,4.86e-06,0.0572,0.762,109.992,4.0,folk
+Jee Le Zaraa,Vishal Dadlani,BollywoodRomantic,Talaash,9.4/10,2r32XiAWtZbT3eLUvf4pag,65.0,215202.0,False,0.584,0.698,4.0,-6.61,0.0,0.0376,0.447,0.0,0.0699,0.436,79.993,4.0,hip-hop
+Tere Bin,Atif Aslam,BollywoodSad,Bas Ek Pal,9.6/10,3DpedytYku64Hjf51064vO,58.0,275986.0,False,0.296,0.796,0.0,-4.846,1.0,0.0743,0.455,8.61e-06,0.0869,0.425,87.846,4.0,pop-film
+Phir Mohabbat,"Arijit Singh, Mohammed Irfan, Saim Bhat",BollywoodRomanticSad,Murder 2,8.3/10,2b2HutIDmoeBnnKRWDLAtV,65.0,329851.0,False,0.461,0.481,0.0,-6.389,0.0,0.0327,0.789,1.01e-06,0.127,0.262,199.807,4.0,pop-film
+Jhuki Jhuki Si Nazar,Jagjit Singh,BollywoodSad,Arth,9.3/10,52Af7bUm7zfhQ8qgWWEDMF,44.0,302733.0,False,0.582,0.262,9.0,-14.212,0.0,0.0272,0.828,7.45e-05,0.0812,0.49,95.17,4.0,k-pop
+Ya Rabba,Kailash Kher,BollywoodSad,Salaam-E-Ishq,9.4/10,5GpK2be6lGPawut1iSqOKN,46.0,418880.0,False,0.649,0.413,2.0,-10.934,1.0,0.0316,0.261,1.93e-05,0.0748,0.59,143.946,4.0,folk
+Khwab Dekhe Sexy Lady,"Monali Thakur, Neeraj Shridhar",BollywoodDance,Race,9.5/10,7GE3LwWzboPaTN0TlDcPs1,57.0,279356.0,False,0.818,0.829,8.0,-7.145,0.0,0.0978,0.303,8.53e-05,0.277,0.967,108.999,4.0,indian
+Aahun Aahun,"Ashish Pandit, Jaspreet Singh, Master Saleem, Suzanne D'Mello",BollywoodDance,Love Ajkal,9.3/10,1n1b2lwdRdWF5RAaA0vewk,58.0,290493.0,False,0.78,0.904,1.0,-5.509,0.0,0.2,0.163,8.54e-05,0.0662,0.664,129.966,4.0,hip-hop
+Aahun Aahun,"Ashish Pandit, Master Saleem, Suzanne D'Mello",BollywoodDance,Love Aj Kal,9.3/10,1n1b2lwdRdWF5RAaA0vewk,58.0,290493.0,False,0.78,0.904,1.0,-5.509,0.0,0.2,0.163,8.54e-05,0.0662,0.664,129.966,4.0,hip-hop
+Main Heroine Hoon,Aditi Singh Sharma,BollywoodDance,Heroine,9.1/10,6dIneNWcDmYaszGt71xgBR,35.0,212040.0,False,0.374,0.892,7.0,-2.803,0.0,0.0946,0.0311,0.000262,0.0793,0.553,127.838,4.0,folk
+Mere Bina,Nikhil Dsouza,BollywoodRomantic,Crook,9.6/10,4rSmmC6OYmjVOYxr8ruVWN,66.0,289560.0,False,0.511,0.767,2.0,-5.699,1.0,0.0524,0.651,0.0,0.153,0.463,79.923,4.0,indian
+Sadka,"Mahalakshmi Iyer, Suraj Jagan",Bollywood,I Hate Luv Story,9.5/10,4dPeCbg2Op44s9kwyMS3ZT,56.0,343586.0,False,0.678,0.547,7.0,-6.89,1.0,0.0286,0.232,0.000176,0.0785,0.579,143.892,4.0,pop-film
+Chhan Ke Mohalla,"Ritu Pathak, Sunidhi Chauhan",BollywoodDance,Action Replayy,9.4/10,0RM5vou1ZdEtpYuqchUwTA,43.0,313597.0,False,0.838,0.92,10.0,-3.734,0.0,0.178,0.155,7.95e-06,0.392,0.745,104.968,4.0,indian
+Koi Fariyaad,Jagjit Singh,BollywoodSad,Tum Bin,9.4/10,2WmUiGBse5FhZ6XhK86jXe,47.0,541346.0,False,0.403,0.439,9.0,-15.154,0.0,0.0555,0.073,0.00069,0.0828,0.325,84.822,4.0,k-pop
+Hum To Bhai Jaise Hain,Lata Mangeshkar,BollywoodDance,Veer Zaara,9.2/10,1eR6d1EuujPXYHXEKgK6VU,44.0,257645.0,False,0.728,0.804,7.0,-6.191,0.0,0.0481,0.238,0.00162,0.163,0.578,97.991,4.0,indian
+Bin Tere,"Shafqat Amanat Ali, Sunidhi Chauhan",BollywoodSad,I Hate Luv Storys,9.6/10,3bZPdEskcnMdepwCaDSJRl,63.0,330360.0,False,0.585,0.698,9.0,-6.261,1.0,0.0392,0.42,3.59e-06,0.363,0.621,139.831,4.0,pop-film
+Hum Pyar Karne Wale,"Adnan Sami, Anuradha Paudwal, Udit Narayan",BollywoodRomantic,Dil,7.8/10,0Gqo96Ip963zIQjicXHXrj,45.0,417280.0,False,0.359,0.562,1.0,-11.706,1.0,0.0434,0.877,0.00506,0.0837,0.519,92.685,4.0,k-pop
+Yeh Haseen Vadiyan Yeh Khula Aasman,"A.R. Rahman, K. S. Chithra, S.P. Balasubrahmanyam",BollywoodRomantic,Roja,9.5/10,6NmGIj2leVHRKkHEGyechJ,63.0,320013.0,False,0.64,0.295,5.0,-16.357,1.0,0.0397,0.425,2.05e-06,0.0804,0.107,121.903,4.0,pop-film
+Ishaqzaade,"Javed Ali, Shreya Ghoshal",BollywoodDance,Ishaqzaade,9.4/10,74dP5hqakjK6WAs05TqOwb,59.0,316865.0,False,0.32,0.337,0.0,-10.91,1.0,0.0611,0.709,0.0,0.0662,0.206,79.098,4.0,pop-film
+Allah Ke Bande,Kailash Kher,BollywoodSad,Waisa Bhi Hota Hai,9.6/10,6Y1cH3RzDCMWGQtOS0HmP8,62.0,246883.0,False,0.543,0.44,7.0,-8.595,1.0,0.0597,0.795,0.0,0.224,0.726,125.53,5.0,folk
+Humko Pyaar Hua,"K.K., Tulsi Kumar",BollywoodRomantic,Ready,9.4/10,4cltuh2RNH0LyZY9I8Vi08,53.0,327300.0,False,0.574,0.816,2.0,-5.712,1.0,0.0767,0.39,0.0,0.399,0.478,90.018,4.0,indian
+Toh Phir Aao,Mustafa Zahid,BollywoodSad,Awarapan,9.3/10,4chxJYv0qsOKQukt6cKp97,60.0,348280.0,False,0.459,0.563,9.0,-6.369,0.0,0.0263,0.39,1.98e-06,0.107,0.0961,101.996,4.0,hip-hop
+Dil Dhadakne Do,"Joi Barua, Shankar Mahadevan, Suraj Jagan",Bollywood,Zindagi Na Milegi Dobara,9.5/10,46elU7IBKWf55D5sjHGqO7,61.0,230318.0,False,0.778,0.599,2.0,-4.758,1.0,0.032,0.0705,0.0,0.59,0.949,116.951,4.0,indian
+Chak De India,"Marianne D'Cruz, Salim Merchant, Sukhwinder Singh",BollywoodDance,Chak De India,9.4/10,6D3vmtskO4RbZP3bBIDY3X,55.0,283951.0,False,0.755,0.894,4.0,-8.544,0.0,0.0993,0.54,1.55e-05,0.141,0.799,104.985,4.0,folk
+Kahin Door Jab Din Dhal Jaye,Mukesh,BollywoodRomantic,Anand,9.4/10,2P7i3LoqblIGiNk1Jmbc30,56.0,337386.0,False,0.521,0.424,5.0,-7.392,1.0,0.0347,0.852,1.08e-06,0.301,0.484,91.351,4.0,pop-film
+Gilehriyaan,Jonita Gandhi,Bollywood,Dangal,9.5/10,1fZSEDgHomhPmiDk1cyV2n,51.0,220344.0,False,0.701,0.419,4.0,-9.778,1.0,0.0698,0.841,8.72e-05,0.0946,0.61,116.076,4.0,indian
+Khwahishein,Shreya Ghoshal,BollywoodRomantic,Heroine,9.7/10,31TxQlV1owDhlyFiJvMfuW,42.0,237026.0,False,0.466,0.478,11.0,-6.221,0.0,0.0312,0.609,0.0,0.0837,0.107,145.112,3.0,folk
+Soniye,"K.K., Sunidhi Chauhan",BollywoodRomantic,Aksar,9.3/10,5O4AGvOVFSs5ipu3iNOuoi,57.0,296720.0,False,0.615,0.76,2.0,-8.082,1.0,0.0761,0.0701,3.95e-05,0.12,0.743,171.951,4.0,pop-film
+Kitaben Bahut Si,"Asha Bhosle, Vinod Rathod",BollywoodDance,Baazigar,8.8/10,6boYaYafMoyPZAw8VMasNm,59.0,389386.0,False,0.619,0.721,2.0,-7.53,0.0,0.0696,0.423,8.56e-05,0.0587,0.808,97.32,4.0,pop-film
+Jhumritalaiyya,"Arijit Singh, Mohan Kanan",BollywoodDance,Jagga Jasoos,9.3/10,7p9Gp8xvXI1oiXEvPBYMy1,48.0,239374.0,False,0.531,0.787,0.0,-5.24,1.0,0.0452,0.548,1.41e-05,0.0813,0.693,88.943,4.0,indian
+Baatein Ye Kabhi Na (Female),Palak Muchhal,BollywoodRomantic,Khamoshiyan,9.5/10,0PxMHdQ6bSz9q0eJj3kJzb,56.0,289012.0,False,0.558,0.506,1.0,-6.761,0.0,0.0236,0.704,3.05e-06,0.0896,0.358,90.001,4.0,pop-film
+Jeete Hain Chal,Kavita Seth,BollywoodSad,Neerja,9.6/10,7kl1KAzW5O4gOAesaHxiq0,52.0,248778.0,False,0.569,0.6,8.0,-9.917,1.0,0.037,0.652,6.44e-05,0.124,0.471,92.038,4.0,indie
+Hum Tum,"Alka Yagnik, Babul Supriyo",BollywoodRomantic,Hum Tum,9.4/10,6YRbDkyTzsizAWFz8kwiI7,59.0,329221.0,False,0.465,0.682,4.0,-8.124,1.0,0.0512,0.381,0.00041,0.0801,0.583,164.01,4.0,pop-film
+Dooriyan,Mohit Chauhan,BollywoodSad,Love Aj Kal,9.4/10,5F79ZdjOwGOhUKRHx94sr1,65.0,337360.0,False,0.523,0.714,7.0,-6.584,0.0,0.0511,0.633,0.0,0.0875,0.616,122.969,4.0,pop-film
+Yeh Hum Aa Gaye Hain Kahaan,"Lata Mangeshkar, Udit Narayan",BollywoodRomantic,Veer Zaara,9.4/10,7sSYkaAXRgnzoQYrGgrvlX,54.0,343066.0,False,0.48,0.753,5.0,-7.33,0.0,0.0454,0.347,0.000335,0.315,0.462,90.027,4.0,indian
+Aye Zindagi Gale Lagaa Le,Suresh Wadkar,BollywoodRomantic,Sadma,9.2/10,4Qnhgqm32HUt8rIOqURZ1w,52.0,330000.0,False,0.369,0.39,6.0,-8.315,0.0,0.0429,0.57,0.0,0.177,0.428,159.255,4.0,k-pop
+Surmayee Ankhiyon Mein,"Ilaiyaraaja, K.J. Yesudas",BollywoodRomantic,Sadma,9.2/10,5BOGGfhRkPzaHIoXKzD4Bb,48.0,276000.0,False,0.616,0.375,6.0,-7.464,0.0,0.0254,0.52,0.0,0.0636,0.47,96.351,4.0,k-pop
+Waada Raha Sanam,"Abhijeet, Alka Yagnik",BollywoodDanceRomantic,Khiladi,9.3/10,3SwkKcpCModXgfYCFn67CA,60.0,367934.0,False,0.578,0.626,0.0,-8.722,1.0,0.0411,0.772,0.000639,0.111,0.779,125.956,4.0,pop-film
+Tumse Hi Tumse,"Caralisa Monteiro, Shekhar Ravjiani",BollywoodRomantic,Anjaana Anjaani,9.6/10,6qNyL8lZuqFmy9ginJRQOZ,59.0,261559.0,False,0.7,0.526,0.0,-6.246,1.0,0.0355,0.0981,0.471,0.102,0.774,92.015,4.0,pop-film
+Shikdum,"Shaan, Shreya Ghoshal",BollywoodDanceRomantic,Dhoom,9.2/10,6BJxQbKyQSdBOBIuW5TTmi,44.0,327575.0,False,0.703,0.866,7.0,-5.637,1.0,0.061,0.156,0.00527,0.145,0.535,93.839,4.0,indian
+Alisha,"Anushka Manchanda, Salim Merchant",BollywoodDance,Pyaar Impossible,9.4/10,5LhYDk8wnGGeaQufZAe7ce,47.0,298788.0,False,0.746,0.737,7.0,-7.223,1.0,0.191,0.19,0.00743,0.088,0.611,94.937,4.0,folk
+Ae Mere Humsafar,"Alka Yagnik, Vinod Rathod",BollywoodRomantic,Baazigar,8.9/10,0dUbhFM18NyBDDpiktEQLk,63.0,355840.0,False,0.436,0.499,7.0,-12.909,0.0,0.0356,0.499,5.01e-05,0.308,0.551,103.104,4.0,k-pop
+Dil Kyun Yeh Mera,K.K.,BollywoodRomantic,Kites,9.5/10,5nHwX7e5XHnie22nuTFgda,62.0,333200.0,False,0.486,0.382,6.0,-6.183,1.0,0.0286,0.613,8.56e-05,0.149,0.164,125.918,3.0,pop-film
+Aadha Ishq,"Natalie Di Luccio, Shreya Ghoshal",BollywoodRomantic,Band Baaja Baaraat,9.6/10,4lKuVRhrSO9le6tRbgrpKC,50.0,283715.0,False,0.546,0.505,0.0,-9.909,1.0,0.0873,0.314,2.93e-05,0.0971,0.522,82.917,4.0,folk
+Ala Barfi,Mohit Chauhan,BollywoodDance,Barfi,9.6/10,6yipH0hUeAf4YPK40k1oIY,46.0,319226.0,False,0.767,0.516,7.0,-7.989,1.0,0.0457,0.557,0.0,0.108,0.67,127.942,4.0,indian
+Main To Raste Se Ja Raha Tha,"Alka Yagnik, Kumar Sanu",BollywoodRomantic,Coolie No. 1,9.0/10,1vYreQ2DeOhKFtHiGBrRuZ,49.0,318706.0,False,0.424,0.769,2.0,-9.792,1.0,0.107,0.669,0.00217,0.336,0.964,189.085,3.0,k-pop
+Saawali Si Raat,Arijit Singh,BollywoodRomantic,Barfi,9.8/10,4I5Xcdu5Hnki1aP0Uxbs4n,53.0,308253.0,False,0.485,0.291,9.0,-15.485,1.0,0.04,0.616,0.000345,0.238,0.195,139.859,3.0,indian
+Aaankhein Milayenge Darr Se,"K. Mohan, Neha Bhasin",BollywoodDance,Neerja,9.6/10,1hQcElFh9jzZnyLPfoMI9G,45.0,176750.0,False,0.725,0.703,5.0,-4.948,1.0,0.0741,0.433,0.0,0.0632,0.561,82.051,4.0,indian
+Hoshwalon Ko Khabar Kya,Jagjit Singh,BollywoodSad,Sarfarosh,9.4/10,5NbR7c5zrOZN3Dje3JVJEN,62.0,307000.0,False,0.527,0.447,6.0,-12.014,1.0,0.0311,0.243,0.0,0.255,0.536,94.051,4.0,k-pop
+Tere Bina,Rahat Fateh Ali Khan,BollywoodRomantic,Tezz,9.2/10,4f5kLqyOJ5ZPnalEVMQrB2,64.0,230948.0,False,0.649,0.716,7.0,-3.936,1.0,0.0384,0.268,4.51e-06,0.603,0.639,86.949,4.0,pop-film
+Aap Ki Khatir,Himesh Reshammiya,BollywoodRomantic,Aap Ki Khatir,9.3/10,35BIhZtcbYdYtVJz7tVbrG,56.0,296840.0,False,0.755,0.67,8.0,-11.099,0.0,0.0426,0.00309,0.0,0.0674,0.856,119.997,4.0,pop-film
+Rasiya,Shruti Pathak,BollywoodSensual,Kurbaan,8.5/10,31mhSMHWukJlWPEuzwO6cX,36.0,187253.0,False,0.738,0.489,11.0,-11.883,0.0,0.0604,0.455,0.00271,0.084,0.132,124.015,4.0,folk
+Tum Jo Aaye,Rahat Fateh Ali Khan,BollywoodRomantic,Once Upon A Time In Mumbai,9.4/10,2iZeKe5avjtKVmjfSFkpxd,66.0,286443.0,False,0.574,0.841,4.0,-4.449,1.0,0.0948,0.399,1e-06,0.205,0.927,83.706,4.0,indian
+Laal Ishq,Arijit Singh,BollywoodSad,Goliyon Ki Rasleela Ram-leela,9.5/10,4hXHlAc9ZOJY5pGbdfuWsa,59.0,387169.0,False,0.512,0.67,3.0,-5.792,1.0,0.027,0.034,0.0,0.309,0.446,105.957,4.0,pop-film
+Jiyein Kyun,Papon,BollywoodSad,Dum Maaro Dum,9.7/10,0up9rhm9qt2LW7cnoDFCMk,63.0,264962.0,False,0.393,0.609,4.0,-5.954,1.0,0.0415,0.0558,2.22e-06,0.107,0.347,71.377,4.0,indian
+Dil Chahta Hai,Shankar Mahadevan,BollywoodDance,Dil Chahta Hai,9.5/10,2r1CHpKRDdzHGJScn5UqjX,57.0,310080.0,False,0.813,0.554,10.0,-9.105,1.0,0.04,0.0906,1.23e-06,0.0629,0.782,103.953,4.0,pop-film
+Tumhi Dekho Naa,"Alka Yagnik, Sonu Nigam",BollywoodRomantic,Kabhi Alvida Naa Kehna,9.7/10,2ILhVeTkbDAYEvesCCBsNo,61.0,347453.0,False,0.525,0.448,2.0,-10.365,0.0,0.0391,0.572,1.51e-05,0.107,0.356,81.131,4.0,pop-film
+Kurbaan Hua,Vishal Dadlani,BollywoodDance,Kurbaan,9.7/10,1PH0yXNGtSZbL2eufpgFJ4,49.0,259360.0,False,0.54,0.718,2.0,-6.169,0.0,0.0429,0.022,0.000119,0.248,0.526,166.003,4.0,folk
+Nagada Nagada,"Javed Ali, Sonu Nigam",BollywoodDance,Jab We Met,9.2/10,2W6bC4K4e6y42HnYTA5yHO,55.0,228469.0,False,0.757,0.942,9.0,-4.13,0.0,0.0461,0.158,0.00784,0.507,0.728,120.004,4.0,indian
+Main Tujhse Pyaar Nahin Karta,Papon,BollywoodSad,Baby,9.4/10,6WJmV4oAl4sNZLwQyMAX6C,31.0,252615.0,False,0.31,0.337,9.0,-9.779,1.0,0.0293,0.751,0.0,0.0917,0.303,72.87,4.0,folk
+Ishq Tera,"Shreya Ghoshal, Sonu Nigam",BollywoodRomantic,Ishq Tera,9.4/10,1aUfggX5E0nKDikNuiDQ3D,58.0,211931.0,False,0.438,0.689,6.0,-5.387,1.0,0.0479,0.117,7.23e-06,0.154,0.507,120.668,5.0,hip-hop
+Aap Ki Kashish,Himesh Reshammiya,BollywoodRomantic,Aashiq Banaya Aapne,9.4/10,35Rrbt58ADLxyo1lu7xhZu,58.0,333653.0,False,0.69,0.78,8.0,-7.412,0.0,0.0489,0.117,0.0,0.0696,0.718,110.963,4.0,pop-film
+Bhool Bhulaiyaa,Neeraj Shridhar,BollywoodDance,Bhool Bhulaiyaa,9.3/10,6CCV7FeYgEQ7Ekbes6B36Q,61.0,325033.0,False,0.843,0.9,5.0,-4.602,0.0,0.0375,0.31,3.09e-05,0.0576,0.89,108.015,4.0,indian
+Shukran Allah,"Salim Merchant, Shreya Ghoshal, Sonu Nigam",BollywoodRomantic,Kurbaan,9.6/10,3nKEiJUeaWn8q2O9I1xwlB,64.0,290053.0,False,0.432,0.695,1.0,-8.022,1.0,0.111,0.732,0.0014,0.274,0.513,116.153,3.0,folk
+Tere Naina,"Shankar Mahadevan, Shreya Ghoshal",BollywoodRomantic,Chandni Chowk To China,9.6/10,7u5B4ptccyg8T7NPfByhE7,59.0,255721.0,False,0.758,0.377,6.0,-10.224,0.0,0.0511,0.544,7.65e-05,0.0904,0.624,139.932,4.0,pop-film
+Main Hoon Na,Abhijeet,BollywoodSad,Main Hoon Na,9.5/10,0v7rJIwQ2xeB1W19eU5IQS,61.0,361066.0,False,0.48,0.681,5.0,-8.002,1.0,0.163,0.284,0.0,0.125,0.74,88.003,4.0,pop-film
+Rabba Main Toh Mar Gaya Oye,Shahid Mallya,BollywoodRomantic,Mausam,9.6/10,0UlJKSmbpSPaRxUnr0lpgH,50.0,280520.0,False,0.577,0.821,9.0,-4.553,1.0,0.0545,0.331,0.0,0.295,0.536,87.984,4.0,indian
+Ik Tu Hi Tu Hi,Hans Raj Hans,BollywoodDevotional,Mausam,9.5/10,7AtftHwt5KYYhJUaY5rvkv,41.0,431189.0,False,0.367,0.732,8.0,-7.335,1.0,0.0562,0.309,0.0,0.0625,0.722,72.559,4.0,indian
+Sultan (Mashup),Multiple,BollywoodDance,Sultan,8.7/10,3kSBSSsXtebECjCggW87yq,57.0,280137.0,False,0.669,0.866,2.0,-6.628,1.0,0.0499,0.0589,0.0,0.0463,0.288,119.992,4.0,pop-film
+Aankhon Aankhon (Remix),Yo Yo Honey Singh,BollywoodDance,Bhaag Johnny,9.2/10,78PDj0uocOvtSJCdOt65qy,59.0,244831.0,False,0.746,0.988,10.0,-4.565,0.0,0.0637,0.29,0.00218,0.131,0.61,130.042,4.0,hip-hop
+Behti Hawa Sa Tha Woh,"Shaan, Shantanu Moitra",BollywoodSad,3 Idiots,9.4/10,2XfmRXh6SsEk22Hz8zahl3,60.0,302142.0,False,0.623,0.474,0.0,-10.532,1.0,0.0382,0.384,2.39e-05,0.0931,0.379,139.981,4.0,pop-film
+Sanam Teri Kasam (Reprise),"Mohammed Irfan, Palak Muchhal",BollywoodSad,Sanam Teri Kasam,9.4/10,1PDREqVNvmphIoNac3Vz8c,62.0,314000.0,False,0.621,0.551,0.0,-6.871,0.0,0.0328,0.289,0.0,0.234,0.229,149.958,4.0,pop-film
+Chaska,Krishna Beura,BollywoodDance,Badmaash Company,9.3/10,4NXCb9SiScRgMqlUnPwdKE,47.0,314226.0,False,0.832,0.822,7.0,-10.496,1.0,0.0565,0.506,1.6e-06,0.214,0.927,100.004,4.0,indian
+Fatal Attraction,"Natalie Di Luccio, Salim Merchant",BollywoodDance,Ladies Vs Ricky Bahl,9.5/10,0YdqJvzskkaZojiWkZTMCa,35.0,213864.0,False,0.59,0.758,0.0,-6.515,0.0,0.0382,0.0252,0.584,0.341,0.228,129.939,4.0,folk
+Yeh Tera Ghar Yeh Mera Ghar,Jagjit Singh,Bollywood,Saath Saath,9.1/10,6WXzd4sLgTRu4YLRikRHbU,48.0,314133.0,False,0.668,0.626,7.0,-7.304,1.0,0.0307,0.51,0.0,0.337,0.8,119.407,3.0,k-pop
+Ghar,"Mohit Chauhan, Nikhita Gandhi",BollywoodSad,Jab Harry Met Sejal,9.7/10,7EDsUT0289qe2W6N2vTe47,42.0,220909.0,False,0.471,0.684,1.0,-7.727,1.0,0.0542,0.757,0.000163,0.141,0.359,109.914,4.0,indian
+Aaj Din Chadheya,Rahat Fateh Ali Khan,BollywoodRomantic,Love Aaj Kal,9.4/10,4NmWv6PEGEAmorN5UN9fRo,67.0,315013.0,False,0.53,0.701,9.0,-4.54,1.0,0.0823,0.536,8.09e-06,0.118,0.818,171.856,4.0,pop-film
+Hairat,Lucky Ali,BollywoodDance,Anjaana Anjaani,9.6/10,6512hyAQxOng8v4R71IV47,59.0,247072.0,False,0.618,0.765,9.0,-5.492,0.0,0.0661,0.0111,0.000363,0.122,0.439,104.004,4.0,pop-film
+Hairat,Lucky Ali,BollywoodDance,Anjaana Anjaani,9.6/10,6512hyAQxOng8v4R71IV47,59.0,247072.0,False,0.618,0.765,9.0,-5.492,0.0,0.0661,0.0111,0.000363,0.122,0.439,104.004,4.0,pop-film
+Shikayatein,Amit Trivedi,BollywoodSad,Lootera,9.5/10,1veNS1osFHTWf2G6q5AbuQ,48.0,270169.0,False,0.237,0.423,7.0,-8.874,1.0,0.0304,0.329,0.00022,0.148,0.154,78.05,4.0,indian
+Genda Phool,"Rajat Dholakia, Shraddha Pandit, Sujata Majumdar, V.N. Mahathi",BollywoodDance,Delhi-6,9.4/10,15Vuw407y6UWIPUfGrpJ1e,61.0,168240.0,False,0.734,0.355,10.0,-10.605,0.0,0.083,0.296,0.000135,0.124,0.584,193.922,4.0,pop-film
+Jannatein Kahan,K.K.,BollywoodDance,Jannat 2,9.7/10,62wnQra2VgCUyHO3BUIAcr,50.0,228093.0,False,0.545,0.77,0.0,-6.102,1.0,0.0655,0.308,2.8e-05,0.167,0.696,159.975,4.0,indian
+Pal Pal Har Pal,"Shreya Ghoshal, Sonu Nigam",BollywoodRomantic,Lage Raho Munna Bhai,9.3/10,6TMfIoPi0DdkxRxpARTnUv,58.0,273146.0,False,0.639,0.233,4.0,-12.47,1.0,0.0345,0.868,0.0,0.151,0.607,136.772,4.0,pop-film
+Allah Hafiz,K.K.,BollywoodDance,Bhool Bhulaiyaa,9.5/10,7CMyoI8zAFAUhMnQ5NzNnu,49.0,270469.0,False,0.683,0.975,7.0,-3.48,1.0,0.068,0.0719,0.000384,0.325,0.745,103.026,4.0,indian
+Besharmi Ki Height (Remix),"Benny Dayal, Shalmali Kholgade",BollywoodDance,Main Tera Hero,9.3/10,1qtl3vB0uqciZ94g3S6TO7,58.0,289353.0,False,0.708,0.946,7.0,-4.519,1.0,0.0434,0.128,0.0,0.559,0.477,130.99,4.0,pop-film
+Moh Moh Ke Dhaage (Female),Monali Thakur,BollywoodRomance,Dum Laga Ke Haisha,9.2/10,7uubRr0u9Zxc1Y84hEn7Xf,63.0,322899.0,False,0.585,0.399,2.0,-8.133,1.0,0.0286,0.849,3.47e-06,0.123,0.349,128.03,4.0,pop-film
+Mera Dil Bhi Kitna Pagal Hai,"Alka Yagnik, Kumar Sanu, S.P. Balasubrahmanyam",BollywoodRomantic,Saajan,9.0/10,5doN1AbRIHIgpGMtRAjqRn,59.0,324893.0,False,0.474,0.498,8.0,-10.146,1.0,0.0302,0.725,0.0,0.0852,0.759,100.93,4.0,pop-film
+Do Pal,"Lata Mangeshkar, Sonu Nigam",BollywoodRomanticSad,Veer Zaara,9.4/10,7fyIuR4aaWb6iltlAoSkxF,61.0,265926.0,False,0.247,0.556,11.0,-7.514,1.0,0.0376,0.635,0.000436,0.146,0.371,168.823,4.0,indian
+Woh Lamhe Woh Baatein,Atif Aslam,BollywoodSad,Zeher,9.4/10,5fwRhPXAvGgzUxW62ZCvEg,66.0,320040.0,False,0.465,0.822,8.0,-4.826,0.0,0.066,0.136,0.000442,0.0898,0.405,89.761,4.0,pop-film
+Tip Tip Barsa Pani,"Alka Yagnik, Udit Narayan",BollywoodDance,Mohra,8.3/10,0VPVC9SAd50YMPhHfCz7F6,53.0,363013.0,False,0.602,0.874,5.0,-8.529,0.0,0.0377,0.521,0.0313,0.113,0.691,103.198,4.0,k-pop
+Tu Meri (Remix),Vishal Dadlani,BollywoodDance,Bang bang,9.3/10,2E2G88mTTJjbbmEpqTkbaV,62.0,257089.0,False,0.679,0.687,8.0,-5.522,1.0,0.0294,0.0779,0.0,0.704,0.424,127.961,4.0,hip-hop
+Chikini Chameli (Remix),Shreya Ghoshal,BollywoodDance,Agneepath,9.0/10,1vSXwYeKnzsVvekSpqVabx,62.0,301586.0,False,0.693,0.956,1.0,-5.012,0.0,0.071,0.289,0.0,0.294,0.665,90.005,4.0,hip-hop
+Dancing Jodi,"Labh Janjua, Sunidhi Chauhan",BollywoodDance,Rab Ne Bana Di Jodi,9.3/10,2YNgcIiD73XsXFNM3UuxlM,50.0,239647.0,False,0.704,0.903,5.0,-7.384,0.0,0.0879,0.0159,0.572,0.0818,0.651,131.988,4.0,folk
+Hookah Bar (Remix),"Aman Trikha, Himesh Reshammiya, Vineet Singh",BollywoodDance,Khiladi 786,9.3/10,4AoQVhME8Ko6LNm4lV2wwQ,67.0,254351.0,False,0.73,0.656,11.0,-5.07,1.0,0.0294,0.00797,0.00271,0.108,0.743,131.04,4.0,pop-film
+Fevicol Se (Remix),"Mamta Sharma, Wajid",BollywoodDance,Dabangg 2,8.6/10,0wEgK7RKkB1R6sR5Nrwh5g,58.0,289865.0,False,0.752,0.822,5.0,-8.471,0.0,0.102,0.131,0.0,0.27,0.917,119.966,4.0,pop-film
+Ik Junoon,Vishal Dadlani,BollywoodDance,Zindagi Na Milegi Dobara,9.5/10,7e6qTHVfRdaYsio90s1fHC,60.0,299119.0,False,0.79,0.848,2.0,-7.798,1.0,0.0508,0.364,0.00147,0.148,0.641,127.034,4.0,hip-hop
+Kya Mujhe Pyar Hai,K.K.,BollywoodRomantic,Woh Lamhe,9.6/10,3HFjh7QljnUCBLsoTwMuTj,64.0,266653.0,False,0.644,0.818,6.0,-5.924,0.0,0.0549,0.431,2.62e-05,0.0806,0.789,118.477,4.0,pop-film
+Mere Khwabon Mein Tu,"Alka Yagnik, Kumar Sanu",BollywoodRomantic,Gupt,9.0/10,0LdJcUxGJywXLcxdXZ4wsb,48.0,335000.0,False,0.712,0.741,7.0,-7.971,0.0,0.116,0.179,2.78e-06,0.078,0.54,114.975,4.0,k-pop
+Baari Barsi,"Harshdeep Kaur, Salim Merchant",BollywoodDance,Band Baaja Baaraat,9.1/10,16168M9xvIA5FqGlurQfsv,43.0,282697.0,False,0.668,0.596,1.0,-10.061,0.0,0.204,0.105,5.43e-06,0.318,0.786,109.947,4.0,folk
+Is Pal,"Shreya Ghoshal, Sonu Nigam",BollywoodRomantic,Aaja Nachle,9.6/10,2wrKKhL0tTEbkbFPnIFq8u,41.0,239908.0,False,0.674,0.494,4.0,-10.19,0.0,0.0342,0.942,0.0908,0.105,0.595,124.978,4.0,folk
+Senorita (Remix),"Abhay Deol, Farhan Akhtar, Hrithik Roshan",BollywoodDance,Zindagi Na Milegi Dobara,9.4/10,3TAhWtQnpoL5Vl9VQPl9fU,64.0,229575.0,False,0.701,0.681,9.0,-6.442,1.0,0.0466,0.134,0.0,0.064,0.81,122.539,4.0,pop-film
+Dil Kya Kare,Adnan Sami,BollywoodRomantic,Salaam-E-Ishq,9.5/10,648GXyKI62FhbeBq0levWr,61.0,327880.0,False,0.76,0.547,7.0,-9.386,1.0,0.0351,0.0957,1.04e-05,0.12,0.667,95.023,4.0,pop-film
+Mere Sang,Sunidhi Chauhan,BollywoodRomantic,New York,9.5/10,585SYEI9JiuPwTifUycHe0,46.0,388362.0,False,0.624,0.535,0.0,-10.531,1.0,0.0376,0.642,5.31e-06,0.114,0.577,114.867,4.0,indian
+Chura Lo Dil Mera,"Kumar Sanu, Sanjivani",BollywoodRomantic,Kareeb,9.3/10,7rwZD6MHLSuF2d9h5bnZPz,55.0,474653.0,False,0.613,0.696,8.0,-9.486,0.0,0.0504,0.136,0.00222,0.053,0.874,122.056,4.0,k-pop
+Pyaar Tune Kya Kiya,"Alka Yagnik, Sonu Nigam",BollywoodDance,Pyaar Tune Kya Kiya,9.3/10,73VzVNv23PBqUPyqxRHMZR,52.0,215063.0,False,0.543,0.602,8.0,-10.354,0.0,0.0389,0.624,3.14e-06,0.545,0.382,89.979,4.0,k-pop
+Labon Ko,K.K.,BollywoodRomantic,Bhool Bhulaiyaa,9.5/10,5WncH5iZ5GFlnXm7jKEXVP,63.0,341027.0,False,0.63,0.837,9.0,-4.635,0.0,0.0387,0.329,0.00271,0.159,0.473,107.997,4.0,indian
+Jingle Jingle,"Farhid, Master Saleem, Mohit Chauhan",BollywoodDance,Badmaash Company,9.4/10,2FBRgW06SywHMkN4WtNLtB,43.0,267859.0,False,0.776,0.477,8.0,-13.406,1.0,0.173,0.36,0.0,0.25,0.695,92.02,4.0,indian
+Blue (Theme),"Dilshad, Jaspeert Singh, Neha Kakkar, Raqeeb Aalam, Sonu Kakkar",BollywoodDance,Blue,9.5/10,18WI5LEikfhXo606KbapYf,53.0,118153.0,False,0.707,0.314,6.0,-14.06,0.0,0.0377,0.646,0.0288,0.186,0.335,114.978,4.0,chill
+Hai Rama,"Hariharan, Swarnalatha",BollywoodDance,Rangeela,9.1/10,0ZGicTeWpoIMpJax3NAuhn,57.0,407000.0,False,0.48,0.395,6.0,-11.017,1.0,0.093,0.317,0.0,0.0943,0.464,84.692,5.0,pop-film
+Koi Mil Gaya,"K. S. Chithra, Udit Narayan",BollywoodRomantic,Koi Mil Gaya,9.2/10,5L9fLNHSj5SuGvJRljdWJb,60.0,437693.0,False,0.7,0.687,2.0,-9.292,1.0,0.0504,0.503,1.2e-05,0.057,0.815,136.028,4.0,pop-film
+Senorita,"Abhay Deol, Farhan Akhtar, Hrithik Roshan",BollywoodDance,Zindagi Na Milegi Dobara,9.5/10,3TAhWtQnpoL5Vl9VQPl9fU,64.0,229575.0,False,0.701,0.681,9.0,-6.442,1.0,0.0466,0.134,0.0,0.064,0.81,122.539,4.0,pop-film
+Jeeye To Jeeye Kaise (Duet Version),"Anuradha Paudwal, Kumar Sanu, S.P. Balasubrahmanyam",BollywoodRomantic,Saajan,8.8/10,0rvNTSDuANSUSsKjeMvC2p,58.0,209960.0,False,0.486,0.489,0.0,-11.968,1.0,0.0306,0.249,0.0,0.156,0.682,128.731,4.0,pop-film
+Rab Ka Shukrana,Mohit Chauhan,BollywoodRomantic,Jannat 2,9.6/10,2VJIaxgWeyw9loL1sqKl7c,51.0,299573.0,False,0.602,0.559,10.0,-6.203,0.0,0.0426,0.615,0.0,0.131,0.44,122.017,4.0,indian
+Tumsa Koi Pyaara,"Alka Yagnik, Kumar Sanu",BollywoodRomantic,Khuddar,9.1/10,6Y9PsNU0NxF2Jc4uYGHXJC,57.0,201136.0,False,0.401,0.386,9.0,-11.555,0.0,0.0865,0.598,0.0891,0.199,0.484,87.989,4.0,pop-film
+Ali Maula,Salim Merchant,BollywoodMotivational,Kurbaan,9.5/10,5HpnLY6fuuYilWgbD5oIC1,44.0,279173.0,False,0.693,0.456,2.0,-9.658,1.0,0.0496,0.0927,5.52e-05,0.111,0.333,129.996,4.0,folk
+Saawan Mein Lag Gayi Aag,Mika Singh,BollywoodDance,Woodstock Villa,8.8/10,6oloWgrErtc8dG2WiV55gn,61.0,226615.0,False,0.792,0.813,0.0,-3.687,1.0,0.0513,0.388,2.29e-05,0.0541,0.868,130.058,4.0,hip-hop
+Let It Be,Shaan,BollywoodDance,Desi Boyz,9.3/10,0l1JCo6HrRemmzvFfqudtv,44.0,253100.0,False,0.665,0.7,8.0,-6.781,1.0,0.0663,0.126,4.52e-06,0.116,0.861,172.0,4.0,indian
+Dua,"Kailash Kher, Marianne D'cruz Aiman, Sukhwinder Sing",BollywoodDance,Kurbaan,9.4/10,0GUx1ve7zMSaJPB2YTN4fV,34.0,299173.0,False,0.73,0.817,0.0,-6.917,1.0,0.133,0.0798,0.00281,0.169,0.713,102.009,4.0,folk
+Hai Jaana Hai Jaana,Sujatha Mohan,BollywoodDance,Pukar,7.1/10,4LqVwsJl9trw20D710YfGi,26.0,259200.0,False,0.704,0.441,7.0,-14.391,1.0,0.0472,0.314,0.000886,0.084,0.116,117.975,4.0,malay
+O Haseena Zulfonwale Jane Jahan,"Asha Bhosle, Mohammed Rafi",BollywoodDance,Teesri Manzil,9.2/10,6kXGGT1zngi3GsxgCbxclU,56.0,415236.0,False,0.387,0.649,0.0,-5.197,1.0,0.0571,0.681,5.57e-06,0.3,0.779,92.682,4.0,pop-film
+Mitra,"Amitabh Bhattacharya, Salim Merchant",BollywoodSad,Band Baaja Baaraat,9.5/10,5NpmzFJuPJr6tHVGlJlSeE,36.0,242573.0,False,0.612,0.604,0.0,-8.664,1.0,0.0226,0.0977,1.34e-05,0.151,0.423,95.003,4.0,folk
+Pankhon Ko,Salim Merchant,BollywoodSad,Rocket Singh,9.6/10,0d1PUwvlNvCKfypNaaKJoz,41.0,232489.0,False,0.522,0.253,2.0,-13.093,1.0,0.0346,0.897,0.00105,0.131,0.523,159.843,4.0,folk
+Haule Haule (Remix),"Hard Kaur, Sukhwinder Singh",BollywoodDance,Rab Ne Bana Di Jodi,9.5/10,2UKK9UEbKlykbmLVP1zWIQ,63.0,263967.0,False,0.712,0.776,5.0,-7.424,0.0,0.213,0.541,2.17e-06,0.0896,0.96,89.934,4.0,hip-hop
+Yeh Haseen Vadiyan Yeh Khula Aasman,"K. S. Chithra, S. P. Balasubramanyam",BollywoodRomantic,Roja,9.1/10,6NmGIj2leVHRKkHEGyechJ,63.0,320013.0,False,0.64,0.295,5.0,-16.357,1.0,0.0397,0.425,2.05e-06,0.0804,0.107,121.903,4.0,pop-film
+Jiya Dhadak Dhadak Jaye,Rahat Fateh Ali Khan,BollywoodRomantic,Kalyug,9.2/10,5wQlXgGVSwvBVKXf5lmWhp,60.0,319480.0,False,0.677,0.533,0.0,-9.741,1.0,0.0343,0.157,5.92e-05,0.121,0.398,119.954,4.0,pop-film
+Aao Milo Chalo,"Shaan, Ustad Sultan Khan",BollywoodDance,Jab We Met,9.7/10,6ocOeSjnWPcSTaSsi0zIdY,62.0,325933.0,False,0.504,0.787,7.0,-5.948,0.0,0.0605,0.412,0.0,0.323,0.49,114.772,4.0,indian
+Sooraj Dooba Hai Yaron (Remix),"Aditi Singh Sharma, Arijit Singh",BollywoodDance,Roy,9.4/10,48pyUxg9RYuwie5M9R7qRn,64.0,264854.0,False,0.616,0.75,2.0,-4.629,1.0,0.0594,0.172,0.0,0.137,0.434,128.051,4.0,pop-film
+G Phaad Ke (Remix),"Divya Kumar, Shefali Alvarez",BollywoodDance,Happy Ending,9.4/10,3cTJHpoAx4DRKBaVmBb6eU,44.0,193012.0,False,0.846,0.747,0.0,-5.998,0.0,0.0694,0.0694,0.0,0.144,0.79,128.007,4.0,folk
+Meherbani (Remix),Jubin Nautiyal,BollywoodDance,The Shaukeens,9.6/10,55LK166LWHOpXOroZ5g82J,65.0,243591.0,False,0.41,0.455,4.0,-8.071,1.0,0.0316,0.731,0.0,0.185,0.361,90.993,4.0,pop-film
+Tujhko Jo Paaya,Mohit Chauhan,BollywoodRomance,Crook,9.6/10,62kyw2ux2p0CZ7pKWtM6QO,58.0,184826.0,False,0.598,0.236,9.0,-9.733,1.0,0.0363,0.845,0.0,0.109,0.413,149.839,4.0,indian
+Chammak Challo (Remix),"Akon, Hamsika Iyer",BollywoodDance,Ra-One,9.3/10,0EH7sgeiFqDa3eS7ieW2zs,71.0,227091.0,False,0.742,0.879,0.0,-4.274,0.0,0.0328,0.0696,7.17e-06,0.0981,0.936,133.946,4.0,dance
+Ek Din Aap,"Alka Yagnik, Kumar Sanu",BollywoodDanceRomantic,Yes Boss,9.5/10,5fq7CGNYZKJm38HbLwMg9h,59.0,266066.0,False,0.462,0.375,4.0,-13.184,1.0,0.0309,0.642,0.0,0.189,0.612,145.35,3.0,pop-film
+Baatein Kuch Ankahee,"Adnan Sami, Pritam Chakraborty",BollywoodRomantic,Life In A Metro,9.5/10,5arambGXhSW6TZUR9L0tSw,55.0,275413.0,False,0.658,0.537,0.0,-7.604,1.0,0.0281,0.156,2.88e-06,0.176,0.231,121.968,4.0,indian
+Ajnabi,Zebunnisa Bangash,BollywoodRomantic,Madras Cafe,9.3/10,0dYNiMZm5bNu7ap0EQT2qD,35.0,317113.0,False,0.397,0.188,8.0,-11.135,1.0,0.0394,0.947,1.23e-05,0.121,0.368,174.146,3.0,singer-songwriter
+Chaar Botal Vodka (Remix),Yo Yo Honey Singh,BollywoodDance,Ragini MMS 2,9.1/10,0QHEWicUbdyWuHsMcVd1Ka,59.0,225837.0,False,0.877,0.881,4.0,-3.713,0.0,0.0713,0.421,0.000345,0.12,0.874,123.024,4.0,hip-hop
+Sheila Ki Jawani (Remix),"Sunidhi Chauhan, Vishal Dadlani",BollywoodDance,Tees Maar Khan,8.9/10,6VbmeIWTbNHM5uqoW7GTE4,63.0,281707.0,False,0.803,0.859,6.0,-4.405,0.0,0.185,0.305,6.18e-05,0.553,0.631,101.007,4.0,pop-film
+Kaisi Hai Ye Udaasi,Kailash Kher,BollywoodSad,Karthik Calling Karthik,9.5/10,5q92JEyY1Cqm5XTcNo012d,35.0,365017.0,False,0.556,0.357,2.0,-11.557,1.0,0.0393,0.284,0.00334,0.109,0.15,84.936,4.0,folk
+Na Tum Jano Na Hum,Lucky Ali,BollywoodRomantic,Kaho Naa.... Pyaar Hai,9.1/10,7s6yy0SWZ4rluoQZsvJa2D,59.0,383213.0,False,0.507,0.519,9.0,-11.197,1.0,0.0451,0.325,0.00062,0.0566,0.584,179.461,4.0,pop-film
+Ainvayi Ainvayi (Dilli Club Mix),"Abhijit Vaghani, Master Saleem, Sunidhi Chauhan",BollywoodDance,Band Baaja Baaraat,9.5/10,74AqVxZ3oXwJ8olHssBUG3,58.0,267624.0,False,0.689,0.742,3.0,-7.571,0.0,0.0413,0.0339,0.0046,0.0928,0.876,155.986,4.0,folk
+Anjaana Anjaani Ki Kahani,"Monali Thakur, Nikhil Dsouza",BollywoodSad,Anjaana Anjaani,9.3/10,3pNxVP6r45iUho1uxEYdj9,51.0,285051.0,False,0.682,0.97,2.0,-5.332,1.0,0.0459,0.00591,0.171,0.0448,0.959,137.954,4.0,indian
+Party On My Mind (Remix),"Shefali Alvares, Yo Yo Honey Singh",BollywoodDance,Race 2,9.2/10,5Rn1DPzSzUktbhuNDDJocS,61.0,222133.0,False,0.715,0.864,11.0,-5.013,0.0,0.0751,0.0188,0.0,0.719,0.57,122.016,4.0,pop-film
+Sau Tarah Ke (Revisited),"Abhijeet Sawant, Aditi Singh Sharma ·",BollywoodDance,Dishoom,7.5/10,54SQet8YMttOgTqDNGcGpe,57.0,238994.0,False,0.702,0.773,11.0,-4.79,1.0,0.0618,0.0469,0.0,0.171,0.719,133.888,4.0,indian
+Saaiyaan,Salim Sulaiman,BollywoodSad,Heroine,9.7/10,4lSs8Q2cYcrEy2aps8MPgx,48.0,210133.0,False,0.491,0.556,5.0,-6.023,1.0,0.0273,0.701,1.46e-06,0.0849,0.413,100.008,1.0,folk
+Khudaya Khair,"Akriti Kakar, Monali Thakur, Pritam, Soham Chakraborty",BollywoodDance,Billu,10-Oct,2XYyriLyJSuGj4FN7QoNmM,61.0,280557.0,False,0.573,0.746,7.0,-5.699,1.0,0.0705,0.45,0.0,0.162,0.807,171.949,4.0,indian
