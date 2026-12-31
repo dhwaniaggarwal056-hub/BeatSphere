@@ -1,2 +1,281 @@
-# BeatSphere-2.0
-C++ and Qt-based music library application prototype using Data Structures and Algorithms.
+# 🎵 BeatSphere
+### Intelligent Music Playlist and Recommendation System
+
+BeatSphere is a desktop music application prototype developed as a team project. It is C++ based music library, playlist management and recommendation application developed using the Qt Framework. It combines an interactive graphical user interface with the practical implementation of Data Structures and Algorithms to provide an organized platform for exploring music, managing playlists, searching songs and discovering similar tracks.
+
+The project uses a dataset of 509 Bollywood songs and demonstrates the integration of various data structures, searching and sorting algorithms, graph based recommendations and Object Oriented Programming concepts.
+
+---
+
+##  Features
+
+### 1. Music Library and Searching
+- Display all available songs.
+- Search songs by title, artist, genre and album using Linear Search.
+- Search songs by exact title using Binary Search.
+- Generate autocomplete suggestions using Trie.
+
+### 2. Sorting Algorithms
+- **Merge Sort:** Sort songs by title.
+- **Counting Sort:** Sort songs by popularity.
+- **Radix Sort:** Sort songs by ID.
+- **Quick Sort:** Sort playlists by rating.
+- **Bucket Sort:** Sort playlists by duration.
+
+### 3. Playlist Management
+- Create and manage custom playlists.
+- Add and remove songs from playlists.
+- Display playlist contents.
+- Navigate between current, next and previous songs.
+- Toggle playlist repeat mode.
+- Maintain playlist data using local file persistence.
+
+### 4. Playback and Queue Management
+- Maintain recently played songs using a Stack.
+- Add songs to the up-next queue.
+- Display upcoming songs.
+- Play the next queued song.
+
+### 5. Graph Based Recommendations
+- Build a graph representing relationships between songs.
+- Perform Breadth First Search (BFS).
+- Perform Depth First Search (DFS).
+- Recommend similar songs based on common song attributes.
+
+### 6. Ranking and Analysis
+- Display the top 10 songs using Max Heap.
+
+---
+
+## Frontend and User Interface
+
+BeatSphere features a graphical desktop interface developed using **Qt 6.5+ and Qt Widgets**.
+
+The application includes five main sections:
+
+| Section | Description |
+|---|---|
+| Home | Welcome dashboard, music search and popular song collections |
+| Music Library | Browse, search, filter and sort songs |
+| Playlists | Create, manage and navigate through custom playlists |
+| Recommendations | Discover similar songs and playlist based recommendations |
+| Top Charts | Explore popular and highly ranked songs |
+
+The interface uses interactive buttons, navigation controls, search fields, tables and custom styling to provide an organized music management experience.
+
+---
+
+## Technologies and Frameworks
+
+- **Programming Language:** C++
+- **GUI Framework:** Qt 6.5+
+- **UI Components:** Qt Widgets
+- **Build System:** CMake 3.19+
+- **Core Concepts:** Data Structures and Algorithms
+- **Programming Paradigm:** Object-Oriented Programming
+- **Data Storage:** CSV Dataset and Local File Persistence
+- **Resource Management:** Qt Resource System (QRC)
+- **Development Environment:** Qt Creator
+
+---
+
+## Data Structures Implemented
+
+| Data Structure | Application |
+|---|---|
+| Array | Music library storage |
+| Circular Doubly Linked List | Playlist management and navigation |
+| Stack | Recently played songs |
+| Queue | Up-Next song management |
+| Trie | Autocomplete suggestions |
+| Graph | Song relationships and recommendations |
+| Max Heap | Top 10 song ranking |
+
+## Algorithms Implemented
+
+**Searching Algorithms**
+- Linear Search
+- Binary Search
+- Trie based Autocomplete
+
+**Sorting Algorithms**
+- Merge Sort
+- Quick Sort
+- Radix Sort
+- Bucket Sort
+- Counting Sort
+
+**Graph Traversal Algorithms**
+- Breadth First Search (BFS)
+- Depth First Search (DFS)
+
+**Other Techniques**
+- Similarity based song recommendation
+- Max Heap operations
+
+---
+
+## Dataset
+
+The project uses a dataset of **509 Bollywood songs** collected from Kaggle.
+
+Each song contains attributes such as:
+
+- Song title
+- Artist
+- Genre
+- Album
+- Year
+- Duration
+- Popularity
+- Rating
+- Danceability
+- Energy
+
+These attributes are utilized for searching, sorting, playlist organization, song ranking and generating music recommendations.
+
+The dataset is included in the project resources for application use.
+
+---
+
+## Application Screenshots
+
+The application consists of five main graphical sections:
+
+### Home Dashboard
+<img width="1917" height="1015" alt="Screenshot 2026-12-31 155433" src="https://github.com/user-attachments/assets/db15dd83-aea7-43b2-aea8-d244cbd1924b" />
+
+
+### Music Library
+<img width="1917" height="1016" alt="Screenshot 2026-12-31 155501" src="https://github.com/user-attachments/assets/ddef7a35-6ac1-428b-8dfb-0fc02a18724b" />
+
+
+### Playlist Management
+<img width="1917" height="1017" alt="Screenshot 2026-12-31 155726" src="https://github.com/user-attachments/assets/ba9ca55a-ca72-4247-b105-ac9d565bcf29" />
+
+
+### Song Recommendations
+<img width="1917" height="1017" alt="Screenshot 2026-12-31 155817" src="https://github.com/user-attachments/assets/0bb6b570-5e77-4538-84e6-d7a0016d21d3" />
+
+
+### Top Charts
+<img width="1917" height="1015" alt="Screenshot 2026-12-31 155857" src="https://github.com/user-attachments/assets/37f1d06f-6f0f-4ca0-861b-37c93d58cfb9" />
+
+
+---
+
+## Project Structure
+
+```text
+BeatSphere/
+│
+├── CMakeLists.txt
+├── main.cpp
+├── mainwindow.cpp
+├── mainwindow.h
+├── mainwindow.ui
+├── resources.qrc
+│
+├── song.h
+├── musiclibrary.h
+├── MYPLAYLIST.h
+├── playlistmanager.h
+├── recommendationsystem.h
+├── maxheap.h
+│
+├── bollywood_songs_dataset.csv
+├── README.md
+└── .gitignore
+```
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+Make sure the following are installed:
+
+- C++ compiler (GCC, MinGW or MSVC).
+- CMake 3.19 or later.
+- Qt 6.5 or later.
+- Qt Core and Qt Widgets modules.
+- Qt Creator (recommended).
+
+### Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/dhwaniaggarwal056-hub/BeatSphere.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd BeatSphere
+```
+
+**3. Open the project**
+
+Open `CMakeLists.txt` using Qt Creator.
+
+**4. Configure the project**
+
+Select a compatible Qt 6.5+ kit and configure the CMake build.
+
+**5. Build and run**
+
+Build the project and launch the BeatSphere application from Qt Creator.
+
+---
+
+## Deployment
+
+BeatSphere is structured as a locally executable Qt desktop application.
+
+The project uses CMake for build configuration and includes Qt deployment-script generation support.
+
+The deployment configuration can be used to prepare the application and its required Qt dependencies for distribution.
+
+**Potential future deployment enhancements:**
+- Package the application into standalone desktop releases.
+- Support distribution across multiple operating systems.
+- Improve installation and application update mechanisms.
+- Explore cloud-based services for online music library synchronization.
+
+---
+
+## Team Members and Contributions
+
+BeatSphere was collaboratively developed by three team members as part of a Data Structures project.
+
+| Team Member | Contributions |
+|---|---|
+| **Shatakshi Bhagat** |  Music library operations, Linear Search, Binary Search, Trie Autocomplete, Merge Sort, Counting Sort and Radix Sort |
+| **Sonali Gupta** |  Playlist management, playback navigation, recently played history and Up-Next queue |
+| **Dhwani Agarwal** | Quick Sort, Bucket Sort, graph construction, BFS, DFS, song recommendations, Max Heap |
+
+---
+
+## Future Improvements
+
+- Integrate actual audio playback.
+- Introduce machine learning based personalized recommendations.
+- Expand the music dataset with additional songs and genres.
+- Add user authentication and personalized playlists.
+- Integrate online music streaming platforms.
+- Introduce cloud based playlist synchronization.
+- Enhance the graphical interface with additional interactive features.
+
+---
+
+## Project Objective
+
+BeatSphere demonstrates how fundamental and advanced Data Structures can be integrated into a practical music management application.
+
+By combining C++, Qt-based graphical development, playlist management and intelligent song recommendations, the project provides practical experience in software development, algorithm implementation and collaborative programming.
+
+---
+
+**Developed as a Data Structures Lab Project.**
