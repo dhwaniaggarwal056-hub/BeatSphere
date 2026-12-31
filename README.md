@@ -38,12 +38,14 @@ The project uses a dataset of 509 Bollywood songs and demonstrates the integrati
 
 ### 5. Graph Based Recommendations
 - Build a graph representing relationships between songs.
+- Calculate song similarity using genre, artist, energy, danceability, and valence.
 - Perform Breadth First Search (BFS).
-- Perform Depth First Search (DFS).
-- Recommend similar songs based on common song attributes.
+- Recommend top 10 similar songs based on common song attributes.
+- Generate playlist based recommendations using average similarity scores.
 
 ### 6. Ranking and Analysis
 - Display the top 10 songs using Max Heap.
+- Rank songs using popularity and rating, according to the implemented ranking logic.
 
 ---
 
