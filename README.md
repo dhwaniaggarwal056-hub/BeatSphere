@@ -10,10 +10,10 @@ The project uses a dataset of 509 Bollywood songs and demonstrates the integrati
 ##  Features
 
 ### 1. Music Library and Searching
-- Display all available songs.
-- Search songs by title, artist, genre and album using Linear Search.
+- Display all available songs with ID, title, artist, album, genre, duration, rating and popularity.
+- Search songs by title, artist, genre and album using Linear Search, matching any part of the text.
 - Search songs by exact title using Binary Search.
-- Generate autocomplete suggestions using Trie.
+- Show title autocomplete suggestions in a popup using Trie.
 
 ### 2. Sorting Algorithms
 - **Merge Sort:** Sort songs by title.
@@ -25,26 +25,26 @@ The project uses a dataset of 509 Bollywood songs and demonstrates the integrati
 ### 3. Playlist Management
 - Create and manage custom playlists.
 - Add and remove songs from playlists.
-- Display playlist contents.
+- Display playlist contents with artist, genre, rating and duration.
 - Navigate between current, next and previous songs.
 - Toggle playlist repeat mode.
 - Maintain playlist data using local file persistence.
 
 ### 4. Playback and Queue Management
-- Maintain recently played songs using a Stack.
-- Add songs to the up-next queue.
+- Maintain recently played songs using a Stack (shows up to the latest 100).
+- Add songs to the up next queue.
 - Display upcoming songs.
 - Play the next queued song.
 
 ### 5. Graph Based Recommendations
 - Build a graph representing relationships between songs.
 - Calculate song similarity using genre, artist, energy, danceability, and valence.
-- Perform Breadth First Search (BFS).
+- Perform Breadth First Search (BFS) and Depth First Search (DFS).
 - Recommend top 10 similar songs based on common song attributes.
 - Generate playlist based recommendations using average similarity scores.
 
 ### 6. Ranking and Analysis
-- Display the top 10 songs using Max Heap.
+- Display the top 10 songs using Max Heap, with rating, artist and popularity.
 - Rank songs using popularity and rating, according to the implemented ranking logic.
 
 ---
@@ -88,7 +88,7 @@ The interface uses interactive buttons, navigation controls, search fields, tabl
 | Array | Music library storage |
 | Circular Doubly Linked List | Playlist management and navigation |
 | Stack | Recently played songs |
-| Queue | Up-Next song management |
+| Queue | Up next song management |
 | Trie | Autocomplete suggestions |
 | Graph | Song relationships and recommendations |
 | Max Heap | Top 10 song ranking |
@@ -153,15 +153,15 @@ The application consists of five main graphical sections:
 
 
 ### Playlist Management
-<img width="1917" height="1017" alt="Screenshot 2026-12-31 155726" src="https://github.com/user-attachments/assets/ba9ca55a-ca72-4247-b105-ac9d565bcf29" />
+<img width="1917" height="1017" alt="Screenshot 2027-01-01 180836" src="https://github.com/user-attachments/assets/1705aa9b-d325-4569-8417-135736d1553c" />
 
 
 ### Song Recommendations
-<img width="1917" height="1017" alt="Screenshot 2026-12-31 155817" src="https://github.com/user-attachments/assets/0bb6b570-5e77-4538-84e6-d7a0016d21d3" />
+<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/e1c59d07-a0b3-4a64-bca0-8c995574fcef" />
 
 
 ### Top Charts
-<img width="1917" height="1015" alt="Screenshot 2026-12-31 155857" src="https://github.com/user-attachments/assets/37f1d06f-6f0f-4ca0-861b-37c93d58cfb9" />
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/c5d2db52-13f7-46e2-a503-3a33a381dff6" />
 
 
 ---
@@ -236,7 +236,7 @@ Build the project and launch the BeatSphere application from Qt Creator.
 
 BeatSphere is structured as a locally executable Qt desktop application.
 
-The project uses CMake for build configuration and includes Qt deployment-script generation support.
+The project uses CMake for build configuration and includes Qt deployment script generation support.
 
 The deployment configuration can be used to prepare the application and its required Qt dependencies for distribution.
 
@@ -244,7 +244,7 @@ The deployment configuration can be used to prepare the application and its requ
 - Package the application into standalone desktop releases.
 - Support distribution across multiple operating systems.
 - Improve installation and application update mechanisms.
-- Explore cloud-based services for online music library synchronization.
+- Explore cloud based services for online music library synchronization.
 
 ---
 
@@ -252,11 +252,39 @@ The deployment configuration can be used to prepare the application and its requ
 
 BeatSphere was collaboratively developed by three team members as part of a Data Structures project.
 
-| Team Member | Contributions |
-|---|---|
-| **Shatakshi Bhagat** |  Music library operations, Linear Search, Binary Search, Trie Autocomplete, Merge Sort, Counting Sort and Radix Sort |
-| **Sonali Gupta** |  Playlist management, playback navigation, recently played history and Up-Next queue |
-| **Dhwani Agarwal** | Quick Sort, Bucket Sort, graph construction, BFS, DFS, song recommendations, Max Heap |
+### Shatakshi Bhagat
+- Music library song display
+- Linear Search by song title
+- Linear Search by artist
+- Linear Search by genre
+- Binary Search by exact song title
+- Trie based autocomplete
+- Merge Sort by song title
+- Counting Sort by popularity
+- Radix Sort by song ID
+
+### Sonali Gupta
+- Adding songs to playlists
+- Removing songs from playlists
+- Displaying playlist contents
+- Playing the current song
+- Playing the next song
+- Playing the previous song
+- Toggling playlist repeat mode
+- Recently played songs history using a Stack
+- Adding songs to the Up-Next queue
+- Displaying the Up-Next queue
+- Playing the next queued song
+
+### Dhwani Agarwal
+- Quick Sort of playlists by rating
+- Bucket Sort of playlists by duration
+- Song relationship graph construction
+- Breadth First Search (BFS) traversal
+- Depth First Search (DFS) traversal
+- Similar song recommendations
+- Top 10 song ranking using Max Heap
+- Median rating analysis
 
 ---
 
