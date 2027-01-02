@@ -180,7 +180,7 @@ BeatSphere/
 │
 ├── song.h
 ├── musiclibrary.h
-├── MYPLAYLIST.h
+├── MYplaylist.h
 ├── playlistmanager.h
 ├── recommendationsystem.h
 ├── maxheap.h
