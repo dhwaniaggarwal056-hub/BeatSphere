@@ -157,7 +157,7 @@ The application consists of five main graphical sections:
 
 
 ### Song Recommendations
-<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/e1c59d07-a0b3-4a64-bca0-8c995574fcef" />
+<img width="1600" height="797" alt="WhatsApp Image 2027-01-02 at 12 49 40 PM" src="https://github.com/user-attachments/assets/ca4662c7-86fa-437e-af07-2e0c49c0f43b" />
 
 
 ### Top Charts
