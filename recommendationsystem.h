@@ -8,6 +8,7 @@
 #include <vector>
 #include <algorithm>
 #include <cmath>
+#include <queue>
 
 using namespace std;
 
@@ -80,6 +81,38 @@ public:
         }
 
         built = true;
+    }
+
+    // GRAPH TRAVERSAL: BFS (closest links first) or DFS (follow one chain)
+
+    vector<pair<Song, float>> traverse(int songId, bool depthFirst)
+    {
+        vector<pair<Song, float>> results;
+        if (!built) buildGraph();
+        int start = indexById(songId);
+        if (start < 0) return results;
+
+        vector<bool> visited(songs->size(), false);
+        deque<int> pending{start};   // used as a queue (BFS) or stack (DFS)
+        visited[start] = true;
+
+        while (!pending.empty() && results.size() < 20)
+        {
+            int u = depthFirst ? pending.back() : pending.front();
+            if (depthFirst) pending.pop_back(); else pending.pop_front();
+
+            if (u != start)
+                results.push_back({(*songs)[u],
+                                   similarity((*songs)[start], (*songs)[u])});
+
+            // DFS pushes neighbours in reverse so the first one is visited first
+            vector<int> next = graph[u];
+            if (depthFirst) reverse(next.begin(), next.end());
+
+            for (int v : next)
+                if (!visited[v]) { visited[v] = true; pending.push_back(v); }
+        }
+        return results;
     }
 
     // GET TOP 10 RECOMMENDATIONS FOR ONE SONG
