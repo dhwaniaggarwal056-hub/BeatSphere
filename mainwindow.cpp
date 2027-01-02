@@ -28,7 +28,35 @@
 #include <QCoreApplication>
 #include <QScrollArea>
 #include <QFrame>
+#include <QCompleter>
+#include <QStringListModel>
+#include <set>
+#include <queue>
+#include <stack>
 using namespace std;
+
+
+// ONE ROW OF THE PLAYLIST TABLE (column 0 also stores the song ID)
+
+static void addPlaylistRow(QTableWidget *table, const Song &s)
+{
+    int row = table->rowCount();
+    table->insertRow(row);
+
+    QStringList cells = {
+        QString::fromStdString(s.title),
+        QString::fromStdString(s.artist),
+        QString::fromStdString(s.genre),
+        QString::number(s.rating, 'f', 1),
+        QString("%1:%2").arg(s.duration / 60)
+                        .arg(s.duration % 60, 2, 10, QChar('0'))
+    };
+
+    for (int c = 0; c < cells.size(); c++)
+        table->setItem(row, c, new QTableWidgetItem(cells[c]));
+
+    table->item(row, 0)->setData(Qt::UserRole, s.id);
+}
 
 
 // CONSTRUCTOR
@@ -520,7 +548,7 @@ MainWindow::MainWindow(QWidget *parent)
     QLineEdit *librarySearch = new QLineEdit();
 
     librarySearch->setPlaceholderText(
-        "Search songs, artists or albums..."
+        "Search songs, artists, genres or albums..."
         );
 
     librarySearch->setStyleSheet(
@@ -530,6 +558,25 @@ MainWindow::MainWindow(QWidget *parent)
         "border: 2px solid #7546E8;"
         "border-radius: 10px;"
         );
+
+    // TRIE AUTOCOMPLETE SUGGESTIONS
+
+    QStringListModel *suggestionModel = new QStringListModel(this);
+    QCompleter *completer = new QCompleter(suggestionModel, this);
+    completer->setCompletionMode(QCompleter::UnfilteredPopupCompletion);
+    librarySearch->setCompleter(completer);
+
+    connect(librarySearch, &QLineEdit::textEdited, this,
+            [this, suggestionModel](const QString &text) {
+        QStringList names;
+        if (!text.trimmed().isEmpty())
+        {
+            for (const Song &s : lib.autocomplete(text.toStdString()))
+                names << QString::fromStdString(s.title);
+        }
+        names.removeDuplicates();
+        suggestionModel->setStringList(names);
+    });
 
     QHBoxLayout *searchSortLayout = new QHBoxLayout();
 
@@ -583,7 +630,8 @@ MainWindow::MainWindow(QWidget *parent)
         "Duration (Short to Long)",
         "Duration (Long to Short)",
         "Popularity (High to Low)",
-        "Popularity (Low to High)"
+        "Popularity (Low to High)",
+        "Song ID"
     });
 
     sortChoice->setStyleSheet(
@@ -608,12 +656,14 @@ MainWindow::MainWindow(QWidget *parent)
 
     // SONG TABLE
 
-    QTableWidget *songTable = new QTableWidget(0, 6);
+    QTableWidget *songTable = new QTableWidget(0, 8);
 
     songTable->setHorizontalHeaderLabels({
+        "ID",
         "Song",
         "Artist",
         "Album",
+        "Genre",
         "Duration",
         "Rating",
         "Popularity"
@@ -643,6 +693,21 @@ MainWindow::MainWindow(QWidget *parent)
         );
 
     libraryLayout->addWidget(songTable);
+
+
+    // BINARY SEARCH BY EXACT TITLE
+
+    QPushButton *exact = new QPushButton("Find Exact Title (Binary Search)");
+    exact->setStyleSheet(buttonStyle);
+    libraryLayout->addWidget(exact);
+
+    connect(exact, &QPushButton::clicked, this, [this, librarySearch]() {
+        auto found = lib.binarySearchTitle(librarySearch->text().toStdString());
+        QMessageBox::information(this, "Binary Search",
+            found.empty()
+                ? QString("Type the full title in the search box. No exact match.")
+                : QString::fromStdString(found[0].title + " - " + found[0].artist));
+    });
 
 
     // CURRENT SEARCH TEXT
@@ -695,19 +760,25 @@ MainWindow::MainWindow(QWidget *parent)
         else if (choice == "Popularity (Low to High)")
             sortedSongs = lib.sortByPopularity(false);
 
+        else if (choice == "Song ID")   // RADIX SORT
+            sortedSongs = lib.sortByID();
+
         else
             sortedSongs = lib.getSongs();
 
 
-        // TRIE SEARCH RESULTS
+        // LINEAR SEARCH: title, artist, genre and album
 
-        vector<Song> trieResults;
+        set<int> matchedIds;
 
         if (!currentSearch->isEmpty())
         {
-            trieResults = lib.autocomplete(
-                currentSearch->toStdString()
-                );
+            for (const char *field : {"title", "artist", "genre", "album"})
+            {
+                for (const Song &found : lib.linearSearch(
+                         field, currentSearch->toStdString()))
+                    matchedIds.insert(found.id);
+            }
         }
 
 
@@ -731,63 +802,22 @@ MainWindow::MainWindow(QWidget *parent)
                                    .arg(s.duration / 60)
                                    .arg(s.duration % 60, 2, 10, QChar('0'));
 
-            songTable->setItem(
-                row, 0,
-                new QTableWidgetItem(title)
-                );
+            QStringList cells = {
+                QString::number(s.id),
+                title,
+                artist,
+                album,
+                QString::fromStdString(s.genre),
+                duration,
+                QString::number(s.rating, 'f', 1),
+                QString::number(s.popularity)
+            };
 
-            songTable->setItem(
-                row, 1,
-                new QTableWidgetItem(artist)
-                );
-
-            songTable->setItem(
-                row, 2,
-                new QTableWidgetItem(album)
-                );
-
-            songTable->setItem(
-                row, 3,
-                new QTableWidgetItem(duration)
-                );
-
-            songTable->setItem(
-                row, 4,
-                new QTableWidgetItem(
-                    QString::number(s.rating, 'f', 1)
-                    )
-                );
-
-            songTable->setItem(
-                row, 5,
-                new QTableWidgetItem(
-                    QString::number(s.popularity)
-                    )
-                );
+            for (int c = 0; c < cells.size(); c++)
+                songTable->setItem(row, c, new QTableWidgetItem(cells[c]));
 
 
             // APPLY SEARCH FILTER
-
-            bool titleMatch = false;
-
-            for (const Song &result : trieResults)
-            {
-                if (title.compare(
-                        QString::fromStdString(result.title),
-                        Qt::CaseInsensitive
-                        ) == 0)
-                {
-                    titleMatch = true;
-                    break;
-                }
-            }
-
-            bool artistMatch =
-                artist.contains(*currentSearch, Qt::CaseInsensitive);
-
-            bool albumMatch =
-                album.contains(*currentSearch, Qt::CaseInsensitive);
-
 
             QString selectedGenre = genreChoice->currentText();
 
@@ -799,10 +829,7 @@ MainWindow::MainWindow(QWidget *parent)
                     ) == 0;
 
             bool searchMatch =
-                currentSearch->isEmpty() ||
-                titleMatch ||
-                artistMatch ||
-                albumMatch;
+                currentSearch->isEmpty() || matchedIds.count(s.id) > 0;
 
             bool match = searchMatch && genreMatch;
 
@@ -952,12 +979,14 @@ MainWindow::MainWindow(QWidget *parent)
 
     // PLAYLIST TABLE
 
-    QTableWidget *playlistTable = new QTableWidget(0, 3);
+    QTableWidget *playlistTable = new QTableWidget(0, 5);
 
     playlistTable->setHorizontalHeaderLabels({
         "Song",
         "Artist",
-        "Genre"
+        "Genre",
+        "Rating",
+        "Duration"
     });
 
     playlistTable->horizontalHeader()->setSectionResizeMode(
@@ -1023,6 +1052,118 @@ MainWindow::MainWindow(QWidget *parent)
     playlistLayout->addLayout(navigationButtons);
 
 
+    // UP NEXT (QUEUE) AND RECENTLY PLAYED (STACK)
+
+    auto upNext = make_shared<queue<Song>>();
+    auto history = make_shared<stack<Song>>();
+
+    auto songLine = [](const Song &s) {
+        return QString::fromStdString(s.title + " - " + s.artist);
+    };
+
+    QHBoxLayout *queueButtons = new QHBoxLayout();
+    auto makeButton = [queueButtons, buttonStyle](const QString &text) {
+        QPushButton *b = new QPushButton(text);
+        b->setStyleSheet(buttonStyle);
+        queueButtons->addWidget(b);
+        return b;
+    };
+    QPushButton *enqueue = makeButton("Add to Up Next");
+    QPushButton *playQueued = makeButton("Play Queued");
+    QPushButton *showQueue = makeButton("Show Up Next");
+    QPushButton *showHistory = makeButton("Recently Played");
+    playlistLayout->addLayout(queueButtons);
+
+    connect(enqueue, &QPushButton::clicked, this,
+            [this, playlistSongChoice, upNext]() {
+        Song s;
+        if (lib.getSongById(playlistSongChoice->currentData().toInt(), s))
+            upNext->push(s);
+    });
+
+    connect(playQueued, &QPushButton::clicked, this,
+            [this, upNext, history, nowPlaying, songLine]() {
+        if (upNext->empty()) {
+            QMessageBox::information(this, "Up Next", "The queue is empty.");
+            return;
+        }
+        Song s = upNext->front();
+        upNext->pop();
+        history->push(s);
+        nowPlaying->setText("Now Playing: " + songLine(s));
+    });
+
+    connect(showQueue, &QPushButton::clicked, this,
+            [this, upNext, songLine]() {
+        queue<Song> copy = *upNext;
+        QStringList lines;
+        for (; !copy.empty(); copy.pop()) lines << songLine(copy.front());
+        QMessageBox::information(this, "Up Next",
+            lines.isEmpty() ? "The queue is empty." : lines.join("\n"));
+    });
+
+    connect(showHistory, &QPushButton::clicked, this,
+            [this, history, songLine]() {
+        stack<Song> copy = *history;
+        QStringList lines;
+        for (; !copy.empty() && lines.size() < 100; copy.pop())
+            lines << songLine(copy.top());
+        QMessageBox box(this);
+        box.setWindowTitle("Recently Played");
+        box.setText(lines.isEmpty()
+            ? QString("Nothing played yet.")
+            : lines.mid(0, 10).join("\n"));
+        if (lines.size() > 10)
+            box.setDetailedText(lines.join("\n"));
+        box.exec();
+    });
+
+
+    // PLAY CURRENT, REPEAT MODE AND PLAYLIST SORTING
+
+    QHBoxLayout *extraButtons = new QHBoxLayout();
+    auto extraButton = [extraButtons, buttonStyle](const QString &text) {
+        QPushButton *b = new QPushButton(text);
+        b->setStyleSheet(buttonStyle);
+        extraButtons->addWidget(b);
+        return b;
+    };
+    QPushButton *playCurrent = extraButton("Play Current");
+    QPushButton *repeat = extraButton("Repeat: ON");
+    QPushButton *byRating = extraButton("Sort by Rating");
+    QPushButton *byDuration = extraButton("Sort by Duration");
+    repeat->setCheckable(true);
+    repeat->setChecked(true);
+    playlistLayout->addLayout(extraButtons);
+
+    connect(repeat, &QPushButton::toggled, this, [repeat](bool on) {
+        repeat->setText(on ? "Repeat: ON" : "Repeat: OFF");
+    });
+
+    connect(playCurrent, &QPushButton::clicked, this,
+            [this, playlistChoice, nowPlaying, history, songLine]() {
+        auto it = playlists.find(playlistChoice->currentText());
+        Song s;
+        if (it == playlists.end() || !it->second->now(s)) return;
+        history->push(s);
+        nowPlaying->setText("Now Playing: " + songLine(s));
+    });
+
+    auto showSorted = [this, playlistChoice, playlistTable](bool duration) {
+        auto it = playlists.find(playlistChoice->currentText());
+        if (it == playlists.end()) return;
+        vector<Song> list = it->second->toVector();
+        MusicLibrary::sortList(list, duration);
+        playlistTable->setRowCount(0);
+        for (const Song &s : list)
+            addPlaylistRow(playlistTable, s);
+    };
+    connect(byRating, &QPushButton::clicked, this,
+            [showSorted]() { showSorted(false); });
+    connect(byDuration, &QPushButton::clicked, this,
+            [showSorted]() { showSorted(true); });
+
+
     // REFRESH PLAYLIST TABLE
 
     auto refreshPlaylist =
@@ -1040,33 +1181,7 @@ MainWindow::MainWindow(QWidget *parent)
         vector<Song> songs = it->second->toVector();
 
         for (const Song &s : songs)
-        {
-            int row = playlistTable->rowCount();
-            playlistTable->insertRow(row);
-
-            QTableWidgetItem *titleItem =
-                new QTableWidgetItem(
-                    QString::fromStdString(s.title)
-                    );
-
-            titleItem->setData(Qt::UserRole, s.id);
-
-            playlistTable->setItem(row, 0, titleItem);
-
-            playlistTable->setItem(
-                row, 1,
-                new QTableWidgetItem(
-                    QString::fromStdString(s.artist)
-                    )
-                );
-
-            playlistTable->setItem(
-                row, 2,
-                new QTableWidgetItem(
-                    QString::fromStdString(s.genre)
-                    )
-                );
-        }
+            addPlaylistRow(playlistTable, s);
     };
 
 
@@ -1138,7 +1253,7 @@ MainWindow::MainWindow(QWidget *parent)
         deletePlaylist,
         &QPushButton::clicked,
         this,
-        [this, playlistChoice, playlistTable, nowPlaying,
+        [this, playlistChoice, nowPlaying,
          madeForYouPlaylistChoice, showMadeForYou]()
         {
             QString name = playlistChoice->currentText();
@@ -1182,7 +1297,6 @@ MainWindow::MainWindow(QWidget *parent)
 
             showMadeForYou();
 
-            playlistTable->setRowCount(0);
             nowPlaying->setText("Now Playing: None");
         }
         );
@@ -1305,7 +1419,7 @@ MainWindow::MainWindow(QWidget *parent)
         nextSong,
         &QPushButton::clicked,
         this,
-        [this, playlistChoice, nowPlaying]()
+        [this, playlistChoice, nowPlaying, history, repeat]()
         {
             auto it = playlists.find(playlistChoice->currentText());
 
@@ -1314,8 +1428,11 @@ MainWindow::MainWindow(QWidget *parent)
 
             Song s;
 
+            it->second->setRepeat(repeat->isChecked());
+
             if (it->second->next(s))
             {
+                history->push(s);
                 nowPlaying->setText(
                     "Now Playing: " +
                     QString::fromStdString(s.title) +
@@ -1328,7 +1445,7 @@ MainWindow::MainWindow(QWidget *parent)
                 QMessageBox::information(
                     this,
                     "Playlist",
-                    "The playlist is empty."
+                    "No song to move to. The playlist is empty or has ended."
                     );
             }
         }
@@ -1341,7 +1458,7 @@ MainWindow::MainWindow(QWidget *parent)
         previousSong,
         &QPushButton::clicked,
         this,
-        [this, playlistChoice, nowPlaying]()
+        [this, playlistChoice, nowPlaying, history, repeat]()
         {
             auto it = playlists.find(playlistChoice->currentText());
 
@@ -1350,8 +1467,11 @@ MainWindow::MainWindow(QWidget *parent)
 
             Song s;
 
+            it->second->setRepeat(repeat->isChecked());
+
             if (it->second->previous(s))
             {
+                history->push(s);
                 nowPlaying->setText(
                     "Now Playing: " +
                     QString::fromStdString(s.title) +
@@ -1364,7 +1484,7 @@ MainWindow::MainWindow(QWidget *parent)
                 QMessageBox::information(
                     this,
                     "Playlist",
-                    "The playlist is empty."
+                    "No song to move to. The playlist is empty or has ended."
                     );
             }
         }
@@ -1522,6 +1642,52 @@ MainWindow::MainWindow(QWidget *parent)
         );
 
 
+    // BUILD GRAPH BUTTON
+
+    QPushButton *buildGraphButton = new QPushButton("Build Song Graph");
+    buildGraphButton->setStyleSheet(buttonStyle);
+    recommendLayout->insertWidget(recommendLayout->count() - 1, buildGraphButton);
+
+    connect(buildGraphButton, &QPushButton::clicked, this, [this]() {
+        recommendations.buildGraph();
+        QMessageBox::information(this, "Song Graph",
+            QString("Song relationship graph created with %1 vertices.")
+                .arg(lib.size()));
+    });
+
+
+    // BFS AND DFS BUTTONS
+
+    for (bool depthFirst : {false, true})
+    {
+        QPushButton *explore = new QPushButton(
+            depthFirst ? "Explore Related (DFS)" : "Explore Related (BFS)");
+        explore->setStyleSheet(buttonStyle);
+        recommendLayout->insertWidget(recommendLayout->count() - 1, explore);
+
+        connect(explore, &QPushButton::clicked, this,
+                [this, songChoice, recommendTable, depthFirst]() {
+            auto results = recommendations.traverse(
+                songChoice->currentData().toInt(), depthFirst);
+            recommendTable->setRowCount(0);
+            for (const auto &r : results)
+            {
+                int row = recommendTable->rowCount();
+                recommendTable->insertRow(row);
+                QStringList cells = {
+                    QString::fromStdString(r.first.title),
+                    QString::fromStdString(r.first.artist),
+                    QString::fromStdString(r.first.genre),
+                    QString::number(r.second * 100, 'f', 1) + "%"};
+                for (int c = 0; c < 4; c++)
+                    recommendTable->setItem(row, c, new QTableWidgetItem(cells[c]));
+            }
+            if (results.empty())
+                QMessageBox::information(this, "Explore", "No connected songs found.");
+        });
+    }
+
+
     // TOP CHARTS PAGE
 
     QWidget *chartsPage = new QWidget();
@@ -1560,12 +1726,14 @@ MainWindow::MainWindow(QWidget *parent)
 
     // DISPLAY TOP 10
 
-    QTableWidget *chartsTable = new QTableWidget(0, 3);
+    QTableWidget *chartsTable = new QTableWidget(0, 5);
 
     chartsTable->setHorizontalHeaderLabels({
         "Rank",
         "Song",
-        "Rating"
+        "Rating",
+        "Artist",
+        "Popularity"
     });
 
     Song topSong;
@@ -1594,6 +1762,16 @@ MainWindow::MainWindow(QWidget *parent)
                 )
             );
 
+        chartsTable->setItem(
+            rank, 3,
+            new QTableWidgetItem(QString::fromStdString(topSong.artist))
+            );
+
+        chartsTable->setItem(
+            rank, 4,
+            new QTableWidgetItem(QString::number(topSong.popularity))
+            );
+
         rank++;
     }
 
@@ -1618,6 +1796,33 @@ MainWindow::MainWindow(QWidget *parent)
 
     chartsLayout->addWidget(chartsTable);
     chartsLayout->addStretch();
+
+
+    // MEDIAN RATING ANALYSIS
+
+    QPushButton *medianButton = new QPushButton("Median Rating Analysis");
+    medianButton->setStyleSheet(buttonStyle);
+    chartsLayout->insertWidget(2, medianButton);
+
+    connect(medianButton, &QPushButton::clicked, this, [this]() {
+        vector<float> ratings;
+        for (const Song &s : lib.getSongs()) ratings.push_back(s.rating);
+        if (ratings.empty()) return;
+        sort(ratings.begin(), ratings.end());
+        float median = ratings[ratings.size() / 2];
+
+        QStringList lines;
+        for (const Song &s : lib.getSongs())
+            if (s.rating >= median)
+                lines << QString::fromStdString(s.title);
+
+        QMessageBox box(this);
+        box.setWindowTitle("Median Rating");
+        box.setText(QString("Median rating: %1/10\n%2 songs are at or above it.")
+                        .arg(median, 0, 'f', 1).arg(lines.size()));
+        box.setDetailedText(lines.join("\n"));
+        box.exec();
+    });
 
 
     // ADD ALL PAGES

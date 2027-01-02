@@ -43,14 +43,14 @@ inline vector<string> parseCSV(const string &line) {
                 quoted = !quoted;
             }
         } else if (ch == ',' && !quoted) {
-            result.push_back(value);
+            result.push_back(trimText(value));
             value.clear();
         } else {
             value += ch;
         }
     }
 
-    result.push_back(value);
+    result.push_back(trimText(value));
     return result;
 }
 
@@ -391,7 +391,8 @@ public:
 
         for (const Song &s : songs) {
             string value = field == "title" ? s.title :
-                               (field == "artist" ? s.artist : s.genre);
+                               (field == "artist" ? s.artist :
+                               (field == "album" ? s.album : s.genre));
 
             if (lowerText(value).find(q) != string::npos)
                 result.push_back(s);
@@ -500,6 +501,28 @@ public:
         return false;
     }
     // SORTED COPIES FOR GUI
+
+    vector<Song> sortByID() const
+    {
+        vector<Song> result = songs;
+        int mx = 0;
+        for (const Song &s : result) mx = max(mx, s.id);
+        for (int exp = 1; mx / exp > 0; exp *= 10)
+            countingByDigit(result, exp);
+        return result;
+    }
+
+    // Playlist sorting: Quick Sort (highest rating first) or Bucket Sort
+    static void sortList(vector<Song> &a, bool byDuration)
+    {
+        if (byDuration)
+            bucketSortDuration(a);
+        else
+        {
+            quickSortRatingRange(a, 0, (int)a.size() - 1);
+            reverse(a.begin(), a.end());
+        }
+    }
 
     vector<Song> sortByTitle(bool descending = false) const
     {
